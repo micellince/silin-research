@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="554" viewBox="0 0 1040 554" role="img" aria-labelledby="fig3 desc3">
+<title id="fig3">同一段未来，可以用两种尺度来看</title><desc id="desc3">底层表征向上抽象。上层低频推演，按目标代价选择抽象动作，下层把这些条件作为子目标并求具体动作。</desc>
+<defs>
+<marker id="f3data" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#295779" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f3predict" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#006B63" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f3target" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#694998" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f3cost" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#994412" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f3control" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#4A6071" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FCFDFC"/>
+<g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="32" y="41" text-anchor="start" font-size="23" font-weight="700" fill="#006B63">03</text>
+<text x="89" y="42" text-anchor="start" font-size="25" font-weight="650" fill="#132E44">同一段未来，可以用两种尺度来看</text>
+<text x="1008" y="40" text-anchor="end" font-size="16" font-weight="550" fill="#41596B">H-JEPA   /   分层预测与规划设想</text>
+<path d="M32 64L1008 64" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<text x="32" y="101" text-anchor="start" font-size="18" font-weight="550" fill="#006B63">高层   ·   跨两步预测一次，更少细节</text>
+<rect x="32" y="134" width="166" height="74" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="115.0" y="166.0" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">高层状态</text>
+<text x="115.0" y="190.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">u₀</text>
+<rect x="390" y="134" width="166" height="74" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="473.0" y="166.0" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">预测 u₂</text>
+<text x="473.0" y="190.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">跨过 t₁</text>
+<rect x="748" y="134" width="166" height="74" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="831.0" y="166.0" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">预测 u₄</text>
+<text x="831.0" y="190.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">跨过 t₃</text>
+<path d="M198 171H386" marker-end="url(#f3predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="292" y="158" text-anchor="middle" font-size="16" font-weight="550" fill="#006B63">抽象动作 b₂</text>
+<path d="M556 171H744" marker-end="url(#f3predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="650" y="158" text-anchor="middle" font-size="16" font-weight="550" fill="#006B63">抽象动作 b₄</text>
+<rect x="734" y="224" width="274" height="52" rx="12" fill="#FCEEDC" stroke="#994412" stroke-width="1.45"/>
+<text x="871.0" y="257.0" text-anchor="middle" font-size="20" font-weight="650" fill="#994412">总目标代价 C(u₄)</text>
+<path d="M831 208V220" marker-end="url(#f3cost)"  stroke="#994412" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M115 396V212" marker-end="url(#f3data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="278" text-anchor="start" font-size="16" font-weight="550" fill="#295779">再编码</text>
+<text x="128" y="305" text-anchor="start" font-size="16" font-weight="550" fill="#295779">压缩时间与细节</text>
+<path d="M292 171V241H409V293" marker-end="url(#f3cost)" stroke-dasharray="7 6" stroke="#994412" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M650 171V264H702V293" marker-end="url(#f3cost)" stroke-dasharray="7 6" stroke="#994412" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="298" y="297" width="350" height="60" rx="12" fill="#FCEEDC" stroke="#994412" stroke-width="1.45"/>
+<text x="473.0" y="334.0" text-anchor="middle" font-size="20" font-weight="650" fill="#994412">子目标 C(s₂, b₂)</text>
+<path d="M474 396V361" marker-end="url(#f3data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="674" y="297" width="314" height="60" rx="12" fill="#FCEEDC" stroke="#994412" stroke-width="1.45"/>
+<text x="831.0" y="334.0" text-anchor="middle" font-size="20" font-weight="650" fill="#994412">子目标 C(s₄, b₄)</text>
+<rect x="48" y="396" width="134" height="55" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="115.0" y="430.5" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">状态 s₀</text>
+<path d="M182 423H223" marker-end="url(#f3data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="227" y="396" width="134" height="55" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="294.0" y="430.5" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">预测 s₁</text>
+<path d="M361 423H402" marker-end="url(#f3data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="406" y="396" width="134" height="55" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="473.0" y="430.5" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">预测 s₂</text>
+<path d="M540 423H581" marker-end="url(#f3data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="585" y="396" width="134" height="55" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="652.0" y="430.5" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">预测 s₃</text>
+<path d="M719 423H760" marker-end="url(#f3data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="764" y="396" width="134" height="55" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="831.0" y="430.5" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">预测 s₄</text>
+<path d="M831 396V361" marker-end="url(#f3data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="481" text-anchor="start" font-size="18" font-weight="550" fill="#295779">低层   ·   每步用一个具体动作推进，逐个检查子目标</text>
+<path d="M32 504L1008 504" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<text x="32" y="535" text-anchor="start" font-size="15" font-weight="450" fill="#41596B">原理重绘   ·   LeCun，图 15–17   ·   虚线给出下层要满足的条件，图中省略动作优化的返回线。</text>
+<text x="1008" y="535" text-anchor="end" font-size="14" font-weight="650" fill="#006B63">SILIN    /    ORION</text>
+</g></svg>

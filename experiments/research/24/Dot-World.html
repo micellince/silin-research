@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小圆点的觅食实验 · Silin 24</title>
+<style>
+:root {color-scheme:light dark;--background:light-dark(#ffffff,#17191c);--foreground:light-dark(#18232a,#e9eff0);--muted-foreground:light-dark(#51606b,#b5c1c8);--orange:light-dark(#be4c14,#ffa667);--line:light-dark(#d4dce0,#454b52);--viz-series-1:light-dark(#156daa,#65c1ff);--viz-series-2:light-dark(#c55c05,#ffac57);--viz-series-3:light-dark(#108772,#40d4af)}
+*{box-sizing:border-box}
+body{font:15px/1.52 ui-sans-serif,system-ui,sans-serif;background:var(--background);color:var(--foreground);max-width:940px;margin:auto;padding:clamp(12px,4vw,36px)}
+h2{font-weight:600;letter-spacing:.01em;font-size:21px}
+.tabular-nums{font-variant-numeric:tabular-nums}
+.btn,.form-control,.form-select{font:inherit;border:1px solid var(--line);color:inherit;background:var(--background);border-radius:9px;min-height:40px;padding:6px 10px;max-width:100%}
+.btn-primary{background:var(--foreground);color:var(--background);border-color:transparent}
+.btn{cursor:pointer}
+.btn:hover{opacity:.8}
+.btn:disabled{opacity:.5}
+.form-control{width:9em}
+.form-range{width:100%;margin:0;accent-color:var(--foreground);min-height:24px}
+.viz-controls,.form-label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.viz-controls{gap:8px 22px}
+.form-label{color:var(--muted-foreground);font-size:14px}
+.sr-only{clip-path:inset(50%);position:absolute;width:1px;height:1px;overflow:hidden}
+aside{font-size:14px;color:var(--muted-foreground);border-top:1px solid var(--line);margin-top:24px;padding-top:12px;line-height:1.8}
+aside p{margin:0 0 8px}
+</style></head><body>
+<main><div id="dot-lab-24" class="tabular-nums">
+  <style>
+    #dot-lab-24 {--a:var(--viz-series-1);--b:var(--viz-series-2);--trail:var(--viz-series-3);color:var(--foreground);display:grid;gap:12px;min-width:0;max-width:924px;margin:auto;container-type:inline-size}
+    #dot-lab-24 .dw-top {display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-right:60px}
+    #dot-lab-24 .dw-top h2 {margin:0}
+    #dot-lab-24 .dw-tag {font-size:12px;letter-spacing:.14em;color:var(--muted-foreground)}
+    #dot-lab-24 .dw-layout {display:grid;grid-template-columns:minmax(0,2.18fr) minmax(0,1fr);align-items:start;gap:16px}
+    #dot-lab-24 .dw-side {display:grid;gap:10px}
+    #dot-lab-24 canvas {display:block;width:100%;border-radius:10px}
+    #dot-lab-24 .dw-label {display:flex;align-items:baseline;justify-content:space-between;gap:5px;flex-wrap:wrap}
+    #dot-lab-24 .dw-caption {margin-bottom:6px}
+    #dot-lab-24 .dw-ink {color:var(--muted-foreground);font-weight:400;font-size:12px}
+    #dot-lab-24 .dw-meter {height:6px;border-radius:6px;background:color-mix(in srgb,var(--foreground) 8%,transparent);overflow:hidden}
+    #dot-lab-24 .dw-meter>div {height:100%;background:var(--foreground)}
+    #dot-lab-24 .dw-reading {display:grid;gap:5px;align-content:start}
+    #dot-lab-24 .dw-mark {display:inline-block;margin-right:4px;font-size:15px;line-height:1}
+    #dot-lab-24 .dw-state {min-height:22px;display:flex;gap:4px 16px;align-items:baseline;flex-wrap:wrap}
+    #dot-lab-24 .dw-stat {display:inline-flex;gap:6px;align-items:baseline;white-space:nowrap}
+    #dot-lab-24 .dw-fill {flex:1 1 90px;min-width:0}
+    #dot-lab-24 .dw-led {display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}
+    #dot-lab-24 .dw-track {display:grid;gap:6px}
+    #dot-lab-24 .dw-grid {display:grid;gap:10px}
+    #dot-lab-24 .dw-step {flex:1;min-width:144px}
+    #dot-lab-24 .dw-inline {display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+    @container (max-width:575px){
+      #dot-lab-24 .dw-layout {grid-template-columns:minmax(0,1fr);gap:10px}
+      #dot-lab-24 .dw-side {grid-template-columns:1fr 1fr;align-items:start;gap:12px}
+      #dot-lab-24 .dw-top {padding-right:30px}
+      #dot-lab-24 .dw-top h2 {font-size:1.14em}
+    }
+  </style>
+  <span hidden aria-hidden="true"><i data-u="bg" style="color:var(--background)"></i><i data-u="ink" style="color:var(--foreground)"></i><i data-u="c1" style="color:var(--viz-series-1)"></i><i data-u="c2" style="color:var(--viz-series-2)"></i><i data-u="c3" style="color:var(--viz-series-3)"></i></span>
+  <div class="dw-top"><h2>小圆点的觅食实验</h2><span class="dw-tag">SILIN / 24</span></div>
+  <div class="viz-controls">
+    <label class="form-label">世界
+      <input class="form-control" data-u="seed" type="number" min="240001" max="240512" step="1" value="240001">
+    </label>
+    <label class="form-label">条件
+      <select class="form-select" data-u="mode">
+        <optgroup label="第 300 步后交换补能信号">
+          <option value="flip">交换后继续学习</option>
+          <option value="freeze">交换后冻结经验</option>
+        </optgroup>
+        <optgroup label="环境不变">
+          <option value="need">按饥饿调节</option>
+          <option value="blind">两种信号一视同仁</option>
+          <option value="wander">只游走，预测不参与</option>
+          <option value="always">始终最饿</option>
+          <option value="steady">固定出生时的食欲</option>
+          <option value="reversed">读反两种预测</option>
+        </optgroup>
+      </select>
+    </label>
+  </div>
+  <div class="dw-layout">
+    <div>
+      <div class="dw-label dw-caption"><span>世界全貌</span><span class="dw-ink" data-u="truth"></span></div>
+      <canvas data-u="world" role="img" aria-label="俯视地图，显示墙、两种信号、小圆点的朝向、最近轨迹与当前视野" style="aspect-ratio:25/17"></canvas>
+    </div>
+    <div class="dw-side">
+      <div>
+        <div class="dw-label dw-caption"><span>它的视野</span><span class="dw-ink">前方朝上</span></div>
+        <canvas data-u="eye" role="img" aria-label="小圆点当前的局部视觉，以自己为原点，前方朝上" style="aspect-ratio:11/6"></canvas>
+      </div>
+      <div class="dw-grid">
+        <div class="dw-reading">
+          <div class="dw-ink">接触后获得能量的预测</div>
+          <div class="dw-label"><span><span class="dw-mark" style="color:var(--a)">◆</span>A</span><span data-u="p1"></span></div>
+          <div class="dw-meter"><div data-u="m1" style="background:var(--a)"></div></div>
+          <div class="dw-label"><span><span class="dw-mark" style="color:var(--b)">◉</span>B</span><span data-u="p2"></span></div>
+          <div class="dw-meter"><div data-u="m2" style="background:var(--b)"></div></div>
+        </div>
+        <div class="dw-reading">
+          <div class="dw-label"><span>能量</span><span data-u="energy"></span></div>
+          <div class="dw-meter"><div data-u="battery"></div></div>
+          <div class="dw-ink" data-u="go"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="dw-state" aria-live="polite" data-u="detail">
+    <span class="dw-stat"><span class="dw-ink">补能 / 接触</span><span data-u="meals"></span></span>
+    <span class="dw-stat"><span class="dw-ink">上次接触</span><span data-u="event"></span></span>
+    <span class="dw-stat"><span class="dw-ink">下一步</span><span data-u="next"></span></span>
+  </div>
+  <div class="dw-track">
+    <div class="dw-label"><label for="dw24-time" data-u="time"></label><span class="dw-ink" data-u="until"></span></div>
+    <input type="range" min="0" max="1000" value="345" class="form-range" id="dw24-time" data-u="range" aria-label="查看任意一步">
+    <div class="dw-inline">
+      <button class="btn btn-primary" data-u="play">播放</button>
+      <button class="btn" data-u="prev" aria-label="前一步">上一步</button>
+      <button class="btn" data-u="nextStep" aria-label="后一步">下一步</button>
+      <div class="dw-fill"></div>
+      <label class="sr-only" for="dw24-speed">播放速度</label>
+      <select class="form-select" id="dw24-speed" data-u="speed"><option value="2">慢放</option><option value="6">正常</option><option value="24">快进</option></select>
+    </div>
+  </div>
+</div>
+<script>
+;(()=>{
+// Silin 24 · 小圆点。浏览器和 Node 运行同一份物理、学习和决策代码。
+// 每个世界的地图和复生位置固定。动作与外观随机数永远分流，避免分支改变后续抽样。
+const DotWorld = (() => {
+  'use strict'
+  const W=25,H=17,N=W*H, D=[1,W,-1,-W], MAX=1000, START=72, GAIN=26, WAIT=90, RANGE=5
+  const costs={F:1,L:.64,R:.64,S:.4}, modes=['wander','blind','always','steady','need','reversed']
+  const clamp=x=>Math.max(0,Math.min(1,x))
+  function mix(x){
+    x=Math.imul(x^(x>>>16),0x7feb352d)
+    x=Math.imul(x^(x>>>15),0x846ca68b)
+    return (x^(x>>>16))>>>0
+  }
+  function roll(seed,t,k){return mix(seed+Math.imul(t+1,0x9e3779b1)+Math.imul(k,0x85ebca77))/4294967296}
+  function create(seed,density=9){
+    const wall=new Uint8Array(N), kinds=new Uint8Array(N)
+    let n=0
+    const int=max=>Math.floor(roll(seed,n++,19)*max)
+    for(let i=0;i<N;i++)wall[i]=+(i%W===0||i%W===W-1||i<W||i>=N-W)
+    // 分散的小型隔墙。只接受仍连通、出生点仍开放的布局。
+    const start=(N-1)/2
+    for(let i=0;i<12;i++){
+      const len=2+int(4),step=int(2)?W:1
+      const y=2+int(H-4-(step===W?len-1:0)), x=2+int(W-4-(step===1?len-1:0))
+      const line=Array.from({length:len},(_,j)=>y*W+x+j*step)
+      if(line.some(p=>p===start||wall[p]||D.some(d=>wall[p+d])))continue
+      for(const p of line)wall[p]=1
+      const seen=new Set([start])
+      for(const p of seen)for(const d of D)if(!wall[p+d])seen.add(p+d)
+      if(seen.size+wall.reduce((a,b)=>a+b,0)!==N)for(const p of line)wall[p]=0
+    }
+    const cells=[]
+    for(let i=0;i<N;i++)if(!wall[i]&&i!==start)cells.push(i)
+    // 前缀相同，密度变化仅增删最后几对信号，既有位置和颜色保持不变。
+    const sites=[]
+    for(let i=0;i<density*2;i++){
+      const p=cells.splice(int(cells.length),1)[0]; sites.push(p); kinds[p]=1+i%2
+    }
+    return {seed,wall,kinds,sites,start,orient:Math.floor(4*roll(seed,0,7)),good:1+Math.floor(2*roll(seed,0,8)),cache:[]}
+  }
+  // 相对位置。用格子中心连线判遮挡；正穿墙角时检查两侧格，任何一侧有墙都挡住。
+  const rays=[]
+  for(let a=0;a<=RANGE;a++)for(let b=-RANGE;b<=RANGE;b++){
+    if(a*a+b*b>RANGE*RANGE||(!a&&!b))continue
+    let x=0,y=0,blocks=[],u=Math.abs(b),s=Math.sign(b)
+    while(x<a||y<u){
+      const l=(2*x+1)*u, r=(2*y+1)*a
+      if(l===r){blocks.push([x+1,y*s],[x,(y+1)*s]);x++;y++}
+      else if(l<r)x++
+      else y++
+      if(x!==a||y!==u)blocks.push([x,y*s])
+    }
+    rays.push({a,b,blocks})
+  }
+  // 把全图封在传感器后。控制器只接收局部坐标、是否有墙和当前可见的外观。
+  // 预先算好同一姿势下不随时间改变的射线和两种直角走法。
+  function geometry(w,p,d){
+    const key=p*4+d
+    if(w.cache[key])return w.cache[key]
+    const f=D[d],r=D[(d+1)%4],visible=[],open=new Set(),contacts=[]
+    for(const {a,b,blocks} of rays){
+      const q=p+a*f+b*r
+      if(blocks.some(([i,j])=>w.wall[p+i*f+j*r]))continue
+      visible.push({a,b,wall:!!w.wall[q]})
+      if(!w.wall[q])open.add(q)
+    }
+    for(const {a,b,wall} of visible){
+      if(wall)continue
+      const q=p+a*f+b*r
+      if(!w.kinds[q])continue
+      const across=Math.abs(b), turn=b>0?'R':'L',back=b>0?'L':'R'
+      const paths=[]
+      // 接下来几步是身体运动的显式先验，不把导航说成学出来的。
+      function route(seq){
+        let dir=d,at=p,cost=0;const via=[]
+        for(const action of seq){
+          cost+=costs[action]
+          if(action==='F'){
+            at+=D[dir]
+            if(!open.has(at))return
+            if(at!==q&&w.kinds[at])via.push(at)
+          }else dir=(dir+(action==='L'?3:1))%4
+        }
+        paths.push({seq,cost,via})
+      }
+      if(!b)route('F'.repeat(a))
+      else{
+        route('F'.repeat(a)+turn+'F'.repeat(across))
+        if(a)route(turn+'F'.repeat(across)+back+'F'.repeat(a))
+      }
+      contacts.push({q,a,b,kind:w.kinds[q],paths})
+    }
+    return w.cache[key]={visible,contacts,can:!w.wall[p+f]}
+  }
+  function sense(w,body){
+    const g=geometry(w,body.p,body.d),objects=[]
+    for(const c of g.contacts)if(body.ready[c.q]<=body.t){
+      const path=c.paths.find(x=>x.via.every(q=>body.ready[q]>body.t))
+      objects.push({a:c.a,b:c.b,kind:c.kind,seq:path?path.seq:'',cost:path?path.cost:Infinity})
+    }
+    return {can:g.can,visible:g.visible,objects}
+  }
+  // 2 → 4 → 1。两种外观为 one-hot。输出是一次接触能产生正补能的估计，
+  // 两色初值严格相同。镜像初始化只是为了让颜色置换实验没有权重先验差异。
+  function brain(){
+    const w=[.86,-.86,0,0, 0,0,.86,-.86, 0,0,0,0, 0,0,0,0, 0]
+    const h=new Float64Array(4)
+    function predict(k){
+      let z=w[16]
+      for(let j=0;j<4;j++){
+        h[j]=Math.tanh(w[4*(k-1)+j]+w[8+j])
+        z+=w[12+j]*h[j]
+      }
+      return 1/(1+Math.exp(-z))
+    }
+    const scores=[0,.5,.5]
+    function learn(k,got){
+      // 二元交叉熵对 logit 的梯度。只在碰到信号以后，读取实际能量差进行一次更新。
+      const delta=.90*(+got-predict(k))
+      for(let j=0;j<4;j++){
+        const t=delta*w[12+j]*(1-h[j]*h[j])
+        w[12+j]+=delta*h[j]; w[4*(k-1)+j]+=t; w[8+j]+=t
+      }
+      w[16]+=delta*.12
+      scores[1]=predict(1); scores[2]=predict(2)
+    }
+    return {w,scores,learn}
+  }
+  // 控制器不持有世界、绝对位置、真值、复生时间或完整地图。每步重新观察。
+  // 没有补能偏好时仍会自主游走；将可见信号带来的期望收益与运动额外开销比较。
+  function decide(eye,E,scores,mode,r0,r1,r2){
+    const H=mode==='always'?1:mode==='wander'?0:mode==='steady'?.35:clamp((86-E)/40)
+    let best=0,pick=null,ties=0
+    for(const o of eye.objects){
+      if(!o.seq)continue
+      const estimate=mode==='blind'?.5:scores[mode==='reversed'?3-o.kind:o.kind]
+      const value=H*GAIN*estimate-o.cost
+      if(value>best){best=value;pick=o;ties=1}
+      else if(value===best&&value>0&&r2<1/(++ties))pick=o
+    }
+    if(pick&&r0>=.08)return {action:pick.seq[0],plan:pick,H}
+    // 始终留 8% 自发运动，避免一次错误永久阻断所有接触。
+    const action=r1<.12?'S':eye.can&&r1<.72?'F':r1<(eye.can?.86:.56)?'L':'R'
+    return {action,plan:null,H}
+  }
+  function control(eye,E,scores,mode,seed,t){
+    return decide(eye,E,scores,mode,roll(seed,t,0),roll(seed,t,1),roll(seed,t,2))
+  }
+  function run(w,mode,opts={}){
+    const seed=w.seed,b={p:w.start,d:w.orient,E:START,ready:new Int32Array(N),t:0}
+    const net=brain(),frames=opts.trace?[]:null,food=opts.good??w.good,limit=opts.limit??MAX
+    let count=0,good=0,waste=0,first=0,switched=0,after=0,winsAfter=0,onset=null,cost=0
+    let event=0
+    const snapshot=(eye,act)=>({p:b.p,d:b.d,t:b.t,E:b.E,n:good,count,event,
+      scores:net.scores.slice(),active:w.sites.filter(q=>b.ready[q]<=b.t),
+      eye,act,good:opts.flip!==undefined&&b.t>=opts.flip?3-food:food})
+    while(b.t<limit&&b.E>0){
+      if(b.t===opts.flip)onset={E:b.E,p:b.p,d:b.d,n:good,scores:net.scores.slice()}
+      const effective=b.t>=opts.flip?3-food:food
+      const eye=sense(w,b),act=control(eye,b.E,net.scores,mode,seed,b.t)
+      if(frames)frames.push(snapshot(eye,act))
+      const a=act.action,prev=b.E
+      b.E-=costs[a];cost+=costs[a]
+      event=0
+      if(a==='L'||a==='R')b.d=(b.d+(a==='L'?3:1))%4
+      if(a==='F'&&eye.can){
+        b.p+=D[b.d]
+        const k=w.kinds[b.p]
+        if(k&&b.t>=b.ready[b.p]){
+          count++;b.ready[b.p]=b.t+1+WAIT
+          if(k===effective){
+            good++; if(!first)first=b.t+1
+            waste+=Math.max(0,b.E+GAIN-100)
+            b.E=Math.min(100,b.E+GAIN)
+          }
+          if(b.t>=opts.flip){after++;if(k===effective)winsAfter++}
+          const arrived=b.E>prev-costs[a]+1e-9 // 与扣除运动开销后的读数比，满能量时也能识别补充。
+          event=arrived?k:-k
+          if(!(b.t>=opts.freeze))net.learn(k,arrived)
+        }
+      }
+      b.t++;b.E=Math.max(0,b.E)
+      if(onset&&!switched&&net.scores[3-food]>net.scores[food])switched=b.t-opts.flip
+    }
+    if(frames)frames.push(snapshot(sense(w,b),null))
+    return {seed,mode,life:b.t,alive:b.E>0?1:0,E:b.E,count,good,first,waste,cost,
+            scores:net.scores.slice(),onset,after,winsAfter,switched,frames}
+  }
+  return {W,H,D,MAX,START,GAIN,WAIT,RANGE,modes,costs,mix,roll,create,brain,geometry,sense,decide,control,run}
+})()
+if(typeof module!=='undefined'&&module.exports)module.exports=DotWorld
+
+const root=document.getElementById('dot-lab-24')
+const el=Object.fromEntries(Array.from(root.querySelectorAll('[data-u]'),x=>[x.dataset.u,x]))
+const label={L:'左转',R:'右转',F:'前进',S:'停留'}
+const symbol=['','◆ A','◉ B'],N=DotWorld
+let map,episode,at=345,timer=0,condition='flip',seed=240001
+let selections=new Set(Array.from(el.mode.options,o=>o.value))
+const saved=()=>({modelContent:{seed,condition,step:at},privateContent:{speed:el.speed.value}})
+function persist(){
+  if(window.openai?.setWidgetState)window.openai.setWidgetState(saved()).catch(()=>{})
+}
+function restore(state){
+  stop()
+  const s=state?.modelContent||state||{}
+  if(Number.isInteger(s.seed)&&s.seed>=240001&&s.seed<=240512)seed=s.seed
+  if(selections.has(s.condition))condition=s.condition
+  const speed=state?.privateContent?.speed
+  if(['2','6','24'].includes(speed))el.speed.value=speed
+  load(Number.isInteger(s.step)?s.step:at)
+}
+function load(t){
+  if(el.seed.valueAsNumber!==seed)el.seed.value=seed
+  el.mode.value=condition
+  const swap=condition==='flip'||condition==='freeze'
+  map=N.create(seed)
+  episode=N.run(map,swap?'need':condition,{trace:true,flip:swap?300:undefined,freeze:condition==='freeze'?300:undefined})
+  el.range.max=episode.life
+  at=Math.max(0,Math.min(episode.life,t))
+  paint()
+}
+function field(canvas,f,local){
+  const c=canvas.getContext('2d')
+  const ink=getComputedStyle(el.ink).color,bg=getComputedStyle(el.bg).color
+  const colors=[null,...[1,2,3].map(k=>getComputedStyle(el['c'+k]).color)]
+  const series=i=>colors[i]
+  const width=canvas.getBoundingClientRect().width,cols=local?11:25,rows=local?6:17
+  if(!width)return
+  const size=width/cols,res=Math.max(1,Math.min(3,window.devicePixelRatio||1))
+  const cw=Math.round(width*res),ch=Math.round(rows*size*res)
+  if(canvas.width!==cw)canvas.width=cw
+  if(canvas.height!==ch)canvas.height=ch
+  c.setTransform(canvas.width/cols,0,0,canvas.height/rows,0,0)
+  c.clearRect(0,0,cols,rows)
+  function box(x,y,w,h,r,col,alpha=1){
+    c.fillStyle=col;c.globalAlpha=alpha;c.beginPath();c.roundRect(x,y,w,h,r);c.fill();c.globalAlpha=1
+  }
+  function circle(x,y,r,col,alpha=1){
+    c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fillStyle=col;c.globalAlpha=alpha;c.fill();c.globalAlpha=1
+  }
+  function tile(x,y,k){
+    const color=series(k)
+    circle(x,y,.48,color,.11)
+    if(k===1){
+      c.save();c.translate(x,y);c.rotate(Math.PI/4);box(-.235,-.235,.47,.47,.07,color);c.restore()
+    }else{
+      circle(x,y,.31,color);circle(x,y,.155,bg)
+    }
+  }
+  const xy=q=>[q%25+.5,Math.floor(q/25)+.5]
+  const offset=(a,b)=>f.p+a*N.D[f.d]+b*N.D[(f.d+1)%4]
+  const position=(a,b)=>local?[5.5+b,5.5-a]:xy(offset(a,b))
+  const wall=(x,y)=>box(x-.482,y-.482,.964,.964,.12,ink,.48)
+  box(0,0,cols,rows,0,ink,.032)
+  if(!local)for(let q=0;q<map.wall.length;q++){
+    const [x,y]=xy(q)
+    if(map.wall[q])wall(x,y)
+    else circle(x,y,.046,ink,.18)
+  }
+  for(const item of f.eye.visible){
+    const [x,y]=position(item.a,item.b)
+    if(item.wall){if(local)wall(x,y)}
+    else box(x-.496,y-.496,.992,.992,.07,series(3),local?.155:.12)
+  }
+  if(!local){
+    c.strokeStyle=series(3);c.lineWidth=.15;c.lineCap='round';c.lineJoin='round'
+    for(let j=Math.max(1,at-42);j<=at;j++){
+      c.globalAlpha=.82*(j-at+43)/43
+      c.beginPath();c.moveTo(...xy(episode.frames[j-1].p));c.lineTo(...xy(episode.frames[j].p));c.stroke()
+    }
+    c.globalAlpha=1
+    for(const q of f.active)tile(...xy(q),map.kinds[q])
+  }else for(const o of f.eye.objects)tile(...position(o.a,o.b),o.kind)
+  if(f.act?.plan){
+    const target=f.act.plan
+    const [x,y]=position(target.a,target.b)
+    c.strokeStyle=ink;c.lineWidth=.065;c.beginPath();c.arc(x,y,.46,0,2*Math.PI);c.stroke()
+  }
+  const [x,y]=position(0,0)
+  c.save();c.translate(x,y);c.rotate(local?-Math.PI/2:f.d*Math.PI/2)
+  circle(0,0,.73,series(3),.17);circle(0,0,.46,bg);circle(0,0,.38,ink)
+  if(f.E>0){
+    c.beginPath();c.moveTo(.86,0);c.lineTo(.49,-.23);c.lineTo(.49,.23);c.fillStyle=ink;c.fill()
+    circle(.125,0,.106,bg)
+  }else circle(0,0,.27,bg)
+  c.restore()
+}
+function paint(){
+  const f=episode.frames[at],swap=condition==='flip'||condition==='freeze'
+  el.range.value=at
+  el.time.textContent='第 '+at+' 步'
+  el.truth.textContent='当前补能物  '+symbol[f.good]
+  el.until.textContent=swap?(at<300?'第 300 步后交换 A / B':'已交换 '+(at-300)+' 步'):'补能信号不变'
+  el.prev.disabled=at===0
+  el.nextStep.disabled=at===episode.life
+  el.play.textContent=timer?'暂停':at===episode.life?'重播':'播放'
+  el.meals.textContent=f.n+' / '+f.count
+  el.energy.textContent=f.E.toFixed(1)
+  el.battery.style.width=f.E+'%'
+  el.battery.style.background=f.E<20?'var(--orange)':'var(--foreground)'
+  for(const k of [1,2]){
+    el['m'+k].style.width=f.scores[k]*100+'%'
+    el['p'+k].textContent=(f.scores[k]*100).toFixed(1)+'%'
+  }
+  let i=at
+  while(i>0&&!episode.frames[i].event)i--
+  const ev=episode.frames[i].event
+  el.event.textContent=i?i+' 步 · '+symbol[Math.abs(ev)]+(ev>0?' 补能':' 无效'):'尚无'
+  el.go.textContent=condition==='blind'||condition==='wander'?'预测不参与行动':condition==='reversed'?'交换两种预测值':condition==='freeze'&&at>=300?'经验已冻结':'持续学习'
+  el.next.textContent=f.act?label[f.act.action]+(f.act.plan?' · 趋向 '+symbol[f.act.plan.kind]:' · 游走'):f.E?'观察结束':'能量耗尽'
+  el.world.setAttribute('aria-label','第'+at+'步，朝'+['右','下','左','上'][f.d]+'，地图上还有'+f.active.length+'个信号')
+  el.eye.setAttribute('aria-label','视野内信号 '+(f.eye.objects.map(o=>symbol[o.kind]).join('，')||'无'))
+  field(el.world,f,false);field(el.eye,f,true)
+}
+function stop(){clearInterval(timer);timer=0;el.detail.setAttribute('aria-live','polite')}
+function play(){
+  if(at===episode.life)at=0
+  el.detail.setAttribute('aria-live','off')
+  timer=setInterval(()=>{
+    at=Math.min(at+1,episode.life)
+    if(at===episode.life){stop();persist()}
+    paint()
+  },1000/Number(el.speed.value))
+  paint()
+}
+function seek(t){stop();at=Math.max(0,Math.min(episode.life,t));paint()}
+el.play.onclick=()=>{if(timer){stop();paint();persist()}else play()}
+el.range.oninput=()=>seek(el.range.valueAsNumber)
+el.range.onchange=persist
+el.prev.onclick=()=>{seek(at-1);persist()}
+el.nextStep.onclick=()=>{seek(at+1);persist()}
+el.mode.onchange=()=>{stop();condition=el.mode.value;load(at);if(at===episode.life&&condition!=='freeze'&&condition!=='flip')seek(0);persist()}
+el.seed.onchange=()=>{
+  if(!el.seed.checkValidity()||!el.seed.value){el.seed.value=seed;return}
+  stop();seed=el.seed.valueAsNumber;load(0);persist()
+}
+el.speed.onchange=()=>{if(timer){stop();play()}else persist()}
+window.addEventListener('openai:set_globals',e=>{if(!timer&&e.detail?.globals?.widgetState)restore(e.detail.globals.widgetState)})
+window.addEventListener('pagehide',stop)
+restore(window.openai?.widgetState)
+new ResizeObserver(()=>paint()).observe(root)
+window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',paint)
+
+})()
+</script>
+</main>
+<aside>
+<p>拖动进度条看任意一步。浅色扇面是当前视野，细线是最近 42 步的轨迹，黑白小箭头指向正前方。信号外的细圈标出本步打算靠近的目标。</p>
+<p>世界编号 240001 至 240512。默认从第一个世界的第 345 步开始，可用“下一步”观察第 347 步接触失败之后的选择，再切换为“交换后冻结经验”对照。第 300 步结束时，A 与 B 交换作用，小圆点不会收到通知。</p>
+<p>每张地图都从零开始。两种信号的读数来自 17 个参数的小网络，表示对补能的估计，未做概率校准。遇到信号才更新。世界、视野与身体轨迹均在本地按相同种子重新计算，活到第 1000 步即结束观察。</p>
+</aside></body></html>

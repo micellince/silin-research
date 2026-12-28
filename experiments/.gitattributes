@@ -1,0 +1,5 @@
+# 原版基线校验脚本和逐字节重现需要统一换行符。
+research/** text eol=lf
+
+# 保留第 22 轮冻结源码的行尾空行，以便核验原始 SHA-256。
+research/22/*.py whitespace=-blank-at-eof

@@ -1,0 +1,957 @@
+{
+  "file_sha": "3e3d9aa70c59c35b0254553314e15a0df4a340a2aea7d3781b95c7d1944c7f5d",
+  "prior_score_sha": "9a214105ebc2dfd6534aabaed1372ff768593a79286698441fb86bac368d8b9e",
+  "previous": {
+    "BM25": {
+      "all10": 53.1107,
+      "any10": 65.9463,
+      "single": 67.9144,
+      "multi": 12.0988
+    },
+    "BGE": {
+      "all10": 54.4859,
+      "any10": 67.518,
+      "single": 68.1818,
+      "multi": 16.5432
+    },
+    "Fusion": {
+      "all10": 60.0524,
+      "any10": 73.8048,
+      "single": 74.5098,
+      "multi": 20.0
+    },
+    "RJ": {
+      "all10": 69.9847,
+      "any10": 83.5189,
+      "single": 84.6702,
+      "multi": 29.3004
+    }
+  },
+  "by_conversation": [
+    {
+      "ci": 0,
+      "docs": 419,
+      "queries": 149,
+      "multi": 37,
+      "codex": {
+        "unique_terms": 278,
+        "lookups": 441,
+        "no_term": 0,
+        "selected_empty": 0,
+        "different_from_raw": 2,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 149,
+            "all": 148,
+            "any": 148,
+            "multi": 37,
+            "single": 111
+          },
+          "returned_union": {
+            "n": 149,
+            "all": 85,
+            "any": 97,
+            "multi": 6,
+            "single": 79
+          },
+          "direct10": {
+            "n": 149,
+            "all": 68,
+            "any": 79,
+            "multi": 1,
+            "single": 67
+          },
+          "adjacent10": {
+            "n": 149,
+            "all": 78,
+            "any": 90,
+            "multi": 3,
+            "single": 75
+          }
+        }
+      },
+      "dsh": {
+        "unique_terms": 12,
+        "lookups": 172,
+        "no_term": 3,
+        "selected_empty": 0,
+        "different_from_raw": 1,
+        "capped_terms": 1,
+        "metrics": {
+          "text_overlap": {
+            "n": 149,
+            "all": 137,
+            "any": 138,
+            "multi": 36,
+            "single": 101
+          },
+          "returned_union": {
+            "n": 149,
+            "all": 8,
+            "any": 14,
+            "multi": 0,
+            "single": 8
+          },
+          "direct10": {
+            "n": 149,
+            "all": 3,
+            "any": 3,
+            "multi": 0,
+            "single": 3
+          },
+          "adjacent10": {
+            "n": 149,
+            "all": 3,
+            "any": 4,
+            "multi": 0,
+            "single": 3
+          }
+        }
+      }
+    },
+    {
+      "ci": 1,
+      "docs": 369,
+      "queries": 81,
+      "multi": 16,
+      "codex": {
+        "unique_terms": 156,
+        "lookups": 241,
+        "no_term": 0,
+        "selected_empty": 0,
+        "different_from_raw": 2,
+        "capped_terms": 1,
+        "metrics": {
+          "text_overlap": {
+            "n": 81,
+            "all": 78,
+            "any": 80,
+            "multi": 14,
+            "single": 64
+          },
+          "returned_union": {
+            "n": 81,
+            "all": 40,
+            "any": 48,
+            "multi": 2,
+            "single": 38
+          },
+          "direct10": {
+            "n": 81,
+            "all": 39,
+            "any": 47,
+            "multi": 1,
+            "single": 38
+          },
+          "adjacent10": {
+            "n": 81,
+            "all": 49,
+            "any": 58,
+            "multi": 2,
+            "single": 47
+          }
+        }
+      },
+      "dsh": {
+        "unique_terms": 10,
+        "lookups": 101,
+        "no_term": 3,
+        "selected_empty": 0,
+        "different_from_raw": 2,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 81,
+            "all": 77,
+            "any": 77,
+            "multi": 14,
+            "single": 63
+          },
+          "returned_union": {
+            "n": 81,
+            "all": 10,
+            "any": 15,
+            "multi": 0,
+            "single": 10
+          },
+          "direct10": {
+            "n": 81,
+            "all": 3,
+            "any": 3,
+            "multi": 0,
+            "single": 3
+          },
+          "adjacent10": {
+            "n": 81,
+            "all": 5,
+            "any": 6,
+            "multi": 0,
+            "single": 5
+          }
+        }
+      }
+    },
+    {
+      "ci": 2,
+      "docs": 663,
+      "queries": 152,
+      "multi": 38,
+      "codex": {
+        "unique_terms": 319,
+        "lookups": 453,
+        "no_term": 0,
+        "selected_empty": 0,
+        "different_from_raw": 3,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 152,
+            "all": 152,
+            "any": 152,
+            "multi": 38,
+            "single": 114
+          },
+          "returned_union": {
+            "n": 152,
+            "all": 59,
+            "any": 76,
+            "multi": 3,
+            "single": 56
+          },
+          "direct10": {
+            "n": 152,
+            "all": 55,
+            "any": 72,
+            "multi": 1,
+            "single": 54
+          },
+          "adjacent10": {
+            "n": 152,
+            "all": 62,
+            "any": 77,
+            "multi": 2,
+            "single": 60
+          }
+        }
+      },
+      "dsh": {
+        "unique_terms": 7,
+        "lookups": 169,
+        "no_term": 1,
+        "selected_empty": 0,
+        "different_from_raw": 2,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 152,
+            "all": 149,
+            "any": 150,
+            "multi": 36,
+            "single": 113
+          },
+          "returned_union": {
+            "n": 152,
+            "all": 3,
+            "any": 4,
+            "multi": 0,
+            "single": 3
+          },
+          "direct10": {
+            "n": 152,
+            "all": 2,
+            "any": 2,
+            "multi": 0,
+            "single": 2
+          },
+          "adjacent10": {
+            "n": 152,
+            "all": 2,
+            "any": 2,
+            "multi": 0,
+            "single": 2
+          }
+        }
+      }
+    },
+    {
+      "ci": 3,
+      "docs": 629,
+      "queries": 197,
+      "multi": 47,
+      "codex": {
+        "unique_terms": 388,
+        "lookups": 586,
+        "no_term": 0,
+        "selected_empty": 0,
+        "different_from_raw": 3,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 197,
+            "all": 197,
+            "any": 197,
+            "multi": 47,
+            "single": 150
+          },
+          "returned_union": {
+            "n": 197,
+            "all": 84,
+            "any": 103,
+            "multi": 8,
+            "single": 76
+          },
+          "direct10": {
+            "n": 197,
+            "all": 77,
+            "any": 94,
+            "multi": 4,
+            "single": 73
+          },
+          "adjacent10": {
+            "n": 197,
+            "all": 98,
+            "any": 115,
+            "multi": 5,
+            "single": 93
+          }
+        }
+      },
+      "dsh": {
+        "unique_terms": 17,
+        "lookups": 253,
+        "no_term": 0,
+        "selected_empty": 0,
+        "different_from_raw": 2,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 197,
+            "all": 193,
+            "any": 194,
+            "multi": 46,
+            "single": 147
+          },
+          "returned_union": {
+            "n": 197,
+            "all": 22,
+            "any": 38,
+            "multi": 0,
+            "single": 22
+          },
+          "direct10": {
+            "n": 197,
+            "all": 6,
+            "any": 7,
+            "multi": 0,
+            "single": 6
+          },
+          "adjacent10": {
+            "n": 197,
+            "all": 6,
+            "any": 7,
+            "multi": 0,
+            "single": 6
+          }
+        }
+      }
+    },
+    {
+      "ci": 4,
+      "docs": 680,
+      "queries": 177,
+      "multi": 50,
+      "codex": {
+        "unique_terms": 394,
+        "lookups": 527,
+        "no_term": 0,
+        "selected_empty": 0,
+        "different_from_raw": 4,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 177,
+            "all": 176,
+            "any": 177,
+            "multi": 49,
+            "single": 127
+          },
+          "returned_union": {
+            "n": 177,
+            "all": 81,
+            "any": 101,
+            "multi": 5,
+            "single": 76
+          },
+          "direct10": {
+            "n": 177,
+            "all": 75,
+            "any": 94,
+            "multi": 3,
+            "single": 72
+          },
+          "adjacent10": {
+            "n": 177,
+            "all": 91,
+            "any": 112,
+            "multi": 3,
+            "single": 88
+          }
+        }
+      },
+      "dsh": {
+        "unique_terms": 26,
+        "lookups": 230,
+        "no_term": 1,
+        "selected_empty": 0,
+        "different_from_raw": 2,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 177,
+            "all": 169,
+            "any": 171,
+            "multi": 48,
+            "single": 121
+          },
+          "returned_union": {
+            "n": 177,
+            "all": 15,
+            "any": 24,
+            "multi": 2,
+            "single": 13
+          },
+          "direct10": {
+            "n": 177,
+            "all": 5,
+            "any": 9,
+            "multi": 0,
+            "single": 5
+          },
+          "adjacent10": {
+            "n": 177,
+            "all": 5,
+            "any": 10,
+            "multi": 0,
+            "single": 5
+          }
+        }
+      }
+    },
+    {
+      "ci": 5,
+      "docs": 675,
+      "queries": 123,
+      "multi": 41,
+      "codex": {
+        "unique_terms": 260,
+        "lookups": 368,
+        "no_term": 0,
+        "selected_empty": 0,
+        "different_from_raw": 2,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 123,
+            "all": 123,
+            "any": 123,
+            "multi": 41,
+            "single": 82
+          },
+          "returned_union": {
+            "n": 123,
+            "all": 46,
+            "any": 60,
+            "multi": 2,
+            "single": 44
+          },
+          "direct10": {
+            "n": 123,
+            "all": 44,
+            "any": 56,
+            "multi": 1,
+            "single": 43
+          },
+          "adjacent10": {
+            "n": 123,
+            "all": 58,
+            "any": 71,
+            "multi": 0,
+            "single": 58
+          }
+        }
+      },
+      "dsh": {
+        "unique_terms": 12,
+        "lookups": 150,
+        "no_term": 1,
+        "selected_empty": 0,
+        "different_from_raw": 2,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 123,
+            "all": 122,
+            "any": 122,
+            "multi": 40,
+            "single": 82
+          },
+          "returned_union": {
+            "n": 123,
+            "all": 9,
+            "any": 14,
+            "multi": 0,
+            "single": 9
+          },
+          "direct10": {
+            "n": 123,
+            "all": 1,
+            "any": 2,
+            "multi": 0,
+            "single": 1
+          },
+          "adjacent10": {
+            "n": 123,
+            "all": 1,
+            "any": 2,
+            "multi": 0,
+            "single": 1
+          }
+        }
+      }
+    },
+    {
+      "ci": 6,
+      "docs": 689,
+      "queries": 149,
+      "multi": 33,
+      "codex": {
+        "unique_terms": 318,
+        "lookups": 441,
+        "no_term": 0,
+        "selected_empty": 0,
+        "different_from_raw": 2,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 149,
+            "all": 149,
+            "any": 149,
+            "multi": 33,
+            "single": 116
+          },
+          "returned_union": {
+            "n": 149,
+            "all": 59,
+            "any": 73,
+            "multi": 2,
+            "single": 57
+          },
+          "direct10": {
+            "n": 149,
+            "all": 52,
+            "any": 66,
+            "multi": 0,
+            "single": 52
+          },
+          "adjacent10": {
+            "n": 149,
+            "all": 69,
+            "any": 83,
+            "multi": 5,
+            "single": 64
+          }
+        }
+      },
+      "dsh": {
+        "unique_terms": 9,
+        "lookups": 209,
+        "no_term": 2,
+        "selected_empty": 0,
+        "different_from_raw": 2,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 149,
+            "all": 145,
+            "any": 146,
+            "multi": 31,
+            "single": 114
+          },
+          "returned_union": {
+            "n": 149,
+            "all": 6,
+            "any": 12,
+            "multi": 0,
+            "single": 6
+          },
+          "direct10": {
+            "n": 149,
+            "all": 1,
+            "any": 1,
+            "multi": 0,
+            "single": 1
+          },
+          "adjacent10": {
+            "n": 149,
+            "all": 3,
+            "any": 3,
+            "multi": 0,
+            "single": 3
+          }
+        }
+      }
+    },
+    {
+      "ci": 7,
+      "docs": 681,
+      "queries": 191,
+      "multi": 51,
+      "codex": {
+        "unique_terms": 368,
+        "lookups": 567,
+        "no_term": 0,
+        "selected_empty": 0,
+        "different_from_raw": 3,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 191,
+            "all": 191,
+            "any": 191,
+            "multi": 51,
+            "single": 140
+          },
+          "returned_union": {
+            "n": 191,
+            "all": 85,
+            "any": 112,
+            "multi": 8,
+            "single": 77
+          },
+          "direct10": {
+            "n": 191,
+            "all": 75,
+            "any": 101,
+            "multi": 1,
+            "single": 74
+          },
+          "adjacent10": {
+            "n": 191,
+            "all": 87,
+            "any": 116,
+            "multi": 3,
+            "single": 84
+          }
+        }
+      },
+      "dsh": {
+        "unique_terms": 15,
+        "lookups": 239,
+        "no_term": 0,
+        "selected_empty": 0,
+        "different_from_raw": 2,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 191,
+            "all": 184,
+            "any": 184,
+            "multi": 51,
+            "single": 133
+          },
+          "returned_union": {
+            "n": 191,
+            "all": 17,
+            "any": 35,
+            "multi": 0,
+            "single": 17
+          },
+          "direct10": {
+            "n": 191,
+            "all": 6,
+            "any": 9,
+            "multi": 0,
+            "single": 6
+          },
+          "adjacent10": {
+            "n": 191,
+            "all": 6,
+            "any": 11,
+            "multi": 0,
+            "single": 6
+          }
+        }
+      }
+    },
+    {
+      "ci": 8,
+      "docs": 509,
+      "queries": 153,
+      "multi": 51,
+      "codex": {
+        "unique_terms": 312,
+        "lookups": 456,
+        "no_term": 0,
+        "selected_empty": 0,
+        "different_from_raw": 2,
+        "capped_terms": 0,
+        "metrics": {
+          "text_overlap": {
+            "n": 153,
+            "all": 152,
+            "any": 153,
+            "multi": 50,
+            "single": 102
+          },
+          "returned_union": {
+            "n": 153,
+            "all": 64,
+            "any": 91,
+            "multi": 2,
+            "single": 62
+          },
+          "direct10": {
+            "n": 153,
+            "all": 57,
+            "any": 81,
+            "multi": 2,
+            "single": 55
+          },
+          "adjacent10": {
+            "n": 153,
+            "all": 61,
+            "any": 85,
+            "multi": 3,
+            "single": 58
+          }
+        }
+      },
+      "dsh": {
+        "unique_terms": 9,
+        "lookups": 191,
+        "no_term": 0,
+        "selected_empty": 0,
+        "different_from_raw": 2,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 153,
+            "all": 144,
+            "any": 153,
+            "multi": 42,
+            "single": 102
+          },
+          "returned_union": {
+            "n": 153,
+            "all": 9,
+            "any": 22,
+            "multi": 0,
+            "single": 9
+          },
+          "direct10": {
+            "n": 153,
+            "all": 2,
+            "any": 2,
+            "multi": 0,
+            "single": 2
+          },
+          "adjacent10": {
+            "n": 153,
+            "all": 2,
+            "any": 2,
+            "multi": 0,
+            "single": 2
+          }
+        }
+      }
+    },
+    {
+      "ci": 9,
+      "docs": 568,
+      "queries": 155,
+      "multi": 41,
+      "codex": {
+        "unique_terms": 319,
+        "lookups": 460,
+        "no_term": 0,
+        "selected_empty": 0,
+        "different_from_raw": 2,
+        "capped_terms": 2,
+        "metrics": {
+          "text_overlap": {
+            "n": 155,
+            "all": 154,
+            "any": 155,
+            "multi": 40,
+            "single": 114
+          },
+          "returned_union": {
+            "n": 155,
+            "all": 67,
+            "any": 86,
+            "multi": 10,
+            "single": 57
+          },
+          "direct10": {
+            "n": 155,
+            "all": 54,
+            "any": 70,
+            "multi": 5,
+            "single": 49
+          },
+          "adjacent10": {
+            "n": 155,
+            "all": 64,
+            "any": 80,
+            "multi": 4,
+            "single": 60
+          }
+        }
+      },
+      "dsh": {
+        "unique_terms": 19,
+        "lookups": 222,
+        "no_term": 1,
+        "selected_empty": 0,
+        "different_from_raw": 1,
+        "capped_terms": 1,
+        "metrics": {
+          "text_overlap": {
+            "n": 155,
+            "all": 149,
+            "any": 151,
+            "multi": 38,
+            "single": 111
+          },
+          "returned_union": {
+            "n": 155,
+            "all": 10,
+            "any": 13,
+            "multi": 0,
+            "single": 10
+          },
+          "direct10": {
+            "n": 155,
+            "all": 5,
+            "any": 6,
+            "multi": 0,
+            "single": 5
+          },
+          "adjacent10": {
+            "n": 155,
+            "all": 6,
+            "any": 8,
+            "multi": 0,
+            "single": 6
+          }
+        }
+      }
+    }
+  ],
+  "docs": 5882,
+  "queries": 1527,
+  "multi": 405,
+  "codex": {
+    "unique_terms": 3112,
+    "lookups": 4540,
+    "no_term": 0,
+    "selected_empty": 0,
+    "different_from_raw": 25,
+    "capped_terms": 17,
+    "text_overlap": {
+      "n": 1527,
+      "all": 1520,
+      "any": 1525,
+      "multi": 400,
+      "single": 1120,
+      "any_pct": 99.869,
+      "all_pct": 99.5416,
+      "single_pct": 99.8217,
+      "multi_pct": 98.7654
+    },
+    "returned_union": {
+      "n": 1527,
+      "all": 670,
+      "any": 847,
+      "multi": 48,
+      "single": 622,
+      "any_pct": 55.4682,
+      "all_pct": 43.8769,
+      "single_pct": 55.4367,
+      "multi_pct": 11.8519
+    },
+    "direct10": {
+      "n": 1527,
+      "all": 596,
+      "any": 760,
+      "multi": 19,
+      "single": 577,
+      "any_pct": 49.7708,
+      "all_pct": 39.0308,
+      "single_pct": 51.426,
+      "multi_pct": 4.6914
+    },
+    "adjacent10": {
+      "n": 1527,
+      "all": 717,
+      "any": 887,
+      "multi": 30,
+      "single": 687,
+      "any_pct": 58.0878,
+      "all_pct": 46.9548,
+      "single_pct": 61.2299,
+      "multi_pct": 7.4074
+    }
+  },
+  "dsh": {
+    "unique_terms": 136,
+    "lookups": 1936,
+    "no_term": 12,
+    "selected_empty": 0,
+    "different_from_raw": 18,
+    "capped_terms": 18,
+    "text_overlap": {
+      "n": 1527,
+      "all": 1469,
+      "any": 1486,
+      "multi": 382,
+      "single": 1087,
+      "any_pct": 97.315,
+      "all_pct": 96.2017,
+      "single_pct": 96.8806,
+      "multi_pct": 94.321
+    },
+    "returned_union": {
+      "n": 1527,
+      "all": 109,
+      "any": 191,
+      "single": 107,
+      "multi": 2,
+      "any_pct": 12.5082,
+      "all_pct": 7.1382,
+      "single_pct": 9.5365,
+      "multi_pct": 0.4938
+    },
+    "direct10": {
+      "n": 1527,
+      "all": 34,
+      "any": 44,
+      "single": 34,
+      "any_pct": 2.8815,
+      "all_pct": 2.2266,
+      "single_pct": 3.0303,
+      "multi_pct": 0.0
+    },
+    "adjacent10": {
+      "n": 1527,
+      "all": 39,
+      "any": 55,
+      "single": 39,
+      "any_pct": 3.6018,
+      "all_pct": 2.554,
+      "single_pct": 3.4759,
+      "multi_pct": 0.0
+    }
+  }
+}

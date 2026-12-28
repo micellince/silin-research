@@ -1,0 +1,98 @@
+<div id="dot-lab-24" class="tabular-nums">
+  <style>
+    #dot-lab-24 {--a:var(--viz-series-1);--b:var(--viz-series-2);--trail:var(--viz-series-3);color:var(--foreground);display:grid;gap:12px;min-width:0;max-width:924px;margin:auto;container-type:inline-size}
+    #dot-lab-24 .dw-top {display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-right:60px}
+    #dot-lab-24 .dw-top h2 {margin:0}
+    #dot-lab-24 .dw-tag {font-size:12px;letter-spacing:.14em;color:var(--muted-foreground)}
+    #dot-lab-24 .dw-layout {display:grid;grid-template-columns:minmax(0,2.18fr) minmax(0,1fr);align-items:start;gap:16px}
+    #dot-lab-24 .dw-side {display:grid;gap:10px}
+    #dot-lab-24 canvas {display:block;width:100%;border-radius:10px}
+    #dot-lab-24 .dw-label {display:flex;align-items:baseline;justify-content:space-between;gap:5px;flex-wrap:wrap}
+    #dot-lab-24 .dw-caption {margin-bottom:6px}
+    #dot-lab-24 .dw-ink {color:var(--muted-foreground);font-weight:400;font-size:12px}
+    #dot-lab-24 .dw-meter {height:6px;border-radius:6px;background:color-mix(in srgb,var(--foreground) 8%,transparent);overflow:hidden}
+    #dot-lab-24 .dw-meter>div {height:100%;background:var(--foreground)}
+    #dot-lab-24 .dw-reading {display:grid;gap:5px;align-content:start}
+    #dot-lab-24 .dw-mark {display:inline-block;margin-right:4px;font-size:15px;line-height:1}
+    #dot-lab-24 .dw-state {min-height:22px;display:flex;gap:4px 16px;align-items:baseline;flex-wrap:wrap}
+    #dot-lab-24 .dw-stat {display:inline-flex;gap:6px;align-items:baseline;white-space:nowrap}
+    #dot-lab-24 .dw-fill {flex:1 1 90px;min-width:0}
+    #dot-lab-24 .dw-led {display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}
+    #dot-lab-24 .dw-track {display:grid;gap:6px}
+    #dot-lab-24 .dw-grid {display:grid;gap:10px}
+    #dot-lab-24 .dw-step {flex:1;min-width:144px}
+    #dot-lab-24 .dw-inline {display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+    @container (max-width:575px){
+      #dot-lab-24 .dw-layout {grid-template-columns:minmax(0,1fr);gap:10px}
+      #dot-lab-24 .dw-side {grid-template-columns:1fr 1fr;align-items:start;gap:12px}
+      #dot-lab-24 .dw-top {padding-right:30px}
+      #dot-lab-24 .dw-top h2 {font-size:1.14em}
+    }
+  </style>
+  <span hidden aria-hidden="true"><i data-u="bg" style="color:var(--background)"></i><i data-u="ink" style="color:var(--foreground)"></i><i data-u="c1" style="color:var(--viz-series-1)"></i><i data-u="c2" style="color:var(--viz-series-2)"></i><i data-u="c3" style="color:var(--viz-series-3)"></i></span>
+  <div class="dw-top"><h2>小圆点的觅食实验</h2><span class="dw-tag">SILIN / 24</span></div>
+  <div class="viz-controls">
+    <label class="form-label">世界
+      <input class="form-control" data-u="seed" type="number" min="240001" max="240512" step="1" value="240001">
+    </label>
+    <label class="form-label">条件
+      <select class="form-select" data-u="mode">
+        <optgroup label="第 300 步后交换补能信号">
+          <option value="flip">交换后继续学习</option>
+          <option value="freeze">交换后冻结经验</option>
+        </optgroup>
+        <optgroup label="环境不变">
+          <option value="need">按饥饿调节</option>
+          <option value="blind">两种信号一视同仁</option>
+          <option value="wander">只游走，预测不参与</option>
+          <option value="always">始终最饿</option>
+          <option value="steady">固定出生时的食欲</option>
+          <option value="reversed">读反两种预测</option>
+        </optgroup>
+      </select>
+    </label>
+  </div>
+  <div class="dw-layout">
+    <div>
+      <div class="dw-label dw-caption"><span>世界全貌</span><span class="dw-ink" data-u="truth"></span></div>
+      <canvas data-u="world" role="img" aria-label="俯视地图，显示墙、两种信号、小圆点的朝向、最近轨迹与当前视野" style="aspect-ratio:25/17"></canvas>
+    </div>
+    <div class="dw-side">
+      <div>
+        <div class="dw-label dw-caption"><span>它的视野</span><span class="dw-ink">前方朝上</span></div>
+        <canvas data-u="eye" role="img" aria-label="小圆点当前的局部视觉，以自己为原点，前方朝上" style="aspect-ratio:11/6"></canvas>
+      </div>
+      <div class="dw-grid">
+        <div class="dw-reading">
+          <div class="dw-ink">接触后获得能量的预测</div>
+          <div class="dw-label"><span><span class="dw-mark" style="color:var(--a)">◆</span>A</span><span data-u="p1"></span></div>
+          <div class="dw-meter"><div data-u="m1" style="background:var(--a)"></div></div>
+          <div class="dw-label"><span><span class="dw-mark" style="color:var(--b)">◉</span>B</span><span data-u="p2"></span></div>
+          <div class="dw-meter"><div data-u="m2" style="background:var(--b)"></div></div>
+        </div>
+        <div class="dw-reading">
+          <div class="dw-label"><span>能量</span><span data-u="energy"></span></div>
+          <div class="dw-meter"><div data-u="battery"></div></div>
+          <div class="dw-ink" data-u="go"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="dw-state" aria-live="polite" data-u="detail">
+    <span class="dw-stat"><span class="dw-ink">补能 / 接触</span><span data-u="meals"></span></span>
+    <span class="dw-stat"><span class="dw-ink">上次接触</span><span data-u="event"></span></span>
+    <span class="dw-stat"><span class="dw-ink">下一步</span><span data-u="next"></span></span>
+  </div>
+  <div class="dw-track">
+    <div class="dw-label"><label for="dw24-time" data-u="time"></label><span class="dw-ink" data-u="until"></span></div>
+    <input type="range" min="0" max="1000" value="345" class="form-range" id="dw24-time" data-u="range" aria-label="查看任意一步">
+    <div class="dw-inline">
+      <button class="btn btn-primary" data-u="play">播放</button>
+      <button class="btn" data-u="prev" aria-label="前一步">上一步</button>
+      <button class="btn" data-u="nextStep" aria-label="后一步">下一步</button>
+      <div class="dw-fill"></div>
+      <label class="sr-only" for="dw24-speed">播放速度</label>
+      <select class="form-select" id="dw24-speed" data-u="speed"><option value="2">慢放</option><option value="6">正常</option><option value="24">快进</option></select>
+    </div>
+  </div>
+</div>

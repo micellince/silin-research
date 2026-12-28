@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紫球值得追吗？ · Silin 26</title>
+<style>
+:root {color-scheme:light dark;--background:light-dark(#ffffff,#17191c);--foreground:light-dark(#18232a,#e9eff0);--muted-foreground:light-dark(#51606b,#b5c1c8);--orange:light-dark(#be4c14,#ffa667);--line:light-dark(#d4dce0,#454b52);--viz-series-1:light-dark(#156daa,#65c1ff);--viz-series-2:light-dark(#c55c05,#ffac57);--purple:light-dark(#8051ce,#c6a4ff);--viz-series-3:light-dark(#108772,#40d4af)}
+*{box-sizing:border-box}
+body{font:15px/1.52 ui-sans-serif,system-ui,sans-serif;background:var(--background);color:var(--foreground);max-width:940px;margin:auto;padding:clamp(12px,4vw,36px)}
+h2{font-weight:600;letter-spacing:.01em;font-size:21px}
+.tabular-nums{font-variant-numeric:tabular-nums}
+.btn,.form-control,.form-select{font:inherit;border:1px solid var(--line);color:inherit;background:var(--background);border-radius:9px;min-height:40px;padding:6px 10px;max-width:100%}
+.btn-primary{background:var(--foreground);color:var(--background);border-color:transparent}
+.btn{cursor:pointer}
+.btn:hover{opacity:.8}
+.btn:disabled{opacity:.5}
+.form-control{width:9em}
+.form-range{width:100%;margin:0;accent-color:var(--foreground);min-height:24px}
+.viz-controls,.form-label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.viz-controls{gap:8px 22px}.controls26 label{display:grid;gap:2px}.form-check{display:flex;gap:5px;align-items:center}.form-check input{accent-color:var(--purple)}.controls26 label input{min-width:0}.form-select{font-size:14px}h2{margin:0}.row26 label{flex-wrap:wrap}.controls26 label{min-width:0}.controls26 label span{min-width:0}aside .form-label input[type=range]{max-width:450px}.read26{color:var(--foreground);font-weight:500}@media(pointer:coarse){.form-range,.btn,.form-check,.form-select{min-height:44px}}
+.form-label{color:var(--muted-foreground);font-size:14px}
+.sr-only{clip-path:inset(50%);position:absolute;width:1px;height:1px;overflow:hidden}
+aside{font-size:14px;color:var(--muted-foreground);border-top:1px solid var(--line);margin-top:24px;padding-top:12px;line-height:1.8}
+aside p{margin:0 0 8px}
+aside h2{margin:1em 0 .5em;color:var(--foreground);font-size:19px}
+aside p{margin:6px 0 12px}
+#fork{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#fork :is(th,td){text-align:right;border-bottom:1px solid var(--line);padding:9px 2px}
+#fork :is(th,td):first-child{text-align:left}
+#fork b{color:var(--foreground)}
+aside summary{cursor:pointer;font-weight:550;color:var(--foreground)}
+</style></head><body>
+<main></main>
+<aside>
+<div class="viz-controls">
+<label class="form-label">紫球方案<select class="form-select" id="scenario">
+<option value="main">+50 / −26，胜率 70%</option>
+<option value="half">+50 / −26，各半</option>
+<option value="sym">+50 / −50，各半</option>
+<option value="big26">+50 / −50，胜率 76%</option>
+<option value="old">旧版 ±2，各半</option>
+<option value="high">+50 / −26，胜率 80%</option>
+<option value="rise">+50 / −26，50% → 90%</option>
+<option value="fall">+50 / −26，90% → 50%</option>
+<option value="custom" disabled>手动设置</option>
+</select></label>
+<label class="form-label">世界编号<input id="worldID" class="form-control" type="number" min="250001" max="250512" step="1" value="250001"></label>
+<button type="button" id="story" class="btn">看第 207 步的选择</button>
+</div>
+<p>两张图的普通食物都补 26 点。第 60 步结束后，同样的六个位置出现紫球。左边的紫球固定补 26 点，右边按照上方规则结算。改变参数会以同一世界编号从头重算，保留当前回放进度。取消“全程同一胜率”可单独设置第 531 步起的胜率。</p>
+<p>“示例 · 第 711 步前”会切到世界 250017，恢复默认胜率与奖惩。此时浮动组有两条可走的路线通往普通食物。点“下一步”看它如何选择。另一例在世界 250014，第 207 步前视野里没有普通食物。</p>
+<p>小圆点只根据接触学到的原始均值选路，最开始每种颜色都按一次 13 点的经验计算。图中的期望按当前世界规则计算，只有观察者知道。实际净补能只统计紫球引起的能量变化，已经扣除装不下的部分，能量降到零就结束。当前能量还受普通食物、步费和外部补给影响。</p>
+<h2>同样的路费，剩多少能量值得选紫球？</h2>
+<label class="form-label">到达时剩余能量 <output id="energyBefore" class="read26"></output><input class="form-range" type="range" id="reserve" min="1" max="100" step="1" value="60"></label>
+<p class="read26" id="compare" aria-live="polite"></p>
+<p>这个计算只比较一次接触。它跟随浮动组当前的胜率，改动剩余能量不影响上方回放。比较长期生存，还要考虑下一颗食物在哪里、能否承受连续亏损。</p>
+<h2>同图配对的 512 个世界</h2>
+<p>下表是预先跑完的独立批次。无额外补给，最多 1,000 步。追逐率统计在紫球可见且有路可走的决策步中，把它选作目标的比例。最后一列只统计亏损当步直接耗尽能量的个体。</p>
+<table id="fork"><thead><tr><th>紫球条件</th><th>追逐率</th><th>活到终点</th><th>亏损致死</th></tr></thead><tbody>RESULT_ROWS</tbody></table>
+<p>Silin 26 · Orion · 全部在本地模拟。地图上的动作由程序生成，不能用来推断人类的风险偏好。</p>
+</aside>
+</body></html>

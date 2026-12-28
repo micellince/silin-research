@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紫球与绕路 · Silin 25</title>
+<style>
+:root {color-scheme:light dark;--background:light-dark(#ffffff,#17191c);--foreground:light-dark(#18232a,#e9eff0);--muted-foreground:light-dark(#51606b,#b5c1c8);--orange:light-dark(#be4c14,#ffa667);--line:light-dark(#d4dce0,#454b52);--viz-series-1:light-dark(#156daa,#65c1ff);--viz-series-2:light-dark(#c55c05,#ffac57);--purple:light-dark(#8051ce,#c6a4ff);--viz-series-3:light-dark(#108772,#40d4af)}
+*{box-sizing:border-box}
+body{font:15px/1.52 ui-sans-serif,system-ui,sans-serif;background:var(--background);color:var(--foreground);max-width:940px;margin:auto;padding:clamp(12px,4vw,36px)}
+h2{font-weight:600;letter-spacing:.01em;font-size:21px}
+.tabular-nums{font-variant-numeric:tabular-nums}
+.btn,.form-control,.form-select{font:inherit;border:1px solid var(--line);color:inherit;background:var(--background);border-radius:9px;min-height:40px;padding:6px 10px;max-width:100%}
+.btn-primary{background:var(--foreground);color:var(--background);border-color:transparent}
+.btn{cursor:pointer}
+.btn:hover{opacity:.8}
+.btn:disabled{opacity:.5}
+.form-control{width:9em}
+.form-range{width:100%;margin:0;accent-color:var(--foreground);min-height:24px}
+.viz-controls,.form-label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.viz-controls{gap:8px 22px}
+.form-label{color:var(--muted-foreground);font-size:14px}
+.sr-only{clip-path:inset(50%);position:absolute;width:1px;height:1px;overflow:hidden}
+aside{font-size:14px;color:var(--muted-foreground);border-top:1px solid var(--line);margin-top:24px;padding-top:12px;line-height:1.8}
+aside p{margin:0 0 8px}
+aside h2{margin:1em 0 .5em;color:var(--foreground);font-size:19px}
+aside p{margin:6px 0 12px}
+#fork{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#fork :is(th,td){text-align:right;border-bottom:1px solid var(--line);padding:9px 2px}
+#fork :is(th,td):first-child{text-align:left}
+#fork b{color:var(--foreground)}
+aside summary{cursor:pointer;font-weight:550;color:var(--foreground)}
+</style></head><body>
+<main><section id="d25" class="tabular-nums">
+<style>
+#d25{color:var(--foreground);container-type:inline-size;max-width:960px;margin:auto;display:grid;gap:14px}
+#d25 .dual25{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#d25 .row25{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px}
+#d25 .spread25{justify-content:space-between}
+#d25 .small25{font-size:12px;color:var(--muted-foreground)}
+#d25 .mono25{display:flex;gap:6px 14px;flex-wrap:wrap}
+#d25 .mono25 span{white-space:nowrap}
+#d25 canvas{width:100%;aspect-ratio:25/17;display:block;border-radius:9px}
+#d25 .sim25{display:grid;gap:6px}
+#d25 .b25{font-weight:500}
+#d25 .fill25{height:5px;background:color-mix(in srgb,var(--foreground) 9%,transparent);overflow:hidden;border-radius:5px}
+#d25 .fill25 i{display:block;height:100%;background:var(--viz-series-3)}
+#d25 .status25{display:flex;gap:6px 12px;flex-wrap:wrap}
+#d25 .var25{font-weight:500;color:var(--foreground)}
+#d25 .number25{font-weight:500;color:var(--purple)}
+#d25 .duo25{display:grid;align-content:start;gap:7px;min-width:0}
+#d25 .line25{display:flex;align-items:baseline;gap:4px;flex-wrap:wrap}
+#d25 .space25{flex:1}
+@container(max-width:560px){#d25 .dual25{grid-template-columns:minmax(0,1fr);gap:12px}#d25 .duo25{gap:4px}#d25 canvas{max-width:380px;margin:auto}}
+</style>
+<span hidden aria-hidden="true"><i data-f="ink" style="color:var(--foreground)"></i><i data-f="paper" style="color:var(--background)"></i><i data-f="purple" style="color:var(--purple)"></i><i data-f="food" style="color:var(--viz-series-1)"></i><i data-f="path" style="color:var(--viz-series-3)"></i></span>
+<div class="row25"><h2>同一颗紫球，两种经验</h2><span class="small25">SILIN  /  25</span></div>
+<div class="viz-controls">
+<label class="form-label">紫球的实际作用
+<select class="form-select" data-f="stake"><option value="2">各半概率 +2 或 −2</option><option value="18">各半概率 +18 或 −18</option><option value="0">碰到不加减</option><option value="sham">只传递 ±2 信号，不加减</option></select></label>
+<label class="form-label">外部补给
+<select class="form-select" data-f="supply"><option value="base">靠自己觅食</option><option value="buffer">每步补 0.6 点</option><option value="full">每步补满</option></select></label>
+</div>
+<div class="row25 small25"><span><span style="color:var(--viz-series-1)">◆</span> 食物 +26</span><span>○ 无效</span><span><span style="color:var(--purple)">●</span> 紫球</span><span>◎ 当前目标</span><span>浅色扇面为视野</span></div>
+<div class="dual25">
+<div class="duo25">
+<div class="row25 spread25"><span class="b25">只记是否补能</span><span class="small25">能量 <span class="var25" data-f="en0"></span></span></div>
+<div class="fill25"><i data-f="bar0"></i></div>
+<canvas role="img" data-f="c0" aria-label="只记补能与否的小圆点"></canvas>
+<div class="line25"><span class="small25">紫球估值</span><span class="number25" data-f="v0"></span><span class="space25"></span><span class="b25" data-f="act0"></span></div>
+<div class="mono25 small25"><span>触碰紫球 <b class="var25" data-f="cnt0"></b></span><span>紫球累计加减 <b class="var25" data-f="raw0"></b></span></div>
+</div>
+<div class="duo25">
+<div class="row25 spread25"><span class="b25">记下实际增减</span><span class="small25">能量 <span class="var25" data-f="en1"></span></span></div>
+<div class="fill25"><i data-f="bar1"></i></div>
+<canvas role="img" data-f="c1" aria-label="记录正负增减的小圆点"></canvas>
+<div class="line25"><span class="small25">紫球估值</span><span class="number25" data-f="v1"></span><span class="space25"></span><span class="b25" data-f="act1"></span></div>
+<div class="mono25 small25"><span>触碰紫球 <b class="var25" data-f="cnt1"></b></span><span>紫球累计加减 <b class="var25" data-f="raw1"></b></span></div>
+</div>
+</div>
+<div class="sim25">
+<div class="row25 spread25"><label for="d25time" data-f="tick"></label><span aria-live="polite" class="small25" data-f="split"></span></div>
+<input class="form-range" type="range" id="d25time" min="0" max="1000" value="235" data-f="range" aria-label="回放步数">
+<div class="row25">
+<button type="button" class="btn btn-primary" data-f="play">播放</button>
+<button type="button" class="btn" data-f="step">下一步</button>
+<button type="button" class="btn" data-f="jump">首次分岔</button>
+<span class="space25"></span>
+<button type="button" class="btn" data-f="world">下一个世界</button>
+<span class="small25" data-f="seed"></span>
+</div>
+</div>
+</section>
+<script>
+;(()=>{
+// Silin 24 · 小圆点。浏览器和 Node 运行同一份物理、学习和决策代码。
+// 每个世界的地图和复生位置固定。动作与外观随机数永远分流，避免分支改变后续抽样。
+const DotWorld = (() => {
+  'use strict'
+  const W=25,H=17,N=W*H, D=[1,W,-1,-W], MAX=1000, START=72, GAIN=26, WAIT=90, RANGE=5
+  const costs={F:1,L:.64,R:.64,S:.4}, modes=['wander','blind','always','steady','need','reversed']
+  const clamp=x=>Math.max(0,Math.min(1,x))
+  function mix(x){
+    x=Math.imul(x^(x>>>16),0x7feb352d)
+    x=Math.imul(x^(x>>>15),0x846ca68b)
+    return (x^(x>>>16))>>>0
+  }
+  function roll(seed,t,k){return mix(seed+Math.imul(t+1,0x9e3779b1)+Math.imul(k,0x85ebca77))/4294967296}
+  function create(seed,density=9){
+    const wall=new Uint8Array(N), kinds=new Uint8Array(N)
+    let n=0
+    const int=max=>Math.floor(roll(seed,n++,19)*max)
+    for(let i=0;i<N;i++)wall[i]=+(i%W===0||i%W===W-1||i<W||i>=N-W)
+    // 分散的小型隔墙。只接受仍连通、出生点仍开放的布局。
+    const start=(N-1)/2
+    for(let i=0;i<12;i++){
+      const len=2+int(4),step=int(2)?W:1
+      const y=2+int(H-4-(step===W?len-1:0)), x=2+int(W-4-(step===1?len-1:0))
+      const line=Array.from({length:len},(_,j)=>y*W+x+j*step)
+      if(line.some(p=>p===start||wall[p]||D.some(d=>wall[p+d])))continue
+      for(const p of line)wall[p]=1
+      const seen=new Set([start])
+      for(const p of seen)for(const d of D)if(!wall[p+d])seen.add(p+d)
+      if(seen.size+wall.reduce((a,b)=>a+b,0)!==N)for(const p of line)wall[p]=0
+    }
+    const cells=[]
+    for(let i=0;i<N;i++)if(!wall[i]&&i!==start)cells.push(i)
+    // 前缀相同，密度变化仅增删最后几对信号，既有位置和颜色保持不变。
+    const sites=[]
+    for(let i=0;i<density*2;i++){
+      const p=cells.splice(int(cells.length),1)[0]; sites.push(p); kinds[p]=1+i%2
+    }
+    return {seed,wall,kinds,sites,start,orient:Math.floor(4*roll(seed,0,7)),good:1+Math.floor(2*roll(seed,0,8)),cache:[]}
+  }
+  // 相对位置。用格子中心连线判遮挡；正穿墙角时检查两侧格，任何一侧有墙都挡住。
+  const rays=[]
+  for(let a=0;a<=RANGE;a++)for(let b=-RANGE;b<=RANGE;b++){
+    if(a*a+b*b>RANGE*RANGE||(!a&&!b))continue
+    let x=0,y=0,blocks=[],u=Math.abs(b),s=Math.sign(b)
+    while(x<a||y<u){
+      const l=(2*x+1)*u, r=(2*y+1)*a
+      if(l===r){blocks.push([x+1,y*s],[x,(y+1)*s]);x++;y++}
+      else if(l<r)x++
+      else y++
+      if(x!==a||y!==u)blocks.push([x,y*s])
+    }
+    rays.push({a,b,blocks})
+  }
+  // 把全图封在传感器后。控制器只接收局部坐标、是否有墙和当前可见的外观。
+  // 预先算好同一姿势下不随时间改变的射线和两种直角走法。
+  function geometry(w,p,d){
+    const key=p*4+d
+    if(w.cache[key])return w.cache[key]
+    const f=D[d],r=D[(d+1)%4],visible=[],open=new Set(),contacts=[]
+    for(const {a,b,blocks} of rays){
+      const q=p+a*f+b*r
+      if(blocks.some(([i,j])=>w.wall[p+i*f+j*r]))continue
+      visible.push({a,b,wall:!!w.wall[q]})
+      if(!w.wall[q])open.add(q)
+    }
+    for(const {a,b,wall} of visible){
+      if(wall)continue
+      const q=p+a*f+b*r
+      if(!w.kinds[q])continue
+      const across=Math.abs(b), turn=b>0?'R':'L',back=b>0?'L':'R'
+      const paths=[]
+      // 接下来几步是身体运动的显式先验，不把导航说成学出来的。
+      function route(seq){
+        let dir=d,at=p,cost=0;const via=[]
+        for(const action of seq){
+          cost+=costs[action]
+          if(action==='F'){
+            at+=D[dir]
+            if(!open.has(at))return
+            if(at!==q&&w.kinds[at])via.push(at)
+          }else dir=(dir+(action==='L'?3:1))%4
+        }
+        paths.push({seq,cost,via})
+      }
+      if(!b)route('F'.repeat(a))
+      else{
+        route('F'.repeat(a)+turn+'F'.repeat(across))
+        if(a)route(turn+'F'.repeat(across)+back+'F'.repeat(a))
+      }
+      contacts.push({q,a,b,kind:w.kinds[q],paths})
+    }
+    return w.cache[key]={visible,contacts,can:!w.wall[p+f]}
+  }
+  function sense(w,body){
+    const g=geometry(w,body.p,body.d),objects=[]
+    for(const c of g.contacts)if(body.ready[c.q]<=body.t){
+      const path=c.paths.find(x=>x.via.every(q=>body.ready[q]>body.t))
+      objects.push({a:c.a,b:c.b,kind:c.kind,seq:path?path.seq:'',cost:path?path.cost:Infinity})
+    }
+    return {can:g.can,visible:g.visible,objects}
+  }
+  // 2 → 4 → 1。两种外观为 one-hot。输出是一次接触能产生正补能的估计，
+  // 两色初值严格相同。镜像初始化只是为了让颜色置换实验没有权重先验差异。
+  function brain(){
+    const w=[.86,-.86,0,0, 0,0,.86,-.86, 0,0,0,0, 0,0,0,0, 0]
+    const h=new Float64Array(4)
+    function predict(k){
+      let z=w[16]
+      for(let j=0;j<4;j++){
+        h[j]=Math.tanh(w[4*(k-1)+j]+w[8+j])
+        z+=w[12+j]*h[j]
+      }
+      return 1/(1+Math.exp(-z))
+    }
+    const scores=[0,.5,.5]
+    function learn(k,got){
+      // 二元交叉熵对 logit 的梯度。只在碰到信号以后，读取实际能量差进行一次更新。
+      const delta=.90*(+got-predict(k))
+      for(let j=0;j<4;j++){
+        const t=delta*w[12+j]*(1-h[j]*h[j])
+        w[12+j]+=delta*h[j]; w[4*(k-1)+j]+=t; w[8+j]+=t
+      }
+      w[16]+=delta*.12
+      scores[1]=predict(1); scores[2]=predict(2)
+    }
+    return {w,scores,learn}
+  }
+  // 控制器不持有世界、绝对位置、真值、复生时间或完整地图。每步重新观察。
+  // 没有补能偏好时仍会自主游走；将可见信号带来的期望收益与运动额外开销比较。
+  function decide(eye,E,scores,mode,r0,r1,r2){
+    const H=mode==='always'?1:mode==='wander'?0:mode==='steady'?.35:clamp((86-E)/40)
+    let best=0,pick=null,ties=0
+    for(const o of eye.objects){
+      if(!o.seq)continue
+      const estimate=mode==='blind'?.5:scores[mode==='reversed'?3-o.kind:o.kind]
+      const value=H*GAIN*estimate-o.cost
+      if(value>best){best=value;pick=o;ties=1}
+      else if(value===best&&value>0&&r2<1/(++ties))pick=o
+    }
+    if(pick&&r0>=.08)return {action:pick.seq[0],plan:pick,H}
+    // 始终留 8% 自发运动，避免一次错误永久阻断所有接触。
+    const action=r1<.12?'S':eye.can&&r1<.72?'F':r1<(eye.can?.86:.56)?'L':'R'
+    return {action,plan:null,H}
+  }
+  function control(eye,E,scores,mode,seed,t){
+    return decide(eye,E,scores,mode,roll(seed,t,0),roll(seed,t,1),roll(seed,t,2))
+  }
+  function run(w,mode,opts={}){
+    const seed=w.seed,b={p:w.start,d:w.orient,E:START,ready:new Int32Array(N),t:0}
+    const net=brain(),frames=opts.trace?[]:null,food=opts.good??w.good,limit=opts.limit??MAX
+    let count=0,good=0,waste=0,first=0,switched=0,after=0,winsAfter=0,onset=null,cost=0
+    let event=0
+    const snapshot=(eye,act)=>({p:b.p,d:b.d,t:b.t,E:b.E,n:good,count,event,
+      scores:net.scores.slice(),active:w.sites.filter(q=>b.ready[q]<=b.t),
+      eye,act,good:opts.flip!==undefined&&b.t>=opts.flip?3-food:food})
+    while(b.t<limit&&b.E>0){
+      if(b.t===opts.flip)onset={E:b.E,p:b.p,d:b.d,n:good,scores:net.scores.slice()}
+      const effective=b.t>=opts.flip?3-food:food
+      const eye=sense(w,b),act=control(eye,b.E,net.scores,mode,seed,b.t)
+      if(frames)frames.push(snapshot(eye,act))
+      const a=act.action,prev=b.E
+      b.E-=costs[a];cost+=costs[a]
+      event=0
+      if(a==='L'||a==='R')b.d=(b.d+(a==='L'?3:1))%4
+      if(a==='F'&&eye.can){
+        b.p+=D[b.d]
+        const k=w.kinds[b.p]
+        if(k&&b.t>=b.ready[b.p]){
+          count++;b.ready[b.p]=b.t+1+WAIT
+          if(k===effective){
+            good++; if(!first)first=b.t+1
+            waste+=Math.max(0,b.E+GAIN-100)
+            b.E=Math.min(100,b.E+GAIN)
+          }
+          if(b.t>=opts.flip){after++;if(k===effective)winsAfter++}
+          const arrived=b.E>prev-costs[a]+1e-9 // 与扣除运动开销后的读数比，满能量时也能识别补充。
+          event=arrived?k:-k
+          if(!(b.t>=opts.freeze))net.learn(k,arrived)
+        }
+      }
+      b.t++;b.E=Math.max(0,b.E)
+      if(onset&&!switched&&net.scores[3-food]>net.scores[food])switched=b.t-opts.flip
+    }
+    if(frames)frames.push(snapshot(sense(w,b),null))
+    return {seed,mode,life:b.t,alive:b.E>0?1:0,E:b.E,count,good,first,waste,cost,
+            scores:net.scores.slice(),onset,after,winsAfter,switched,frames}
+  }
+  return {W,H,D,MAX,START,GAIN,WAIT,RANGE,modes,costs,mix,roll,create,brain,geometry,sense,decide,control,run}
+})()
+if(typeof module!=='undefined'&&module.exports)module.exports=DotWorld
+
+// 25 · 兼容浏览器和 Node。地图、视野、动作及饥饿均来自 24 的冻结副本。
+const Lab25 = (() => {
+  'use strict'
+  const W = typeof DotWorld !== 'undefined' ? DotWorld : require('./original24.js')
+  const {roll, GAIN, WAIT, MAX, START, costs, D} = W
+  const START_RISK=60
+  const NEW=3
+  // 三个独热输入各有一个权重，输出的单位是能量。两组的区别仅在学习目标。
+  // 空白经验给可能的物体相同初值，避免写入对特定颜色的追求。
+  function beliefs(readout,prior=1) {
+    const n=[0,prior,prior,prior], v=[0,13,13,13]
+    function see(k,delta) {
+      const y=readout==='sign' ? (delta>0 ? GAIN : 0) : delta
+      v[k]+=(y-v[k])/++n[k]
+    }
+    return {n,v,see}
+  }
+  function make(seed) {
+    const w=W.create(seed,12)
+    w.purple=w.sites.slice(18)
+    for(const q of w.purple)w.kinds[q]=NEW
+    return w
+  }
+  // 首次出现后，每次紫球接触用外生的地点 × 时刻随机数，不向控制器透露。
+  function amount(seed,t,q,A){return (roll(seed,t,100+q)<.5?1:-1)*A}
+  function life(w,readout,A,supply,trace=false,sham=false){
+    const b={p:w.start,d:w.orient,E:START,t:0,ready:new Int32Array(W.W*W.H)}
+    for(const q of w.purple)b.ready[q]=START_RISK
+    const net=beliefs(readout),frames=trace?[]:null
+    const out={seed:w.seed,readout,A,supply,visible:0,aim:0,early:0,touch:0,directed:0,
+      wins:0,losses:0,raw:0,absorbed:0,first:0,hitFood:0,extra:0,spent:0,spill:0,totalIntake:0}
+    let last=null
+    function snap(eye,act){
+      return {t:b.t,p:b.p,d:b.d,E:b.E,active:w.sites.filter(q=>b.ready[q]<=b.t),
+        act,last,eye,values:net.v.slice(),count:out.touch,aim:out.aim,raw:out.raw}
+    }
+    while(b.E>0&&b.t<MAX){
+      const add=Math.min(100-b.E,supply==='full'?100:supply==='buffer'?.6:0)
+      out.extra+=add;b.E+=add
+      const eye=W.sense(w,b)
+      const scores=net.v.map(x=>x/GAIN)
+      const act=W.control(eye,b.E,scores,'need',w.seed,b.t)
+      if(frames)frames.push(snap(eye,act))
+      if(eye.objects.some(o=>o.kind===NEW&&o.seq))out.visible++
+      const aims=act.plan?.kind===NEW
+      if(aims){out.aim++;if(b.t<120)out.early++}
+      const a=act.action
+      b.E-=costs[a];out.spent+=costs[a]
+      if(a==='L'||a==='R')b.d=(b.d+(a==='L'?3:1))%4
+      if(a==='F'&&eye.can){
+        b.p+=D[b.d]
+        const k=w.kinds[b.p]
+        if(k&&b.t>=b.ready[b.p]){
+          const sensed=k===NEW?amount(w.seed,b.t,b.p,A):k===w.good?GAIN:0
+          const delta=sham&&k===NEW?0:sensed
+          const room=100-b.E
+          b.ready[b.p]=b.t+1+WAIT
+          // 身体能读到入口处的原始剂量。容量限制只影响实际储存，额外补能不入学习。
+          net.see(k,sensed)
+          if(k===NEW){
+            out.touch++;if(aims)out.directed++
+            if(delta>0)out.wins++;if(delta<0)out.losses++
+            out.raw+=delta;out.absorbed+=Math.min(delta,room)
+            if(!out.first)out.first=b.t+1
+            last={t:b.t+1,delta,aims,kind:k}
+          }else if(k===w.good)out.hitFood++
+          out.totalIntake+=delta
+          out.spill+=Math.max(0,delta-room)
+          b.E=Math.min(100,b.E+delta)
+        }
+      }
+      b.t++;b.E=Math.max(0,b.E)
+    }
+    if(frames)frames.push(snap(W.sense(w,b),null))
+
+    return {row:{...out,life:b.t,alive:+(b.E>0),end:b.E,estimate:net.v[NEW]},frames}
+  }
+  // 配平对照。两边均只需转身一步再走两格。0 收益的熟悉物与风险物。
+  // 使用 24 的同一控制器，包括没有正目标时的游走及 8% 自发运动。
+  function pair(seed,readout,A,history,E,side){
+    const b=beliefs(readout,0)
+    for(let i=0;i<16;i++){
+      b.see(1,0)
+      if(history!=='new')b.see(NEW,i%2?A:-A)
+    }
+    const eye={can:true,objects:[{kind:side<0?NEW:1,seq:'LFF',cost:2.64},
+                                {kind:side>0?NEW:1,seq:'RFF',cost:2.64}]}
+    const act=W.control(eye,E,b.v.map(x=>x/GAIN),'need',seed,7012)
+    return {target:+(act.plan?.kind===NEW),turn:+(act.action===(side<0?'L':'R')),v:b.v[NEW]}
+  }
+  // 岔路实验，首选 0 放弃、1 直接吃、2 支付绕路费。
+  // 单独的线性预测器有三个首选和两条线索下的各两个条件选择。
+  // 只从自己执行的动作学习。真线索与假线索调用完全相同的选择器。
+  function pick(values,eps,seed,t,lane){
+    if(roll(seed,t,lane)<eps)return Math.floor(roll(seed,t,lane+1)*values.length)
+    const best=Math.max(...values), ties=[]
+    for(let i=0;i<values.length;i++)if(Math.abs(values[i]-best)<1e-9)ties.push(i)
+    return ties[Math.floor(roll(seed,t,lane+2)*ties.length)]
+  }
+  function junction(seed,A,fee,info,details=false){
+    const root=[0,0,0],after=[[0,0],[0,0]]
+    const rn=[0,0,0],an=[[0,0],[0,0]]
+    const polarity=roll(seed,1,710)<.5?1:0
+    const train=1600,evalN=256
+    let paid=0,eat=0,skip=0,net=0,wins=0,losses=0,signalHits=0,signalEat=0
+    const log=details?[]:null
+    for(let t=0;t<train+evalN;t++){
+      const learn=t<train,eps=learn?.15:0
+      const choice=pick(root,eps,seed,t,801)
+      // 世界只在首选之后提供线索。训练和评估分处不同时间索引。
+      const good=+(roll(seed,t,721)<.5)
+      const sign=good?1:-1
+      const signal=info==='sham'?+(roll(seed,t,723)<.5):(good^polarity)
+      let take=+(choice===1)
+      if(choice===2)take=info==='locked'?1:pick(after[signal],eps,seed,t,811)
+      const got=take*sign*A
+      const gain=got-(choice===2?fee:0)
+      if(learn){
+        // 支付已为沉没成本。二次选择只学下一步回报，首选学习包含绕路费的净值。
+        if(choice===2&&info!=='locked'){
+          const q=after[signal]
+          q[take]+=(got-q[take])/++an[signal][take]
+        }
+        root[choice]+=(gain-root[choice])/++rn[choice]
+      }else{
+        if(choice===2){paid++;signalHits+=+(take===good);signalEat+=take}
+        if(choice===1)eat++
+        if(choice===0)skip++
+        wins+=+(got>0);losses+=+(got<0)
+        net+=gain
+      }
+      if(log)log.push({t:t+1,choice,signal:choice===2?signal:null,take,got,gain,root:root.slice()})
+    }
+    return {row:{seed,A,fee,info,paid,eat,skip,wins,losses,net,signalHits,signalEat,
+       learnedEat:root[1],learnedPeek:root[2],trainingLooks:rn[2]},log}
+  }
+  return {make,life,beliefs,pair,junction,amount,START_RISK}
+})()
+if(typeof module!=='undefined'&&module.exports)module.exports=Lab25
+
+const root=document.getElementById('d25')
+const el=Object.fromEntries(Array.from(root.querySelectorAll('[data-f]'),x=>[x.dataset.f,x]))
+const W=DotWorld,L=Lab25
+const names={F:'前进',R:'右转',L:'左转',S:'停留'}
+let seed=250001,at=235,timer=0,map,rs,split,end
+function reset(t) {
+  stop()
+  map=L.make(seed)
+  const sham=el.stake.value==='sham',A=sham?2:+el.stake.value
+  rs=['sign','net'].map(key=>L.life(map,key,A,el.supply.value,true,sham).frames)
+  end=Math.max(rs[0].length,rs[1].length)-1
+  const common=Math.min(rs[0].length,rs[1].length)-1
+  split=rs[0].findIndex((f,i)=>i<common&&f.act.action!==rs[1][i].act.action)
+  el.range.max=end
+  el.seed.textContent='世界 '+seed
+  el.jump.disabled=split<0
+  el.split.textContent=split<0?'共同存活期动作一致':'第 '+split+' 步后首次分岔'
+  at=Math.min(end,Math.max(0,t==null?(split<0?60:split):t))
+  paint()
+}
+function draw(i,colors) {
+  const list=rs[i],frame=list[Math.min(at,list.length-1)],canvas=el['c'+i],c=canvas.getContext('2d')
+  const {t,p,d,E,act}=frame
+  const px=canvas.getBoundingClientRect().width*Math.min(3,window.devicePixelRatio||1)
+  const width=Math.round(px),height=Math.round(px*W.H/W.W)
+  const {ink,paper,purple,food,path}=colors
+  if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height}
+  if(!width)return
+  c.setTransform(width/W.W,0,0,height/W.H,0,0)
+  c.clearRect(0,0,W.W,W.H)
+  const xy=q=>[q%W.W+.5,Math.floor(q/W.W)+.5]
+  function rect(x,y,w,h,r,col,a){
+    c.beginPath();c.roundRect(x,y,w,h,r);c.globalAlpha=a;c.fillStyle=col;c.fill();c.globalAlpha=1
+  }
+  function circ(x,y,r,col,a=1){
+    c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fillStyle=col;c.globalAlpha=a;c.fill();c.globalAlpha=1
+  }
+  rect(0,0,W.W,W.H,0,ink,.036)
+  for(let q=0;q<map.wall.length;q++){
+    const [x,y]=xy(q)
+    if(map.wall[q])rect(x-.486,y-.486,.972,.972,.11,ink,.42)
+    else circ(x,y,.041,ink,.19)
+  }
+  const locate=o=>xy(p+W.D[d]*o.a+W.D[(d+1)%4]*o.b)
+  for(const o of frame.eye.visible){
+    const [x,y]=locate(o)
+    if(!o.wall)rect(x-.488,y-.488,.976,.976,.07,path,.15)
+  }
+  c.lineCap='round'
+  for(let n=Math.max(1,t-39);n<=t;n++){
+    c.beginPath();c.moveTo(...xy(list[n-1].p));c.lineTo(...xy(list[n].p))
+    c.globalAlpha=.85*(40+n-t)/40;c.lineWidth=.17;c.strokeStyle=path;c.stroke()
+  }
+  c.globalAlpha=1
+  for(const q of frame.active){
+    const [x,y]=xy(q),k=map.kinds[q]
+    if(k===3){
+      circ(x,y,.47,purple,.17);circ(x,y,.31,purple);circ(x-.07,y-.09,.075,paper,.63)
+    }else if(k===map.good){
+      c.save();c.translate(x,y);c.rotate(Math.PI/4);rect(-.235,-.235,.47,.47,.07,food,1);c.restore()
+    }else{circ(x,y,.25,ink,.55);circ(x,y,.147,paper)}
+  }
+  if(act?.plan){
+    c.beginPath();c.arc(...locate(act.plan),.475,0,2*Math.PI);c.strokeStyle=ink;c.lineWidth=.085;c.stroke()
+  }
+  c.save();c.translate(...xy(p));c.rotate(d*Math.PI/2)
+  circ(0,0,.7,path,.22);circ(0,0,.49,paper);circ(0,0,.404,ink)
+  if(E>0){
+    c.beginPath();c.moveTo(.94,0);c.lineTo(.51,-.28);c.lineTo(.51,.28);c.fillStyle=ink;c.fill();circ(.12,0,.11,paper)
+  }else circ(0,0,.27,paper)
+  c.restore()
+  const goal=act?.plan?.kind
+  const target=goal===3?'紫球':goal===map.good?'食物':goal?'无效球':'游走'
+  const action=act?(names[act.action]+' · '+target):(E===0?'第 '+t+' 步耗尽':'观察结束')
+  el['act'+i].textContent=action
+  el['en'+i].textContent=E.toFixed(1)
+  el['bar'+i].style.width=E+'%'
+  el['raw'+i].textContent=(frame.raw>0?'+':'')+frame.raw
+  el['cnt'+i].textContent=frame.count+' 次'
+  el['v'+i].textContent=t<60?'未出现':frame.values[3].toFixed(2)
+  canvas.setAttribute('aria-label',(i?'记录实际增减':'只记是否补能')+'，第 '+t+' 步，'+action)
+}
+function paint(){
+  const palette=Object.fromEntries(['ink','paper','purple','path','food'].map(k=>[k,getComputedStyle(el[k]).color]))
+  el.tick.textContent='第 '+at+' / '+end+' 步'
+  el.range.value=at
+  el.step.disabled=at===end
+  el.play.textContent=timer?'暂停':at===end?'重播':'播放'
+  draw(0,palette);draw(1,palette)
+}
+function save(){
+  if(window.openai?.setWidgetState)window.openai.setWidgetState({modelContent:{seed,at,stake:el.stake.value,supply:el.supply.value},privateContent:null}).catch(()=>{})
+}
+function hydrate(value){
+  const s=value?.modelContent||value||{}
+  if(Number.isInteger(s.seed)&&s.seed>=250001&&s.seed<=250512)seed=s.seed
+  for(const key of ['stake','supply'])if(Array.from(el[key].options).some(o=>o.value===s[key]))el[key].value=s[key]
+  reset(Number.isInteger(s.at)?s.at:at)
+}
+function stop(){clearInterval(timer);timer=0}
+function seek(t){stop();at=Math.max(0,Math.min(t,end));paint()}
+el.play.onclick=()=>{
+  if(timer){stop();paint();save();return}
+  if(at===end)at=0
+  timer=setInterval(()=>{at++;if(at>=end){stop();save()}paint()},140)
+  paint()
+}
+el.range.oninput=()=>seek(el.range.valueAsNumber)
+el.range.onchange=save
+el.step.onclick=()=>{seek(at+1);save()}
+el.jump.onclick=()=>{seek(split);save()}
+el.world.onclick=()=>{seed=seed<250512?seed+1:250001;reset();save()}
+el.stake.onchange=el.supply.onchange=()=>{reset();save()}
+window.addEventListener('pagehide',stop)
+window.addEventListener('openai:set_globals',e=>{if(!timer&&e.detail?.globals?.widgetState)hydrate(e.detail.globals.widgetState)})
+hydrate(window.openai?.widgetState)
+new ResizeObserver(paint).observe(root)
+window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',paint)
+
+})()
+</script>
+</main>
+<aside>
+<details open><summary>怎么读这两个世界</summary>
+<p>两个圆点从相同位置出发，走法、能耗、视野和自发运动的随机数都相同。第 60 步结束，六颗紫球出现。它们每次接触才结算，不知道哪次赚、哪次亏。两组初始都把陌生球估成 13 点。左边把任何正反馈都按普通食物的 26 点学习，把失去能量也当作没获得。右边按实际正负数学习。累计加减按未截断的紫球剂量相加，未扣运动费。</p>
+<p>世界 250001 的首次分岔发生在第 235 步结束时。选择“每步补满”可以观察同样的算法在没有食欲时怎么走。选择“只传递信号”时，两边身体都不因紫球加减能量，学习时仍接收原来的正负信号。</p>
+</details>
+<h2>值得绕路去看一眼吗？</h2>
+<p>以下是另一组独立岔路实验，和上方地图分开。每轮选放弃、直接吃，或先花能量看线索。每一条件训练 512 个体，再冻结学习，每个测试 256 次。选择一组条件查看实际绕路率与每轮净收益。</p>
+<div class="viz-controls">
+<label class="form-label">紫球<select id="fa" class="form-select"><option>2</option><option selected>18</option></select>点，正负各半</label>
+<label class="form-label">绕路费<select id="fc" class="form-select"><option>0.5</option><option selected>2</option><option>6</option><option>10</option></select>点</label>
+</div>
+<table id="fork"><thead><tr><th>线索条件</th><th>绕路率</th><th>每轮净能量</th></tr></thead>
+<tbody><tr><td>准确，能改选</td><td id="useRate"></td><td id="useNet"></td></tr>
+<tr><td>随机，能改选</td><td id="shamRate"></td><td id="shamNet"></td></tr>
+<tr><td>准确，必须吃</td><td id="lockedRate"></td><td id="lockedNet"></td></tr></tbody></table>
+<p id="value" aria-live="polite"></p>
+<p>Silin 25 · Orion · 本地仿真。箭头和选择都由程序与学习结果生成。没有赋予主观体验，也不能从这些数字推断人的行为。</p>
+</aside>
+<script>
+const data25={"2/0.5/use":{"n":512,"paid":{"mean":0.988281,"ci95":[0.97895,0.997612]},"paidMajority":506,"net":{"mean":0.497986,"ci95":[0.490165,0.505807]},"eat":0.007813,"skip":0.003906,"wins":65565,"losses":545,"paidRounds":129536},"2/0.5/sham":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.001343,"ci95":[-0.003389,0.006075]},"eat":0.185516,"skip":0.814484,"wins":12202,"losses":12114,"paidRounds":0},"2/0.5/locked":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.001831,"ci95":[-0.002981,0.006643]},"eat":0.185516,"skip":0.814484,"wins":12218,"losses":12098,"paidRounds":0},"2/2/use":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.001251,"ci95":[-0.003599,0.006102]},"eat":0.189423,"skip":0.810577,"wins":12455,"losses":12373,"paidRounds":0},"2/2/sham":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.001251,"ci95":[-0.003599,0.006102]},"eat":0.189423,"skip":0.810577,"wins":12455,"losses":12373,"paidRounds":0},"2/2/locked":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.001251,"ci95":[-0.003599,0.006102]},"eat":0.189423,"skip":0.810577,"wins":12455,"losses":12373,"paidRounds":0},"2/6/use":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.001312,"ci95":[-0.003537,0.006161]},"eat":0.187469,"skip":0.812531,"wins":12329,"losses":12243,"paidRounds":0},"2/6/sham":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.001312,"ci95":[-0.003537,0.006161]},"eat":0.187469,"skip":0.812531,"wins":12329,"losses":12243,"paidRounds":0},"2/6/locked":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.001312,"ci95":[-0.003537,0.006161]},"eat":0.187469,"skip":0.812531,"wins":12329,"losses":12243,"paidRounds":0},"2/10/use":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.001312,"ci95":[-0.003537,0.006161]},"eat":0.187469,"skip":0.812531,"wins":12329,"losses":12243,"paidRounds":0},"2/10/sham":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.001312,"ci95":[-0.003537,0.006161]},"eat":0.187469,"skip":0.812531,"wins":12329,"losses":12243,"paidRounds":0},"2/10/locked":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.001312,"ci95":[-0.003537,0.006161]},"eat":0.187469,"skip":0.812531,"wins":12329,"losses":12243,"paidRounds":0},"18/0.5/use":{"n":512,"paid":{"mean":1,"ci95":[1,1]},"paidMajority":512,"net":{"mean":8.539413,"ci95":[8.489688,8.589139]},"eat":0,"skip":0,"wins":65823,"losses":0,"paidRounds":131072},"18/0.5/sham":{"n":512,"paid":{"mean":0.044922,"ci95":[0.026962,0.062881]},"paidMajority":23,"net":{"mean":-0.014908,"ci95":[-0.062385,0.032569]},"eat":0.187469,"skip":0.767609,"wins":14483,"losses":14428,"paidRounds":5888},"18/0.5/locked":{"n":512,"paid":{"mean":0.060547,"ci95":[0.039868,0.081226]},"paidMajority":31,"net":{"mean":-0.038788,"ci95":[-0.092943,0.015368]},"eat":0.189423,"skip":0.750031,"wins":16351,"losses":16413,"paidRounds":7936},"18/2/use":{"n":512,"paid":{"mean":1,"ci95":[1,1]},"paidMajority":512,"net":{"mean":7.039413,"ci95":[6.989688,7.089139]},"eat":0,"skip":0,"wins":65823,"losses":0,"paidRounds":131072},"18/2/sham":{"n":512,"paid":{"mean":0.003906,"ci95":[-0.001502,0.009315]},"paidMajority":2,"net":{"mean":-0.000122,"ci95":[-0.04607,0.045826]},"eat":0.188507,"skip":0.807587,"wins":12575,"losses":12519,"paidRounds":512},"18/2/locked":{"n":512,"paid":{"mean":0.001953,"ci95":[-0.001875,0.005781]},"paidMajority":1,"net":{"mean":0.010101,"ci95":[-0.035607,0.05581]},"eat":0.186554,"skip":0.811493,"wins":12405,"losses":12303,"paidRounds":256},"18/6/use":{"n":512,"paid":{"mean":0.836861,"ci95":[0.804881,0.86884]},"paidMajority":428,"net":{"mean":2.553223,"ci95":[2.441751,2.664694]},"eat":0.054688,"skip":0.108452,"wins":58763,"losses":3608,"paidRounds":109689},"18/6/sham":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.015106,"ci95":[-0.027885,0.058097]},"eat":0.187469,"skip":0.812531,"wins":12341,"losses":12231,"paidRounds":0},"18/6/locked":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.015106,"ci95":[-0.027885,0.058097]},"eat":0.185516,"skip":0.814484,"wins":12213,"losses":12103,"paidRounds":0},"18/10/use":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.018951,"ci95":[-0.023361,0.061263]},"eat":0.185516,"skip":0.814484,"wins":12227,"losses":12089,"paidRounds":0},"18/10/sham":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.015106,"ci95":[-0.027885,0.058097]},"eat":0.187469,"skip":0.812531,"wins":12341,"losses":12231,"paidRounds":0},"18/10/locked":{"n":512,"paid":{"mean":0,"ci95":[0,0]},"paidMajority":0,"net":{"mean":0.015106,"ci95":[-0.027885,0.058097]},"eat":0.185516,"skip":0.814484,"wins":12213,"losses":12103,"paidRounds":0}}
+function showFork(){
+ const a=document.getElementById('fa').value,c=document.getElementById('fc').value
+ for(const k of ['use','sham','locked']){
+  const v=data25[a+'/'+c+'/'+k]
+  document.getElementById(k+'Rate').textContent=(v.paid.mean*100).toFixed(2)+'%'
+  document.getElementById(k+'Net').textContent=v.net.mean.toFixed(3)
+ }
+ document.getElementById('value').textContent='如果线索完全准确，看到正收益才吃，理想策略每轮绕路的期望净值为 '+(a/2-c).toFixed(1)+' 点。'
+}
+document.getElementById('fa').onchange=document.getElementById('fc').onchange=showFork
+showFork()
+</script>
+</body></html>

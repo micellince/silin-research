@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="552" viewBox="0 0 1040 552" role="img" aria-labelledby="fig4 desc4">
+<title id="fig4">预测被遮挡位置的特征</title><desc id="desc4">同一图像或视频分两路。上下文编码器读可见块，预测器拿到遮挡块的位置。目标编码器看完整输入后抽出指定位置特征，只按指数移动平均更新。</desc>
+<defs>
+<marker id="f4data" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#295779" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f4predict" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#006B63" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f4target" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#694998" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f4cost" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#994412" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f4control" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#4A6071" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FCFDFC"/>
+<g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="32" y="41" text-anchor="start" font-size="23" font-weight="700" fill="#006B63">04</text>
+<text x="89" y="42" text-anchor="start" font-size="25" font-weight="650" fill="#132E44">预测被遮挡位置的特征</text>
+<text x="1008" y="40" text-anchor="end" font-size="16" font-weight="550" fill="#41596B">I-JEPA    /    V-JEPA    /    V-JEPA 2</text>
+<path d="M32 64L1008 64" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<text x="32" y="103" text-anchor="start" font-size="18" font-weight="550" fill="#006B63">上下文分支   ·   梯度更新编码器和预测器</text>
+<rect x="45" y="134" width="16" height="16" rx="2" fill="#448597" stroke="none" stroke-width="1.45"/>
+<rect x="64" y="134" width="16" height="16" rx="2" fill="#215878" stroke="none" stroke-width="1.45"/>
+<rect x="83" y="134" width="16" height="16" rx="2" fill="#EDF0F1" stroke="none" stroke-width="1.45"/>
+<rect x="102" y="134" width="16" height="16" rx="2" fill="#EDF0F1" stroke="none" stroke-width="1.45"/>
+<rect x="121" y="134" width="16" height="16" rx="2" fill="#5996A6" stroke="none" stroke-width="1.45"/>
+<rect x="140" y="134" width="16" height="16" rx="2" fill="#448597" stroke="none" stroke-width="1.45"/>
+<rect x="45" y="153" width="16" height="16" rx="2" fill="#4F829A" stroke="none" stroke-width="1.45"/>
+<rect x="64" y="153" width="16" height="16" rx="2" fill="#377596" stroke="none" stroke-width="1.45"/>
+<rect x="83" y="153" width="16" height="16" rx="2" fill="#EDF0F1" stroke="none" stroke-width="1.45"/>
+<rect x="102" y="153" width="16" height="16" rx="2" fill="#EDF0F1" stroke="none" stroke-width="1.45"/>
+<rect x="121" y="153" width="16" height="16" rx="2" fill="#215878" stroke="none" stroke-width="1.45"/>
+<rect x="140" y="153" width="16" height="16" rx="2" fill="#4F829A" stroke="none" stroke-width="1.45"/>
+<rect x="45" y="172" width="16" height="16" rx="2" fill="#5996A6" stroke="none" stroke-width="1.45"/>
+<rect x="64" y="172" width="16" height="16" rx="2" fill="#448597" stroke="none" stroke-width="1.45"/>
+<rect x="83" y="172" width="16" height="16" rx="2" fill="#EDF0F1" stroke="none" stroke-width="1.45"/>
+<rect x="102" y="172" width="16" height="16" rx="2" fill="#EDF0F1" stroke="none" stroke-width="1.45"/>
+<rect x="121" y="172" width="16" height="16" rx="2" fill="#377596" stroke="none" stroke-width="1.45"/>
+<rect x="140" y="172" width="16" height="16" rx="2" fill="#5996A6" stroke="none" stroke-width="1.45"/>
+<rect x="45" y="191" width="16" height="16" rx="2" fill="#215878" stroke="none" stroke-width="1.45"/>
+<rect x="64" y="191" width="16" height="16" rx="2" fill="#EDF0F1" stroke="none" stroke-width="1.45"/>
+<rect x="83" y="191" width="16" height="16" rx="2" fill="#EDF0F1" stroke="none" stroke-width="1.45"/>
+<rect x="102" y="191" width="16" height="16" rx="2" fill="#5996A6" stroke="none" stroke-width="1.45"/>
+<rect x="121" y="191" width="16" height="16" rx="2" fill="#448597" stroke="none" stroke-width="1.45"/>
+<rect x="140" y="191" width="16" height="16" rx="2" fill="#215878" stroke="none" stroke-width="1.45"/>
+<rect x="45" y="210" width="16" height="16" rx="2" fill="#377596" stroke="none" stroke-width="1.45"/>
+<rect x="64" y="210" width="16" height="16" rx="2" fill="#EDF0F1" stroke="none" stroke-width="1.45"/>
+<rect x="83" y="210" width="16" height="16" rx="2" fill="#EDF0F1" stroke="none" stroke-width="1.45"/>
+<rect x="102" y="210" width="16" height="16" rx="2" fill="#215878" stroke="none" stroke-width="1.45"/>
+<rect x="121" y="210" width="16" height="16" rx="2" fill="#4F829A" stroke="none" stroke-width="1.45"/>
+<rect x="140" y="210" width="16" height="16" rx="2" fill="#377596" stroke="none" stroke-width="1.45"/>
+<text x="101" y="257" text-anchor="middle" font-size="16" font-weight="550" fill="#295779">只送可见块</text>
+<rect x="217" y="138" width="213" height="86" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="323.5" y="176.0" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">上下文编码器</text>
+<text x="323.5" y="200.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">可见块 → 一组向量</text>
+<rect x="497" y="138" width="222" height="86" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="608.0" y="176.0" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">预测器</text>
+<text x="608.0" y="200.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">预测各目标位置的特征</text>
+<rect x="793" y="138" width="215" height="86" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="900.5" y="176.0" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">预测的特征</text>
+<text x="900.5" y="200.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">每个位置一个向量</text>
+<path d="M161 181H213" marker-end="url(#f4data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M430 181H493" marker-end="url(#f4data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M719 181H789" marker-end="url(#f4predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="497" y="268" width="222" height="65" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="608.0" y="307.5" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">目标位置标记</text>
+<path d="M608 268V228" marker-end="url(#f4data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324 224V372" marker-end="url(#f4target)" stroke-dasharray="7 6" stroke="#694998" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="306" y="286" text-anchor="end" font-size="16" font-weight="550" fill="#694998">参数慢更新</text>
+<text x="306" y="310" text-anchor="end" font-size="16" font-weight="550" fill="#694998">EMA</text>
+<text x="32" y="344" text-anchor="start" font-size="18" font-weight="550" fill="#694998">目标分支   ·   停止梯度</text>
+<rect x="45" y="369" width="16" height="16" rx="2" fill="#448597" stroke="none" stroke-width="1.45"/>
+<rect x="64" y="369" width="16" height="16" rx="2" fill="#215878" stroke="none" stroke-width="1.45"/>
+<rect x="83" y="369" width="16" height="16" rx="2" fill="#9678BB" stroke="none" stroke-width="1.45"/>
+<rect x="102" y="369" width="16" height="16" rx="2" fill="#9678BB" stroke="none" stroke-width="1.45"/>
+<rect x="121" y="369" width="16" height="16" rx="2" fill="#5996A6" stroke="none" stroke-width="1.45"/>
+<rect x="140" y="369" width="16" height="16" rx="2" fill="#448597" stroke="none" stroke-width="1.45"/>
+<rect x="45" y="388" width="16" height="16" rx="2" fill="#4F829A" stroke="none" stroke-width="1.45"/>
+<rect x="64" y="388" width="16" height="16" rx="2" fill="#377596" stroke="none" stroke-width="1.45"/>
+<rect x="83" y="388" width="16" height="16" rx="2" fill="#9678BB" stroke="none" stroke-width="1.45"/>
+<rect x="102" y="388" width="16" height="16" rx="2" fill="#9678BB" stroke="none" stroke-width="1.45"/>
+<rect x="121" y="388" width="16" height="16" rx="2" fill="#215878" stroke="none" stroke-width="1.45"/>
+<rect x="140" y="388" width="16" height="16" rx="2" fill="#4F829A" stroke="none" stroke-width="1.45"/>
+<rect x="45" y="407" width="16" height="16" rx="2" fill="#5996A6" stroke="none" stroke-width="1.45"/>
+<rect x="64" y="407" width="16" height="16" rx="2" fill="#448597" stroke="none" stroke-width="1.45"/>
+<rect x="83" y="407" width="16" height="16" rx="2" fill="#9678BB" stroke="none" stroke-width="1.45"/>
+<rect x="102" y="407" width="16" height="16" rx="2" fill="#9678BB" stroke="none" stroke-width="1.45"/>
+<rect x="121" y="407" width="16" height="16" rx="2" fill="#377596" stroke="none" stroke-width="1.45"/>
+<rect x="140" y="407" width="16" height="16" rx="2" fill="#5996A6" stroke="none" stroke-width="1.45"/>
+<rect x="45" y="426" width="16" height="16" rx="2" fill="#215878" stroke="none" stroke-width="1.45"/>
+<rect x="64" y="426" width="16" height="16" rx="2" fill="#9678BB" stroke="none" stroke-width="1.45"/>
+<rect x="83" y="426" width="16" height="16" rx="2" fill="#9678BB" stroke="none" stroke-width="1.45"/>
+<rect x="102" y="426" width="16" height="16" rx="2" fill="#5996A6" stroke="none" stroke-width="1.45"/>
+<rect x="121" y="426" width="16" height="16" rx="2" fill="#448597" stroke="none" stroke-width="1.45"/>
+<rect x="140" y="426" width="16" height="16" rx="2" fill="#215878" stroke="none" stroke-width="1.45"/>
+<rect x="45" y="445" width="16" height="16" rx="2" fill="#377596" stroke="none" stroke-width="1.45"/>
+<rect x="64" y="445" width="16" height="16" rx="2" fill="#9678BB" stroke="none" stroke-width="1.45"/>
+<rect x="83" y="445" width="16" height="16" rx="2" fill="#9678BB" stroke="none" stroke-width="1.45"/>
+<rect x="102" y="445" width="16" height="16" rx="2" fill="#215878" stroke="none" stroke-width="1.45"/>
+<rect x="121" y="445" width="16" height="16" rx="2" fill="#4F829A" stroke="none" stroke-width="1.45"/>
+<rect x="140" y="445" width="16" height="16" rx="2" fill="#377596" stroke="none" stroke-width="1.45"/>
+<text x="101" y="490" text-anchor="middle" font-size="16" font-weight="550" fill="#694998">读完整输入</text>
+<rect x="217" y="376" width="213" height="86" rx="12" fill="#F1ECFA" stroke="#694998" stroke-width="1.45"/>
+<text x="323.5" y="414.0" text-anchor="middle" font-size="20" font-weight="650" fill="#694998">目标编码器</text>
+<text x="323.5" y="438.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">先编码所有块</text>
+<rect x="497" y="376" width="222" height="86" rx="12" fill="#F1ECFA" stroke="#694998" stroke-width="1.45"/>
+<text x="608.0" y="414.0" text-anchor="middle" font-size="20" font-weight="650" fill="#694998">取目标位置</text>
+<text x="608.0" y="438.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">从输出中选择对应向量</text>
+<rect x="793" y="306" width="215" height="156" rx="12" fill="#FCEEDC" stroke="#994412" stroke-width="1.45"/>
+<text x="900.5" y="367.0" text-anchor="middle" font-size="20" font-weight="650" fill="#994412">逐位置对比</text>
+<text x="900.5" y="391.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">特征预测损失</text>
+<text x="900.5" y="414.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">在目标块上取平均</text>
+<path d="M161 419H213" marker-end="url(#f4target)"  stroke="#694998" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M430 419H493" marker-end="url(#f4target)"  stroke="#694998" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M719 419H789" marker-end="url(#f4target)"  stroke="#694998" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M900 224V302" marker-end="url(#f4predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 502L1008 502" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<text x="32" y="533" text-anchor="start" font-size="15" font-weight="450" fill="#41596B">原理重绘   ·   I-JEPA 图 3–4，V-JEPA 图 3，V-JEPA 2 图 2 左   ·   图块仅示意可见与遮挡的关系。</text>
+<text x="1008" y="533" text-anchor="end" font-size="14" font-weight="650" fill="#006B63">SILIN    /    ORION</text>
+</g></svg>

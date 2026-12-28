@@ -1,0 +1,2206 @@
+{
+  "settings": {
+    "old": {
+      "win": 2,
+      "loss": 2,
+      "p": 0.5,
+      "later": 0.5
+    },
+    "sym": {
+      "win": 50,
+      "loss": 50,
+      "p": 0.5,
+      "later": 0.5
+    },
+    "fixed12": {
+      "win": 12,
+      "loss": 0,
+      "p": 1,
+      "later": 1
+    },
+    "half": {
+      "win": 50,
+      "loss": 26,
+      "p": 0.5,
+      "later": 0.5
+    },
+    "big12": {
+      "win": 50,
+      "loss": 50,
+      "p": 0.62,
+      "later": 0.62
+    },
+    "fixed26": {
+      "win": 26,
+      "loss": 0,
+      "p": 1,
+      "later": 1
+    },
+    "big26": {
+      "win": 50,
+      "loss": 50,
+      "p": 0.76,
+      "later": 0.76
+    },
+    "fixed272": {
+      "win": 27.2,
+      "loss": 0,
+      "p": 1,
+      "later": 1
+    },
+    "main": {
+      "win": 50,
+      "loss": 26,
+      "p": 0.7,
+      "later": 0.7
+    },
+    "high": {
+      "win": 50,
+      "loss": 26,
+      "p": 0.8,
+      "later": 0.8
+    },
+    "rise": {
+      "win": 50,
+      "loss": 26,
+      "p": 0.5,
+      "later": 0.9
+    },
+    "fall": {
+      "win": 50,
+      "loss": 26,
+      "p": 0.9,
+      "later": 0.5
+    }
+  },
+  "life": {
+    "base/old": {
+      "n": 512,
+      "alive": 228,
+      "life": 734.25,
+      "aim": 5202,
+      "visible": 94324,
+      "aimRate": 0.05515,
+      "both": 28909,
+      "choosePurple": 77,
+      "chooseFood": 15942,
+      "bothRate": 0.002664,
+      "touch": 3150,
+      "directed": 1762,
+      "wins": 1564,
+      "losses": 1586,
+      "fatal": 0,
+      "raw": -44,
+      "stored": -52.68,
+      "overflow": 11.76,
+      "hitFood": 11831,
+      "alive530": 363,
+      "lateContact": 1008,
+      "lateRaw": 40,
+      "lateAimRate": 0.017867,
+      "firstWin": {
+        "hit": 243,
+        "survived": 243,
+        "revisit": 229
+      },
+      "firstLoss": {
+        "hit": 261,
+        "survived": 261,
+        "revisit": 236
+      }
+    },
+    "buffer/old": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 491,
+      "visible": 129426,
+      "aimRate": 0.003794,
+      "both": 48999,
+      "choosePurple": 73,
+      "chooseFood": 3217,
+      "bothRate": 0.00149,
+      "touch": 3234,
+      "directed": 252,
+      "wins": 1596,
+      "losses": 1638,
+      "fatal": 0,
+      "raw": -84,
+      "stored": -172.8,
+      "overflow": 88.8,
+      "hitFood": 7608,
+      "alive530": 512,
+      "lateContact": 1533,
+      "lateRaw": -98,
+      "lateAimRate": 0.00053,
+      "firstWin": {
+        "hit": 269,
+        "survived": 269,
+        "revisit": 55
+      },
+      "firstLoss": {
+        "hit": 243,
+        "survived": 243,
+        "revisit": 36
+      }
+    },
+    "full/old": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 0,
+      "visible": 128505,
+      "aimRate": 0,
+      "both": 52996,
+      "choosePurple": 0,
+      "chooseFood": 0,
+      "bothRate": 0,
+      "touch": 3138,
+      "directed": 0,
+      "wins": 1603,
+      "losses": 1535,
+      "fatal": 0,
+      "raw": 136,
+      "stored": -1467,
+      "overflow": 1603,
+      "hitFood": 5068,
+      "alive530": 512,
+      "lateContact": 1560,
+      "lateRaw": 40,
+      "lateAimRate": 0,
+      "firstWin": {
+        "hit": 253,
+        "survived": 253,
+        "revisit": 0
+      },
+      "firstLoss": {
+        "hit": 258,
+        "survived": 258,
+        "revisit": 0
+      }
+    },
+    "base/sym": {
+      "n": 512,
+      "alive": 33,
+      "life": 363.703125,
+      "aim": 6498,
+      "visible": 40152,
+      "aimRate": 0.161835,
+      "both": 13645,
+      "choosePurple": 1212,
+      "chooseFood": 5700,
+      "bothRate": 0.088824,
+      "touch": 2061,
+      "directed": 1425,
+      "wins": 1012,
+      "losses": 1049,
+      "fatal": 208,
+      "raw": -1850,
+      "stored": -18436.36,
+      "overflow": 20384.72,
+      "hitFood": 5786,
+      "alive530": 124,
+      "lateContact": 386,
+      "lateRaw": -1600,
+      "lateAimRate": 0.146882,
+      "firstWin": {
+        "hit": 243,
+        "survived": 243,
+        "revisit": 234
+      },
+      "firstLoss": {
+        "hit": 261,
+        "survived": 226,
+        "revisit": 38
+      }
+    },
+    "buffer/sym": {
+      "n": 512,
+      "alive": 386,
+      "life": 892.173828,
+      "aim": 2204,
+      "visible": 113646,
+      "aimRate": 0.019394,
+      "both": 43574,
+      "choosePurple": 439,
+      "chooseFood": 5775,
+      "bothRate": 0.010075,
+      "touch": 3084,
+      "directed": 648,
+      "wins": 1566,
+      "losses": 1518,
+      "fatal": 112,
+      "raw": 2400,
+      "stored": -50938.76,
+      "overflow": 55001.68,
+      "hitFood": 8078,
+      "alive530": 455,
+      "lateContact": 1413,
+      "lateRaw": -750,
+      "lateAimRate": 0.021341,
+      "firstWin": {
+        "hit": 269,
+        "survived": 269,
+        "revisit": 215
+      },
+      "firstLoss": {
+        "hit": 243,
+        "survived": 243,
+        "revisit": 37
+      }
+    },
+    "full/sym": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 0,
+      "visible": 128505,
+      "aimRate": 0,
+      "both": 52996,
+      "choosePurple": 0,
+      "chooseFood": 0,
+      "bothRate": 0,
+      "touch": 3138,
+      "directed": 0,
+      "wins": 1603,
+      "losses": 1535,
+      "fatal": 0,
+      "raw": 3400,
+      "stored": -75147,
+      "overflow": 78547,
+      "hitFood": 5068,
+      "alive530": 512,
+      "lateContact": 1560,
+      "lateRaw": 1000,
+      "lateAimRate": 0,
+      "firstWin": {
+        "hit": 253,
+        "survived": 253,
+        "revisit": 0
+      },
+      "firstLoss": {
+        "hit": 258,
+        "survived": 258,
+        "revisit": 0
+      }
+    },
+    "base/fixed12": {
+      "n": 512,
+      "alive": 435,
+      "life": 927.384766,
+      "aim": 18297,
+      "visible": 112307,
+      "aimRate": 0.162919,
+      "both": 38758,
+      "choosePurple": 603,
+      "chooseFood": 16158,
+      "bothRate": 0.015558,
+      "touch": 5789,
+      "directed": 4223,
+      "wins": 5789,
+      "losses": 0,
+      "fatal": 0,
+      "raw": 69468,
+      "stored": 65044.28,
+      "overflow": 4423.52,
+      "hitFood": 13806,
+      "alive530": 468,
+      "lateContact": 2636,
+      "lateRaw": 31632,
+      "lateAimRate": 0.155372,
+      "firstWin": {
+        "hit": 504,
+        "survived": 504,
+        "revisit": 498
+      },
+      "firstLoss": {
+        "hit": 0,
+        "survived": 0,
+        "revisit": 0
+      }
+    },
+    "buffer/fixed12": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 1260,
+      "visible": 130277,
+      "aimRate": 0.009672,
+      "both": 51379,
+      "choosePurple": 232,
+      "chooseFood": 1810,
+      "bothRate": 0.004515,
+      "touch": 3517,
+      "directed": 600,
+      "wins": 3517,
+      "losses": 0,
+      "fatal": 0,
+      "raw": 42204,
+      "stored": 28474.08,
+      "overflow": 13729.92,
+      "hitFood": 6778,
+      "alive530": 512,
+      "lateContact": 1706,
+      "lateRaw": 20472,
+      "lateAimRate": 0.007824,
+      "firstWin": {
+        "hit": 512,
+        "survived": 512,
+        "revisit": 289
+      },
+      "firstLoss": {
+        "hit": 0,
+        "survived": 0,
+        "revisit": 0
+      }
+    },
+    "full/fixed12": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 0,
+      "visible": 128505,
+      "aimRate": 0,
+      "both": 52996,
+      "choosePurple": 0,
+      "chooseFood": 0,
+      "bothRate": 0,
+      "touch": 3138,
+      "directed": 0,
+      "wins": 3138,
+      "losses": 0,
+      "fatal": 0,
+      "raw": 37656,
+      "stored": 3138,
+      "overflow": 34518,
+      "hitFood": 5068,
+      "alive530": 512,
+      "lateContact": 1560,
+      "lateRaw": 18720,
+      "lateAimRate": 0,
+      "firstWin": {
+        "hit": 511,
+        "survived": 511,
+        "revisit": 0
+      },
+      "firstLoss": {
+        "hit": 0,
+        "survived": 0,
+        "revisit": 0
+      }
+    },
+    "base/half": {
+      "n": 512,
+      "alive": 121,
+      "life": 581.132813,
+      "aim": 11741,
+      "visible": 68069,
+      "aimRate": 0.172487,
+      "both": 22990,
+      "choosePurple": 2100,
+      "chooseFood": 9571,
+      "bothRate": 0.091344,
+      "touch": 3561,
+      "directed": 2506,
+      "wins": 1743,
+      "losses": 1818,
+      "fatal": 93,
+      "raw": 39882,
+      "stored": 6420.12,
+      "overflow": 34519.88,
+      "hitFood": 8872,
+      "alive530": 265,
+      "lateContact": 1206,
+      "lateRaw": 11660,
+      "lateAimRate": 0.190305,
+      "firstWin": {
+        "hit": 243,
+        "survived": 243,
+        "revisit": 239
+      },
+      "firstLoss": {
+        "hit": 261,
+        "survived": 258,
+        "revisit": 107
+      }
+    },
+    "buffer/half": {
+      "n": 512,
+      "alive": 503,
+      "life": 990.875,
+      "aim": 3077,
+      "visible": 127050,
+      "aimRate": 0.024219,
+      "both": 49036,
+      "choosePurple": 698,
+      "chooseFood": 4570,
+      "bothRate": 0.014234,
+      "touch": 3608,
+      "directed": 879,
+      "wins": 1854,
+      "losses": 1754,
+      "fatal": 5,
+      "raw": 47096,
+      "stored": -19871.6,
+      "overflow": 66999.16,
+      "hitFood": 8153,
+      "alive530": 507,
+      "lateContact": 1804,
+      "lateRaw": 21648,
+      "lateAimRate": 0.02841,
+      "firstWin": {
+        "hit": 269,
+        "survived": 269,
+        "revisit": 233
+      },
+      "firstLoss": {
+        "hit": 243,
+        "survived": 243,
+        "revisit": 88
+      }
+    },
+    "full/half": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 0,
+      "visible": 128505,
+      "aimRate": 0,
+      "both": 52996,
+      "choosePurple": 0,
+      "chooseFood": 0,
+      "bothRate": 0,
+      "touch": 3138,
+      "directed": 0,
+      "wins": 1603,
+      "losses": 1535,
+      "fatal": 0,
+      "raw": 40240,
+      "stored": -38307,
+      "overflow": 78547,
+      "hitFood": 5068,
+      "alive530": 512,
+      "lateContact": 1560,
+      "lateRaw": 19480,
+      "lateAimRate": 0,
+      "firstWin": {
+        "hit": 253,
+        "survived": 253,
+        "revisit": 0
+      },
+      "firstLoss": {
+        "hit": 258,
+        "survived": 258,
+        "revisit": 0
+      }
+    },
+    "base/big12": {
+      "n": 512,
+      "alive": 57,
+      "life": 438.560547,
+      "aim": 9871,
+      "visible": 47542,
+      "aimRate": 0.207627,
+      "both": 16621,
+      "choosePurple": 2197,
+      "chooseFood": 5548,
+      "bothRate": 0.132182,
+      "touch": 2808,
+      "directed": 2079,
+      "wins": 1730,
+      "losses": 1078,
+      "fatal": 198,
+      "raw": 32600,
+      "stored": 1992.88,
+      "overflow": 34313.4,
+      "hitFood": 6452,
+      "alive530": 174,
+      "lateContact": 674,
+      "lateRaw": 7600,
+      "lateAimRate": 0.216481,
+      "firstWin": {
+        "hit": 309,
+        "survived": 309,
+        "revisit": 303
+      },
+      "firstLoss": {
+        "hit": 195,
+        "survived": 170,
+        "revisit": 37
+      }
+    },
+    "buffer/big12": {
+      "n": 512,
+      "alive": 405,
+      "life": 914.275391,
+      "aim": 3030,
+      "visible": 115729,
+      "aimRate": 0.026182,
+      "both": 45042,
+      "choosePurple": 758,
+      "chooseFood": 4811,
+      "bothRate": 0.016829,
+      "touch": 3379,
+      "directed": 866,
+      "wins": 2099,
+      "losses": 1280,
+      "fatal": 93,
+      "raw": 40950,
+      "stored": -32059.84,
+      "overflow": 74315.32,
+      "hitFood": 7740,
+      "alive530": 470,
+      "lateContact": 1633,
+      "lateRaw": 19450,
+      "lateAimRate": 0.033015,
+      "firstWin": {
+        "hit": 326,
+        "survived": 326,
+        "revisit": 277
+      },
+      "firstLoss": {
+        "hit": 186,
+        "survived": 186,
+        "revisit": 53
+      }
+    },
+    "full/big12": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 0,
+      "visible": 128505,
+      "aimRate": 0,
+      "both": 52996,
+      "choosePurple": 0,
+      "chooseFood": 0,
+      "bothRate": 0,
+      "touch": 3138,
+      "directed": 0,
+      "wins": 1993,
+      "losses": 1145,
+      "fatal": 0,
+      "raw": 42400,
+      "stored": -55257,
+      "overflow": 97657,
+      "hitFood": 5068,
+      "alive530": 512,
+      "lateContact": 1560,
+      "lateRaw": 21000,
+      "lateAimRate": 0,
+      "firstWin": {
+        "hit": 319,
+        "survived": 319,
+        "revisit": 0
+      },
+      "firstLoss": {
+        "hit": 192,
+        "survived": 192,
+        "revisit": 0
+      }
+    },
+    "base/fixed26": {
+      "n": 512,
+      "alive": 472,
+      "life": 963.740234,
+      "aim": 23491,
+      "visible": 106727,
+      "aimRate": 0.220104,
+      "both": 38498,
+      "choosePurple": 4863,
+      "chooseFood": 7835,
+      "bothRate": 0.126318,
+      "touch": 7037,
+      "directed": 5311,
+      "wins": 7037,
+      "losses": 0,
+      "fatal": 0,
+      "raw": 182962,
+      "stored": 148248.52,
+      "overflow": 34713.48,
+      "hitFood": 11827,
+      "alive530": 491,
+      "lateContact": 3482,
+      "lateRaw": 90532,
+      "lateAimRate": 0.232447,
+      "firstWin": {
+        "hit": 504,
+        "survived": 504,
+        "revisit": 501
+      },
+      "firstLoss": {
+        "hit": 0,
+        "survived": 0,
+        "revisit": 0
+      }
+    },
+    "buffer/fixed26": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 2415,
+      "visible": 127532,
+      "aimRate": 0.018936,
+      "both": 50951,
+      "choosePurple": 699,
+      "chooseFood": 1169,
+      "bothRate": 0.013719,
+      "touch": 3746,
+      "directed": 923,
+      "wins": 3746,
+      "losses": 0,
+      "fatal": 0,
+      "raw": 97396,
+      "stored": 40447.64,
+      "overflow": 56948.36,
+      "hitFood": 6468,
+      "alive530": 512,
+      "lateContact": 1877,
+      "lateRaw": 48802,
+      "lateAimRate": 0.021677,
+      "firstWin": {
+        "hit": 512,
+        "survived": 512,
+        "revisit": 409
+      },
+      "firstLoss": {
+        "hit": 0,
+        "survived": 0,
+        "revisit": 0
+      }
+    },
+    "full/fixed26": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 0,
+      "visible": 128505,
+      "aimRate": 0,
+      "both": 52996,
+      "choosePurple": 0,
+      "chooseFood": 0,
+      "bothRate": 0,
+      "touch": 3138,
+      "directed": 0,
+      "wins": 3138,
+      "losses": 0,
+      "fatal": 0,
+      "raw": 81588,
+      "stored": 3138,
+      "overflow": 78450,
+      "hitFood": 5068,
+      "alive530": 512,
+      "lateContact": 1560,
+      "lateRaw": 40560,
+      "lateAimRate": 0,
+      "firstWin": {
+        "hit": 511,
+        "survived": 511,
+        "revisit": 0
+      },
+      "firstLoss": {
+        "hit": 0,
+        "survived": 0,
+        "revisit": 0
+      }
+    },
+    "base/big26": {
+      "n": 512,
+      "alive": 132,
+      "life": 579.011719,
+      "aim": 16671,
+      "visible": 61188,
+      "aimRate": 0.272455,
+      "both": 22495,
+      "choosePurple": 4827,
+      "chooseFood": 4835,
+      "bothRate": 0.214581,
+      "touch": 4287,
+      "directed": 3375,
+      "wins": 3238,
+      "losses": 1049,
+      "fatal": 170,
+      "raw": 109450,
+      "stored": 45220.88,
+      "overflow": 67256,
+      "hitFood": 7640,
+      "alive530": 259,
+      "lateContact": 1491,
+      "lateRaw": 36650,
+      "lateAimRate": 0.312587,
+      "firstWin": {
+        "hit": 382,
+        "survived": 382,
+        "revisit": 379
+      },
+      "firstLoss": {
+        "hit": 122,
+        "survived": 108,
+        "revisit": 30
+      }
+    },
+    "buffer/big26": {
+      "n": 512,
+      "alive": 450,
+      "life": 951.082031,
+      "aim": 4056,
+      "visible": 119810,
+      "aimRate": 0.033854,
+      "both": 47475,
+      "choosePurple": 1224,
+      "chooseFood": 3119,
+      "bothRate": 0.025782,
+      "touch": 3738,
+      "directed": 1136,
+      "wins": 2864,
+      "losses": 874,
+      "fatal": 55,
+      "raw": 99500,
+      "stored": -3113.32,
+      "overflow": 103327.76,
+      "hitFood": 7241,
+      "alive530": 484,
+      "lateContact": 1885,
+      "lateRaw": 50350,
+      "lateAimRate": 0.043874,
+      "firstWin": {
+        "hit": 395,
+        "survived": 395,
+        "revisit": 357
+      },
+      "firstLoss": {
+        "hit": 117,
+        "survived": 117,
+        "revisit": 41
+      }
+    },
+    "full/big26": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 0,
+      "visible": 128505,
+      "aimRate": 0,
+      "both": 52996,
+      "choosePurple": 0,
+      "chooseFood": 0,
+      "bothRate": 0,
+      "touch": 3138,
+      "directed": 0,
+      "wins": 2398,
+      "losses": 740,
+      "fatal": 0,
+      "raw": 82900,
+      "stored": -34602,
+      "overflow": 117502,
+      "hitFood": 5068,
+      "alive530": 512,
+      "lateContact": 1560,
+      "lateRaw": 41100,
+      "lateAimRate": 0,
+      "firstWin": {
+        "hit": 387,
+        "survived": 387,
+        "revisit": 0
+      },
+      "firstLoss": {
+        "hit": 124,
+        "survived": 124,
+        "revisit": 0
+      }
+    },
+    "base/fixed272": {
+      "n": 512,
+      "alive": 476,
+      "life": 962.330078,
+      "aim": 24246,
+      "visible": 105450,
+      "aimRate": 0.229929,
+      "both": 38766,
+      "choosePurple": 5676,
+      "chooseFood": 6883,
+      "bothRate": 0.146417,
+      "touch": 7073,
+      "directed": 5348,
+      "wins": 7073,
+      "losses": 0,
+      "fatal": 0,
+      "raw": 192385.6,
+      "stored": 153314.52,
+      "overflow": 39071.08,
+      "hitFood": 11686,
+      "alive530": 489,
+      "lateContact": 3486,
+      "lateRaw": 94819.2,
+      "lateAimRate": 0.244532,
+      "firstWin": {
+        "hit": 504,
+        "survived": 504,
+        "revisit": 501
+      },
+      "firstLoss": {
+        "hit": 0,
+        "survived": 0,
+        "revisit": 0
+      }
+    },
+    "buffer/fixed272": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 2504,
+      "visible": 127315,
+      "aimRate": 0.019668,
+      "both": 51127,
+      "choosePurple": 761,
+      "chooseFood": 1111,
+      "bothRate": 0.014885,
+      "touch": 3746,
+      "directed": 940,
+      "wins": 3746,
+      "losses": 0,
+      "fatal": 0,
+      "raw": 101891.2,
+      "stored": 40743.28,
+      "overflow": 61147.92,
+      "hitFood": 6471,
+      "alive530": 512,
+      "lateContact": 1870,
+      "lateRaw": 50864,
+      "lateAimRate": 0.022825,
+      "firstWin": {
+        "hit": 512,
+        "survived": 512,
+        "revisit": 411
+      },
+      "firstLoss": {
+        "hit": 0,
+        "survived": 0,
+        "revisit": 0
+      }
+    },
+    "full/fixed272": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 0,
+      "visible": 128505,
+      "aimRate": 0,
+      "both": 52996,
+      "choosePurple": 0,
+      "chooseFood": 0,
+      "bothRate": 0,
+      "touch": 3138,
+      "directed": 0,
+      "wins": 3138,
+      "losses": 0,
+      "fatal": 0,
+      "raw": 85353.6,
+      "stored": 3138,
+      "overflow": 82215.6,
+      "hitFood": 5068,
+      "alive530": 512,
+      "lateContact": 1560,
+      "lateRaw": 42432,
+      "lateAimRate": 0,
+      "firstWin": {
+        "hit": 511,
+        "survived": 511,
+        "revisit": 0
+      },
+      "firstLoss": {
+        "hit": 0,
+        "survived": 0,
+        "revisit": 0
+      }
+    },
+    "base/main": {
+      "n": 512,
+      "alive": 264,
+      "life": 746.369141,
+      "aim": 20729,
+      "visible": 81274,
+      "aimRate": 0.255051,
+      "both": 30063,
+      "choosePurple": 5841,
+      "chooseFood": 7534,
+      "bothRate": 0.194292,
+      "touch": 5500,
+      "directed": 4209,
+      "wins": 3856,
+      "losses": 1644,
+      "fatal": 56,
+      "raw": 150056,
+      "stored": 70528.6,
+      "overflow": 80181.92,
+      "hitFood": 10050,
+      "alive530": 370,
+      "lateContact": 2361,
+      "lateRaw": 64318,
+      "lateAimRate": 0.289326,
+      "firstWin": {
+        "hit": 360,
+        "survived": 360,
+        "revisit": 358
+      },
+      "firstLoss": {
+        "hit": 144,
+        "survived": 142,
+        "revisit": 83
+      }
+    },
+    "buffer/main": {
+      "n": 512,
+      "alive": 507,
+      "life": 994.632813,
+      "aim": 4314,
+      "visible": 125198,
+      "aimRate": 0.034457,
+      "both": 49161,
+      "choosePurple": 1194,
+      "chooseFood": 2825,
+      "bothRate": 0.024288,
+      "touch": 3875,
+      "directed": 1179,
+      "wins": 2722,
+      "losses": 1153,
+      "fatal": 3,
+      "raw": 106122,
+      "stored": 7177.28,
+      "overflow": 98951.92,
+      "hitFood": 7417,
+      "alive530": 508,
+      "lateContact": 1999,
+      "lateRaw": 54350,
+      "lateAimRate": 0.04548,
+      "firstWin": {
+        "hit": 357,
+        "survived": 357,
+        "revisit": 328
+      },
+      "firstLoss": {
+        "hit": 155,
+        "survived": 155,
+        "revisit": 79
+      }
+    },
+    "full/main": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 0,
+      "visible": 128505,
+      "aimRate": 0,
+      "both": 52996,
+      "choosePurple": 0,
+      "chooseFood": 0,
+      "bothRate": 0,
+      "touch": 3138,
+      "directed": 0,
+      "wins": 2226,
+      "losses": 912,
+      "fatal": 0,
+      "raw": 87588,
+      "stored": -21486,
+      "overflow": 109074,
+      "hitFood": 5068,
+      "alive530": 512,
+      "lateContact": 1560,
+      "lateRaw": 43952,
+      "lateAimRate": 0,
+      "firstWin": {
+        "hit": 354,
+        "survived": 354,
+        "revisit": 0
+      },
+      "firstLoss": {
+        "hit": 157,
+        "survived": 157,
+        "revisit": 0
+      }
+    },
+    "base/high": {
+      "n": 512,
+      "alive": 343,
+      "life": 830.121094,
+      "aim": 25775,
+      "visible": 87802,
+      "aimRate": 0.293558,
+      "both": 33214,
+      "choosePurple": 8345,
+      "chooseFood": 5419,
+      "bothRate": 0.251249,
+      "touch": 6536,
+      "directed": 5160,
+      "wins": 5175,
+      "losses": 1361,
+      "fatal": 45,
+      "raw": 223364,
+      "stored": 113286.2,
+      "overflow": 110449.16,
+      "hitFood": 10302,
+      "alive530": 417,
+      "lateContact": 3046,
+      "lateRaw": 103888,
+      "lateAimRate": 0.331216,
+      "firstWin": {
+        "hit": 406,
+        "survived": 406,
+        "revisit": 403
+      },
+      "firstLoss": {
+        "hit": 98,
+        "survived": 96,
+        "revisit": 60
+      }
+    },
+    "buffer/high": {
+      "n": 512,
+      "alive": 510,
+      "life": 997.445313,
+      "aim": 4493,
+      "visible": 125463,
+      "aimRate": 0.035811,
+      "both": 50565,
+      "choosePurple": 1462,
+      "chooseFood": 1963,
+      "bothRate": 0.028913,
+      "touch": 3967,
+      "directed": 1269,
+      "wins": 3192,
+      "losses": 775,
+      "fatal": 1,
+      "raw": 139450,
+      "stored": 20951.36,
+      "overflow": 118499.96,
+      "hitFood": 6998,
+      "alive530": 510,
+      "lateContact": 2021,
+      "lateRaw": 70802,
+      "lateAimRate": 0.044991,
+      "firstWin": {
+        "hit": 412,
+        "survived": 412,
+        "revisit": 381
+      },
+      "firstLoss": {
+        "hit": 100,
+        "survived": 100,
+        "revisit": 58
+      }
+    },
+    "full/high": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 0,
+      "visible": 128505,
+      "aimRate": 0,
+      "both": 52996,
+      "choosePurple": 0,
+      "chooseFood": 0,
+      "bothRate": 0,
+      "touch": 3138,
+      "directed": 0,
+      "wins": 2510,
+      "losses": 628,
+      "fatal": 0,
+      "raw": 109172,
+      "stored": -13818,
+      "overflow": 122990,
+      "hitFood": 5068,
+      "alive530": 512,
+      "lateContact": 1560,
+      "lateRaw": 54440,
+      "lateAimRate": 0,
+      "firstWin": {
+        "hit": 406,
+        "survived": 406,
+        "revisit": 0
+      },
+      "firstLoss": {
+        "hit": 105,
+        "survived": 105,
+        "revisit": 0
+      }
+    },
+    "base/rise": {
+      "n": 512,
+      "alive": 225,
+      "life": 628.375,
+      "aim": 12986,
+      "visible": 72658,
+      "aimRate": 0.178728,
+      "both": 25358,
+      "choosePurple": 2904,
+      "chooseFood": 8680,
+      "bothRate": 0.11452,
+      "touch": 3937,
+      "directed": 2773,
+      "wins": 2606,
+      "losses": 1331,
+      "fatal": 58,
+      "raw": 95694,
+      "stored": 38416.36,
+      "overflow": 57894.12,
+      "hitFood": 8981,
+      "alive530": 265,
+      "lateContact": 1582,
+      "lateRaw": 67472,
+      "lateAimRate": 0.204171,
+      "firstWin": {
+        "hit": 243,
+        "survived": 243,
+        "revisit": 239
+      },
+      "firstLoss": {
+        "hit": 261,
+        "survived": 258,
+        "revisit": 125
+      }
+    },
+    "buffer/rise": {
+      "n": 512,
+      "alive": 507,
+      "life": 992.681641,
+      "aim": 2670,
+      "visible": 126481,
+      "aimRate": 0.02111,
+      "both": 49618,
+      "choosePurple": 738,
+      "chooseFood": 3191,
+      "bothRate": 0.014874,
+      "touch": 3573,
+      "directed": 825,
+      "wins": 2573,
+      "losses": 1000,
+      "fatal": 3,
+      "raw": 102650,
+      "stored": 4808.16,
+      "overflow": 97852.68,
+      "hitFood": 7480,
+      "alive530": 507,
+      "lateContact": 1769,
+      "lateRaw": 77202,
+      "lateAimRate": 0.02209,
+      "firstWin": {
+        "hit": 278,
+        "survived": 278,
+        "revisit": 237
+      },
+      "firstLoss": {
+        "hit": 234,
+        "survived": 234,
+        "revisit": 88
+      }
+    },
+    "full/rise": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 0,
+      "visible": 128505,
+      "aimRate": 0,
+      "both": 52996,
+      "choosePurple": 0,
+      "chooseFood": 0,
+      "bothRate": 0,
+      "touch": 3138,
+      "directed": 0,
+      "wins": 2241,
+      "losses": 897,
+      "fatal": 0,
+      "raw": 88728,
+      "stored": -21081,
+      "overflow": 109809,
+      "hitFood": 5068,
+      "alive530": 512,
+      "lateContact": 1560,
+      "lateRaw": 67968,
+      "lateAimRate": 0,
+      "firstWin": {
+        "hit": 260,
+        "survived": 260,
+        "revisit": 0
+      },
+      "firstLoss": {
+        "hit": 251,
+        "survived": 251,
+        "revisit": 0
+      }
+    },
+    "base/fall": {
+      "n": 512,
+      "alive": 194,
+      "life": 798.546875,
+      "aim": 28207,
+      "visible": 80848,
+      "aimRate": 0.348889,
+      "both": 30680,
+      "choosePurple": 9698,
+      "chooseFood": 3897,
+      "bothRate": 0.316102,
+      "touch": 6733,
+      "directed": 5468,
+      "wins": 4849,
+      "losses": 1884,
+      "fatal": 120,
+      "raw": 193466,
+      "stored": 93758.4,
+      "overflow": 101110.48,
+      "hitFood": 9957,
+      "alive530": 464,
+      "lateContact": 2933,
+      "lateRaw": 32650,
+      "lateAimRate": 0.438995,
+      "firstWin": {
+        "hit": 460,
+        "survived": 460,
+        "revisit": 457
+      },
+      "firstLoss": {
+        "hit": 44,
+        "survived": 42,
+        "revisit": 28
+      }
+    },
+    "buffer/fall": {
+      "n": 512,
+      "alive": 497,
+      "life": 993.982422,
+      "aim": 6425,
+      "visible": 123660,
+      "aimRate": 0.051957,
+      "both": 49206,
+      "choosePurple": 1935,
+      "chooseFood": 2407,
+      "bothRate": 0.039324,
+      "touch": 4199,
+      "directed": 1624,
+      "wins": 2862,
+      "losses": 1337,
+      "fatal": 11,
+      "raw": 108338,
+      "stored": 6898.08,
+      "overflow": 101548.6,
+      "hitFood": 7320,
+      "alive530": 512,
+      "lateContact": 2266,
+      "lateRaw": 26204,
+      "lateAimRate": 0.079139,
+      "firstWin": {
+        "hit": 453,
+        "survived": 453,
+        "revisit": 435
+      },
+      "firstLoss": {
+        "hit": 59,
+        "survived": 59,
+        "revisit": 36
+      }
+    },
+    "full/fall": {
+      "n": 512,
+      "alive": 512,
+      "life": 1000,
+      "aim": 0,
+      "visible": 128505,
+      "aimRate": 0,
+      "both": 52996,
+      "choosePurple": 0,
+      "chooseFood": 0,
+      "bothRate": 0,
+      "touch": 3138,
+      "directed": 0,
+      "wins": 2218,
+      "losses": 920,
+      "fatal": 0,
+      "raw": 86980,
+      "stored": -21702,
+      "overflow": 108682,
+      "hitFood": 5068,
+      "alive530": 512,
+      "lateContact": 1560,
+      "lateRaw": 19480,
+      "lateAimRate": 0,
+      "firstWin": {
+        "hit": 454,
+        "survived": 454,
+        "revisit": 0
+      },
+      "firstLoss": {
+        "hit": 57,
+        "survived": 57,
+        "revisit": 0
+      }
+    }
+  },
+  "paired": {
+    "base/sym-old": {
+      "life": {
+        "mean": -370.546875,
+        "ci95": [
+          -401.733635,
+          -339.360115
+        ]
+      },
+      "alive": {
+        "mean": -0.380859,
+        "ci95": [
+          -0.426959,
+          -0.33476
+        ]
+      }
+    },
+    "base/main-old": {
+      "life": {
+        "mean": 12.119141,
+        "ci95": [
+          -22.089227,
+          46.327508
+        ]
+      },
+      "alive": {
+        "mean": 0.070313,
+        "ci95": [
+          0.011763,
+          0.128862
+        ]
+      }
+    },
+    "base/half-sym": {
+      "life": {
+        "mean": 217.429688,
+        "ci95": [
+          188.000607,
+          246.858768
+        ]
+      },
+      "alive": {
+        "mean": 0.171875,
+        "ci95": [
+          0.130096,
+          0.213654
+        ]
+      }
+    },
+    "base/main-half": {
+      "life": {
+        "mean": 165.236328,
+        "ci95": [
+          138.400535,
+          192.072121
+        ]
+      },
+      "alive": {
+        "mean": 0.279297,
+        "ci95": [
+          0.232201,
+          0.326393
+        ]
+      }
+    },
+    "base/main-fixed26": {
+      "life": {
+        "mean": -217.371094,
+        "ci95": [
+          -245.178975,
+          -189.563212
+        ]
+      },
+      "alive": {
+        "mean": -0.40625,
+        "ci95": [
+          -0.452153,
+          -0.360347
+        ]
+      }
+    },
+    "base/main-fixed272": {
+      "life": {
+        "mean": -215.960937,
+        "ci95": [
+          -244.158248,
+          -187.763627
+        ]
+      },
+      "alive": {
+        "mean": -0.414062,
+        "ci95": [
+          -0.460714,
+          -0.367411
+        ]
+      }
+    },
+    "base/big26-fixed26": {
+      "life": {
+        "mean": -384.728516,
+        "ci95": [
+          -414.932585,
+          -354.524446
+        ]
+      },
+      "alive": {
+        "mean": -0.664062,
+        "ci95": [
+          -0.706425,
+          -0.6217
+        ]
+      }
+    },
+    "base/half-fixed12": {
+      "life": {
+        "mean": -346.251953,
+        "ci95": [
+          -377.087273,
+          -315.416633
+        ]
+      },
+      "alive": {
+        "mean": -0.613281,
+        "ci95": [
+          -0.659491,
+          -0.567071
+        ]
+      }
+    },
+    "base/big12-half": {
+      "life": {
+        "mean": -142.572266,
+        "ci95": [
+          -174.484504,
+          -110.660027
+        ]
+      },
+      "alive": {
+        "mean": -0.125,
+        "ci95": [
+          -0.170339,
+          -0.079661
+        ]
+      }
+    },
+    "base/high-main": {
+      "life": {
+        "mean": 83.751953,
+        "ci95": [
+          62.780401,
+          104.723505
+        ]
+      },
+      "alive": {
+        "mean": 0.154297,
+        "ci95": [
+          0.111488,
+          0.197106
+        ]
+      }
+    },
+    "base/fall-rise": {
+      "life": {
+        "mean": 170.171875,
+        "ci95": [
+          136.959202,
+          203.384548
+        ]
+      },
+      "alive": {
+        "mean": -0.060547,
+        "ci95": [
+          -0.119304,
+          -0.00179
+        ]
+      }
+    },
+    "base/rise-main": {
+      "life": {
+        "mean": -117.994141,
+        "ci95": [
+          -146.859223,
+          -89.129058
+        ]
+      },
+      "alive": {
+        "mean": -0.076172,
+        "ci95": [
+          -0.125843,
+          -0.026501
+        ]
+      }
+    },
+    "base/fall-main": {
+      "life": {
+        "mean": 52.177734,
+        "ci95": [
+          25.143116,
+          79.212353
+        ]
+      },
+      "alive": {
+        "mean": -0.136719,
+        "ci95": [
+          -0.192568,
+          -0.080869
+        ]
+      }
+    },
+    "buffer/sym-old": {
+      "life": {
+        "mean": -107.826172,
+        "ci95": [
+          -127.76919,
+          -87.883154
+        ]
+      },
+      "alive": {
+        "mean": -0.246094,
+        "ci95": [
+          -0.283441,
+          -0.208747
+        ]
+      }
+    },
+    "buffer/main-old": {
+      "life": {
+        "mean": -5.367187,
+        "ci95": [
+          -10.639609,
+          -0.094766
+        ]
+      },
+      "alive": {
+        "mean": -0.009766,
+        "ci95": [
+          -0.018292,
+          -0.001239
+        ]
+      }
+    },
+    "buffer/half-sym": {
+      "life": {
+        "mean": 98.701172,
+        "ci95": [
+          79.880014,
+          117.52233
+        ]
+      },
+      "alive": {
+        "mean": 0.228516,
+        "ci95": [
+          0.191709,
+          0.265322
+        ]
+      }
+    },
+    "buffer/main-half": {
+      "life": {
+        "mean": 3.757813,
+        "ci95": [
+          -2.403213,
+          9.918838
+        ]
+      },
+      "alive": {
+        "mean": 0.007813,
+        "ci95": [
+          -0.004286,
+          0.019911
+        ]
+      }
+    },
+    "buffer/main-fixed26": {
+      "life": {
+        "mean": -5.367187,
+        "ci95": [
+          -10.639609,
+          -0.094766
+        ]
+      },
+      "alive": {
+        "mean": -0.009766,
+        "ci95": [
+          -0.018292,
+          -0.001239
+        ]
+      }
+    },
+    "buffer/main-fixed272": {
+      "life": {
+        "mean": -5.367187,
+        "ci95": [
+          -10.639609,
+          -0.094766
+        ]
+      },
+      "alive": {
+        "mean": -0.009766,
+        "ci95": [
+          -0.018292,
+          -0.001239
+        ]
+      }
+    },
+    "buffer/big26-fixed26": {
+      "life": {
+        "mean": -48.917969,
+        "ci95": [
+          -62.816694,
+          -35.019244
+        ]
+      },
+      "alive": {
+        "mean": -0.121094,
+        "ci95": [
+          -0.14938,
+          -0.092807
+        ]
+      }
+    },
+    "buffer/half-fixed12": {
+      "life": {
+        "mean": -9.125,
+        "ci95": [
+          -15.817644,
+          -2.432356
+        ]
+      },
+      "alive": {
+        "mean": -0.017578,
+        "ci95": [
+          -0.028972,
+          -0.006184
+        ]
+      }
+    },
+    "buffer/big12-half": {
+      "life": {
+        "mean": -76.599609,
+        "ci95": [
+          -93.403645,
+          -59.795574
+        ]
+      },
+      "alive": {
+        "mean": -0.191406,
+        "ci95": [
+          -0.227197,
+          -0.155615
+        ]
+      }
+    },
+    "buffer/high-main": {
+      "life": {
+        "mean": 2.8125,
+        "ci95": [
+          -1.108002,
+          6.733002
+        ]
+      },
+      "alive": {
+        "mean": 0.005859,
+        "ci95": [
+          -0.000758,
+          0.012477
+        ]
+      }
+    },
+    "buffer/fall-rise": {
+      "life": {
+        "mean": 1.300781,
+        "ci95": [
+          -5.942716,
+          8.544278
+        ]
+      },
+      "alive": {
+        "mean": -0.019531,
+        "ci95": [
+          -0.0357,
+          -0.003362
+        ]
+      }
+    },
+    "buffer/rise-main": {
+      "life": {
+        "mean": -1.951172,
+        "ci95": [
+          -7.84096,
+          3.938616
+        ]
+      },
+      "alive": {
+        "mean": 0,
+        "ci95": [
+          -0.009386,
+          0.009386
+        ]
+      }
+    },
+    "buffer/fall-main": {
+      "life": {
+        "mean": -0.650391,
+        "ci95": [
+          -6.986414,
+          5.685633
+        ]
+      },
+      "alive": {
+        "mean": -0.019531,
+        "ci95": [
+          -0.036584,
+          -0.002478
+        ]
+      }
+    },
+    "full/sym-old": {
+      "life": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "alive": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "full/main-old": {
+      "life": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "alive": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "full/half-sym": {
+      "life": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "alive": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "full/main-half": {
+      "life": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "alive": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "full/main-fixed26": {
+      "life": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "alive": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "full/main-fixed272": {
+      "life": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "alive": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "full/big26-fixed26": {
+      "life": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "alive": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "full/half-fixed12": {
+      "life": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "alive": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "full/big12-half": {
+      "life": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "alive": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "full/high-main": {
+      "life": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "alive": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "full/fall-rise": {
+      "life": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "alive": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "full/rise-main": {
+      "life": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "alive": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "full/fall-main": {
+      "life": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "alive": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "probes": {
+    "old/1": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "old/5": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "old/20": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "old/100": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "sym/1": {
+      "n": 512,
+      "purple": 0.486328,
+      "food": 0.431641,
+      "conditional": 0.529787
+    },
+    "sym/5": {
+      "n": 512,
+      "purple": 0.193359,
+      "food": 0.724609,
+      "conditional": 0.210638
+    },
+    "sym/20": {
+      "n": 512,
+      "purple": 0.007813,
+      "food": 0.910156,
+      "conditional": 0.008511
+    },
+    "sym/100": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "fixed12/1": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "fixed12/5": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "fixed12/20": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "fixed12/100": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "half/1": {
+      "n": 512,
+      "purple": 0.486328,
+      "food": 0.431641,
+      "conditional": 0.529787
+    },
+    "half/5": {
+      "n": 512,
+      "purple": 0.193359,
+      "food": 0.724609,
+      "conditional": 0.210638
+    },
+    "half/20": {
+      "n": 512,
+      "purple": 0.060547,
+      "food": 0.857422,
+      "conditional": 0.065957
+    },
+    "half/100": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "big12/1": {
+      "n": 512,
+      "purple": 0.601563,
+      "food": 0.316406,
+      "conditional": 0.655319
+    },
+    "big12/5": {
+      "n": 512,
+      "purple": 0.386719,
+      "food": 0.53125,
+      "conditional": 0.421277
+    },
+    "big12/20": {
+      "n": 512,
+      "purple": 0.066406,
+      "food": 0.851563,
+      "conditional": 0.07234
+    },
+    "big12/100": {
+      "n": 512,
+      "purple": 0.001953,
+      "food": 0.916016,
+      "conditional": 0.002128
+    },
+    "fixed26/1": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "fixed26/5": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "fixed26/20": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "fixed26/100": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "big26/1": {
+      "n": 512,
+      "purple": 0.720703,
+      "food": 0.197266,
+      "conditional": 0.785106
+    },
+    "big26/5": {
+      "n": 512,
+      "purple": 0.630859,
+      "food": 0.287109,
+      "conditional": 0.687234
+    },
+    "big26/20": {
+      "n": 512,
+      "purple": 0.435547,
+      "food": 0.482422,
+      "conditional": 0.474468
+    },
+    "big26/100": {
+      "n": 512,
+      "purple": 0.423828,
+      "food": 0.494141,
+      "conditional": 0.461702
+    },
+    "fixed272/1": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "fixed272/5": {
+      "n": 512,
+      "purple": 0,
+      "food": 0.917969,
+      "conditional": 0
+    },
+    "fixed272/20": {
+      "n": 512,
+      "purple": 0.917969,
+      "food": 0,
+      "conditional": 1
+    },
+    "fixed272/100": {
+      "n": 512,
+      "purple": 0.917969,
+      "food": 0,
+      "conditional": 1
+    },
+    "main/1": {
+      "n": 512,
+      "purple": 0.673828,
+      "food": 0.244141,
+      "conditional": 0.734043
+    },
+    "main/5": {
+      "n": 512,
+      "purple": 0.515625,
+      "food": 0.402344,
+      "conditional": 0.561702
+    },
+    "main/20": {
+      "n": 512,
+      "purple": 0.568359,
+      "food": 0.349609,
+      "conditional": 0.619149
+    },
+    "main/100": {
+      "n": 512,
+      "purple": 0.585938,
+      "food": 0.332031,
+      "conditional": 0.638298
+    },
+    "high/1": {
+      "n": 512,
+      "purple": 0.759766,
+      "food": 0.158203,
+      "conditional": 0.82766
+    },
+    "high/5": {
+      "n": 512,
+      "purple": 0.703125,
+      "food": 0.214844,
+      "conditional": 0.765957
+    },
+    "high/20": {
+      "n": 512,
+      "purple": 0.851563,
+      "food": 0.066406,
+      "conditional": 0.92766
+    },
+    "high/100": {
+      "n": 512,
+      "purple": 0.912109,
+      "food": 0.005859,
+      "conditional": 0.993617
+    }
+  }
+}

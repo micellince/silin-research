@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Silin 27 · 主观快照</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#193431;--soft:#506965;--teal:#08776a;--line:#dce5e0;--a:#e6a337;--b:#32a6cf;--c:#a584e8}
+body{margin:0;background:#f3f5f0;color:var(--ink);font:14px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1270px;margin:auto;padding:30px clamp(14px,3vw,42px)}
+h1,h2,p{margin:0}h1{font-size:clamp(25px,3vw,32px);letter-spacing:.04em}h2{font-size:17px}small,.note{font-size:13px;color:var(--soft)}
+.row,header,nav,.legend{display:flex;align-items:center;gap:12px}
+.row,header{justify-content:space-between}.brand{font:700 13px ui-monospace,monospace;letter-spacing:.12em;color:var(--teal)}
+nav,article{border:1px solid var(--line);border-radius:18px;background:#fff;padding:21px;box-shadow:0 4px 16px #12363004}
+nav{margin:20px 0 16px;padding:14px 20px}
+button{font:inherit;color:var(--ink);background:#f5f8f6;border:1px solid var(--line);border-radius:9px;padding:6px 13px;cursor:pointer;white-space:nowrap}
+button:hover:enabled{border-color:var(--teal);color:var(--teal)}button:disabled{opacity:.48;cursor:default}
+input[type=range]{display:block;min-width:0;width:100%;margin:0;height:25px;cursor:pointer;accent-color:var(--teal)}
+#frame{flex:1}#index{min-width:7em;text-align:center}#time{white-space:nowrap}
+.columns{display:grid;grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);gap:16px;align-items:start}
+article{min-width:0}
+#field{background:#18332f;border-radius:13px;margin:14px 0 11px;padding:12px 15px 15px}
+#field p{text-align:center;color:#aed7cb;font-size:12px;letter-spacing:.12em;margin-bottom:9px}
+svg{display:block;width:100%}
+.legend{flex-wrap:wrap;gap:5px 15px;font-size:12px;color:var(--soft)}
+.dot{display:inline-block;vertical-align:middle;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.dot.a{background:var(--a)}.dot.b{background:var(--b)}.dot.c{background:var(--c)}
+.dot.wall,.dot.unknown{border-radius:2px;background:#728c87}.dot.unknown{background:#18332f}
+#prev{background:#f5f7f4;border-radius:8px;padding:10px 12px;margin-top:14px;overflow-wrap:anywhere}
+section{border-top:1px solid var(--line);padding-top:17px;margin-top:19px}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:13px;margin:8px 0}
+th,td{padding:9px 6px;border-bottom:1px solid #eaf0eb}
+th{font-size:12px;color:var(--soft);font-weight:500;white-space:nowrap}
+td:first-child,th:first-child{text-align:left}
+tbody tr:last-child td{border:0}
+.sensors{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:13px}
+.sensors output{font-size:24px;font-weight:600;color:var(--teal)}
+#pressure{accent-color:#7859b3}#pVal{color:#7859b3}
+#queue{padding:8px 0}
+#reset{font-size:13px}
+#result{margin:13px 0 5px;background:#eaf5ef;padding:12px 14px;border-radius:10px;color:#095f54}
+#result strong{display:block;font-size:16px}
+.scroll{overflow-x:auto}
+#pred{min-width:445px}#pred th:not(:first-child){min-width:53px}
+#pred td:first-child{min-width:100px;max-width:180px;overflow-wrap:anywhere}
+#pred td:last-child{font-weight:650}
+#pred .best{background:#eaf5ef;color:#095f54}
+code{display:block;font:12px/1.5 ui-monospace,monospace;color:var(--soft);overflow-wrap:anywhere;white-space:pre-wrap}
+mark{display:inline-block;background:#dce8f0;color:#294b66;font-size:11px;border-radius:5px;padding:0 5px;margin-left:5px}
+.best td:last-child:after{content:"最高";display:block;font-size:11px}
+@media(max-width:1020px){.columns{grid-template-columns:1fr}main{max-width:760px}}
+@media(max-width:560px){
+main{padding:19px 10px}nav,article{padding:14px}nav{flex-wrap:wrap;gap:9px;justify-content:space-between}
+#frame{flex-basis:100%;order:-1}header{align-items:flex-start;flex-direction:column;gap:3px}
+th,td{padding:7px 3px}.sensors{gap:13px}.sensors output{font-size:20px}.legend{gap:5px 10px}
+#pred{min-width:0;font-size:12px}#pred td:first-child{min-width:65px}#pred th:not(:first-child){min-width:0;white-space:normal;line-height:1.35}
+}
+section p{margin-top:8px}.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 9px}.tabs button[aria-pressed=true]{background:#0c685d;color:#fff;border-color:#0c685d}
+#source{margin:5px 0 17px;max-width:900px}#nav[hidden]{display:none}
+.readout{background:#eef3f8;border-radius:9px;padding:10px;margin-top:12px}
+#original{font-variant-numeric:tabular-nums}
+details{margin:1rem 0;padding:10px;color:var(--soft)}summary{cursor:pointer}
+@media(max-width:560px){#field{padding:8px} .tabs button{font-size:13px} .row{flex-wrap:wrap}}
+</style>
+<main>
+<header><div><p class="brand">SILIN / 27</p><h1>主观快照</h1></div><p class="note">从小圆点的位置，看看它此刻知道什么。</p></header>
+<div class="tabs"><button id="probe" aria-pressed="true">第 711 步前 · 旧场景试算</button><button id="live" aria-pressed="false">新世界 · 连续回放</button><button id="nap">第一次带着积压入睡</button></div>
+<p class="note" id="source"></p>
+<nav id="nav" aria-label="快照回放">
+<button id="back">上一帧</button><output id="index" for="frame"></output>
+<input type="range" id="frame" aria-label="回放帧" min="0" value="0" step="1">
+<button id="next">下一帧</button>
+</nav>
+<div class="columns">
+<article>
+<div class="row"><h2>眼前的世界</h2><span id="time" class="note"></span></div>
+<div id="field"><p>↑ 前方</p><svg id="map" role="img" aria-label="主观视野" viewBox="0 0 440 240"></svg></div>
+<div class="legend">
+<span>▲ 自己</span><span><i class="dot a"></i>A 色</span><span><i class="dot b"></i>B 色</span><span><i class="dot c"></i>紫色</span><span><i class="dot wall"></i>墙</span><span><i class="dot unknown"></i>不可见</span><span>◎ 试算目标</span></div>
+<p id="prev"></p>
+<section>
+<h2>已有的颜色经验</h2>
+<table><thead><tr><th>颜色</th><th>次数</th><th>平均剂量</th><th>正向</th><th>负向</th></tr></thead><tbody id="memory"></tbody></table>
+<p class="note">经验只统计截至这一帧的入口剂量，区别于身体实际存入的量。</p>
+</section>
+</article>
+<article>
+<div class="row"><h2>身体读数</h2><button id="reset">恢复本帧读数</button></div>
+<div class="sensors">
+<label><span class="row">可用体力<output id="eVal" for="energy"></output></span>
+<input type="range" id="energy" min="0" max="100" step="any"><small id="eOrig"></small></label>
+<label><span class="row">睡眠压力<output id="pVal" for="pressure"></output></span>
+<input type="range" id="pressure" min="0" max="100" step="any"><small id="pOrig"></small></label>
+</div>
+<p id="queue"></p>
+<p class="note">体力可以恢复。清醒时睡眠压力随活动和积压增加，吃到球不会直接消困。小睡持续 6 拍，降低睡眠压力，合并未整理的经历。</p>
+<section>
+<div class="row"><h2>候选动作预测</h2><small id="mode"></small></div>
+<div id="result" aria-live="polite"></div>
+<div class="scroll"><table id="pred">
+<thead><tr><th>动作与序列</th><th>能量</th><th>睡眠压力</th><th>积压</th><th>耗尽率</th><th>程序评分</th></tr></thead><tbody id="choices"></tbody>
+</table></div>
+<p class="note">模型根据经验预测动作后的能量、睡眠压力、积压条数和体力耗尽概率，还预测下次能看到几个球。程序再按设定的规则评分，分数越高越优。「实际」标出原轨迹的选择。</p>
+</section>
+<p class="readout" id="original"></p><section class="note">拖动滑块只改变当前快照的假设读数。后续轨迹和已有经验保持原样，切换快照时恢复该帧的读数。</section>
+</article>
+</div>
+<details><summary>哪些是小圆点知道的？</summary>
+<p>眼前 45 个位置中可见的墙、空地、三种颜色和已知短路线，自己的体力、睡眠压力、积压、上次动作和效果、每种颜色的经验与间隔。深色格表示看不见。目标坐标按（前方格数，右侧格数）表示，负的右侧格数代表左边。</p>
+<p>F 前进，L 左转，R 右转，S 停留，Z 小睡，X 耗尽后的被动恢复。模型比较的是一个选项结束后能看到的结果。世界编号、完整地图、颜色的真实作用、复生计划、胜率、剩余观察时间都没有输入网络。</p>
+<p>网络有 328 个输入、32 个隐藏单元和 5 个预测值。它看过其他地图的模拟经历。进入这里以后权重冻结，每只圆点继续更新各自的经验。程序偏好体力充足、压力较低、耗时短、耗尽风险低的状态。停留得分最高时进入无目标游走，其他情况下也有 8% 自发运动。</p>
+</details>
+</main>
+<script>
+/*BUNDLE27*/
+;(()=>{
+const el=id=>document.getElementById(id), frame=el('frame'), energy=el('energy'), pressure=el('pressure')
+let frames=[demo.old]
+const fmt=(v,d=1)=>Number(v.toFixed(d)).toString()
+const colors=['#e6a337','#32a6cf','#a584e8']
+function draw(f,target){
+  let html=''
+  for(let a=5;a>=0;a--)for(let b=-5;b<=5;b++){
+    const x=220+b*40,y=220-a*40,k=f.cells.find(c=>c.a===a&&c.b===b)?.kind,self=!a&&!b
+    const bg=k===-1?'#728c87':k===undefined&&!self?'#1f3c38':'#e0eee5'
+    html+='<g transform="translate('+x+' '+y+')"><rect x="-19" y="-19" width="38" height="38" rx="4" fill="'+bg+'"/>'
+    if(k>0)html+='<circle r="10" fill="'+colors[k-1]+'"/>'
+    if(self)html+='<path d="M0 -13L11 10L0 6L-11 10Z" fill="#075648" stroke="white" stroke-width="1.5"/>'
+    if(target.a===a&&target.b===b)html+='<circle r="15" stroke="#fff" stroke-width="4" fill="none"/><circle r="15" stroke="#08776a" stroke-width="2" fill="none"/>'
+    html+='</g>'
+  }
+  el('map').innerHTML=html
+}
+function write(id,v){el(id).textContent=v}
+function preview(){
+  const f=frames[+frame.value], E=+energy.value,P=+pressure.value
+  write('eVal',fmt(E));write('pVal',fmt(P))
+  const changed=Math.abs(E-f.E)>1e-6||Math.abs(P-f.P)>1e-6
+  write('mode',changed?'假设读数':'原始读数')
+  el('reset').disabled=!changed
+  const preds=demo.predict(f,E,P)
+  const best=preds.reduce((j,v,i)=>v.score>preds[j].score?i:j,0)
+  const choices=el('choices')
+  choices.replaceChildren()
+  preds.forEach((p,i)=>{
+    const o=f.options[i],r=choices.insertRow(),name=r.insertCell()
+    name.textContent=o.name
+    if(i===best)r.className='best'
+    if(i===f.chosen)name.appendChild(document.createElement('mark')).textContent='实际'
+    name.appendChild(document.createElement('code')).textContent=o.seq
+    for(const v of [fmt(p.energy),fmt(p.pressure),fmt(p.queue),fmt(100*p.empty)+'%',fmt(p.score,3)])r.insertCell().textContent=v
+  })
+  const o=f.options[best],actual=f.options[f.chosen]
+  write('result','')
+  el('result').appendChild(document.createElement('strong')).textContent='试算首选 · '+o.name
+  el('result').append('预测到达后可见 '+fmt(preds[best].objects)+' 个球。'+(f===demo.old?'旧版实际选择':'原轨迹按'+f.reason+'选择')+'「'+actual.name+'」。')
+  write('original',f===demo.old?'旧轨迹中，第 711 步直走后紫球扣了 26 点。原实验到此结束。新世界把这种情况改为暂时耗尽。':('原轨迹实际结果 · 体力 '+fmt(f.result.energy)+'，压力 '+fmt(f.result.pressure)+'，待整理 '+f.result.queue+' 条，可见球 '+f.result.objects+' 个。'+(f.result.empty?'随后被动休息四拍，恢复 8 点体力。':'')))
+  draw(f,o)
+}
+function select(i){
+  frame.value=i
+  const f=frames[i]
+  el('back').disabled=i===0
+  el('next').disabled=i===frames.length-1
+  write('index','第 '+(i+1)+' / '+frames.length+' 帧')
+  write('time','已过 '+f.t+' 步')
+  write('prev','上一步 · '+(f.prev||'尚未行动'))
+  write('queue','等待整理的记录 · '+f.queue+' 条')
+  energy.value=f.E;pressure.value=f.P
+  write('eOrig','原始 '+fmt(f.E)+' / 100')
+  write('pOrig','原始 '+fmt(f.P)+' / 100')
+  const table=el('memory')
+  table.replaceChildren()
+  f.mem.forEach((m,j)=>{
+    const r=table.insertRow()
+    r.insertCell().innerHTML='<i class="dot '+['a','b','c'][j]+'"></i>'+['A 色','B 色','紫色'][j]
+    for(const v of [m.n,m.n?(m.mean>0?'+':'')+fmt(m.mean,2):'—',m.win,m.loss])r.insertCell().textContent=v
+  })
+  preview()
+}
+function mode(old,i=0){
+  frames=old?[demo.old]:demo.frames
+  el('probe').setAttribute('aria-pressed',String(old))
+  el('live').setAttribute('aria-pressed',String(!old))
+  el('source').textContent=old?'世界 250017 · 沿用旧版第 710 步结束时的视野、体力和接触史。旧版没有困意记录，这里假设睡眠压力为 30，30 次接触均未整理。只做当前一步的试算。':'世界 272001 · 180 个连续决策点。每个选项可持续一拍或多拍。这里只显示它当时能看见的区域。'
+  el('nav').hidden=old
+  frame.max=frames.length-1
+  select(i)
+}
+el('probe').onclick=()=>mode(true)
+el('live').onclick=()=>mode(false)
+el('nap').onclick=()=>mode(false,demo.nap)
+frame.oninput=el('reset').onclick=()=>select(+frame.value)
+el('back').onclick=()=>select(+frame.value-1)
+el('next').onclick=()=>select(+frame.value+1)
+energy.oninput=pressure.oninput=preview
+mode(true)
+})()
+</script>
+</html>

@@ -1,0 +1,60 @@
+<section id="d25" class="tabular-nums">
+<style>
+#d25{color:var(--foreground);container-type:inline-size;max-width:960px;margin:auto;display:grid;gap:14px}
+#d25 .dual25{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#d25 .row25{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px}
+#d25 .spread25{justify-content:space-between}
+#d25 .small25{font-size:12px;color:var(--muted-foreground)}
+#d25 .mono25{display:flex;gap:6px 14px;flex-wrap:wrap}
+#d25 .mono25 span{white-space:nowrap}
+#d25 canvas{width:100%;aspect-ratio:25/17;display:block;border-radius:9px}
+#d25 .sim25{display:grid;gap:6px}
+#d25 .b25{font-weight:500}
+#d25 .fill25{height:5px;background:color-mix(in srgb,var(--foreground) 9%,transparent);overflow:hidden;border-radius:5px}
+#d25 .fill25 i{display:block;height:100%;background:var(--viz-series-3)}
+#d25 .status25{display:flex;gap:6px 12px;flex-wrap:wrap}
+#d25 .var25{font-weight:500;color:var(--foreground)}
+#d25 .number25{font-weight:500;color:var(--purple)}
+#d25 .duo25{display:grid;align-content:start;gap:7px;min-width:0}
+#d25 .line25{display:flex;align-items:baseline;gap:4px;flex-wrap:wrap}
+#d25 .space25{flex:1}
+@container(max-width:560px){#d25 .dual25{grid-template-columns:minmax(0,1fr);gap:12px}#d25 .duo25{gap:4px}#d25 canvas{max-width:380px;margin:auto}}
+</style>
+<span hidden aria-hidden="true"><i data-f="ink" style="color:var(--foreground)"></i><i data-f="paper" style="color:var(--background)"></i><i data-f="purple" style="color:var(--purple)"></i><i data-f="food" style="color:var(--viz-series-1)"></i><i data-f="path" style="color:var(--viz-series-3)"></i></span>
+<div class="row25"><h2>同一颗紫球，两种经验</h2><span class="small25">SILIN  /  25</span></div>
+<div class="viz-controls">
+<label class="form-label">紫球的实际作用
+<select class="form-select" data-f="stake"><option value="2">各半概率 +2 或 −2</option><option value="18">各半概率 +18 或 −18</option><option value="0">碰到不加减</option><option value="sham">只传递 ±2 信号，不加减</option></select></label>
+<label class="form-label">外部补给
+<select class="form-select" data-f="supply"><option value="base">靠自己觅食</option><option value="buffer">每步补 0.6 点</option><option value="full">每步补满</option></select></label>
+</div>
+<div class="row25 small25"><span><span style="color:var(--viz-series-1)">◆</span> 食物 +26</span><span>○ 无效</span><span><span style="color:var(--purple)">●</span> 紫球</span><span>◎ 当前目标</span><span>浅色扇面为视野</span></div>
+<div class="dual25">
+<div class="duo25">
+<div class="row25 spread25"><span class="b25">只记是否补能</span><span class="small25">能量 <span class="var25" data-f="en0"></span></span></div>
+<div class="fill25"><i data-f="bar0"></i></div>
+<canvas role="img" data-f="c0" aria-label="只记补能与否的小圆点"></canvas>
+<div class="line25"><span class="small25">紫球估值</span><span class="number25" data-f="v0"></span><span class="space25"></span><span class="b25" data-f="act0"></span></div>
+<div class="mono25 small25"><span>触碰紫球 <b class="var25" data-f="cnt0"></b></span><span>紫球累计加减 <b class="var25" data-f="raw0"></b></span></div>
+</div>
+<div class="duo25">
+<div class="row25 spread25"><span class="b25">记下实际增减</span><span class="small25">能量 <span class="var25" data-f="en1"></span></span></div>
+<div class="fill25"><i data-f="bar1"></i></div>
+<canvas role="img" data-f="c1" aria-label="记录正负增减的小圆点"></canvas>
+<div class="line25"><span class="small25">紫球估值</span><span class="number25" data-f="v1"></span><span class="space25"></span><span class="b25" data-f="act1"></span></div>
+<div class="mono25 small25"><span>触碰紫球 <b class="var25" data-f="cnt1"></b></span><span>紫球累计加减 <b class="var25" data-f="raw1"></b></span></div>
+</div>
+</div>
+<div class="sim25">
+<div class="row25 spread25"><label for="d25time" data-f="tick"></label><span aria-live="polite" class="small25" data-f="split"></span></div>
+<input class="form-range" type="range" id="d25time" min="0" max="1000" value="235" data-f="range" aria-label="回放步数">
+<div class="row25">
+<button type="button" class="btn btn-primary" data-f="play">播放</button>
+<button type="button" class="btn" data-f="step">下一步</button>
+<button type="button" class="btn" data-f="jump">首次分岔</button>
+<span class="space25"></span>
+<button type="button" class="btn" data-f="world">下一个世界</button>
+<span class="small25" data-f="seed"></span>
+</div>
+</div>
+</section>

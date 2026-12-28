@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="590" viewBox="0 0 1040 590" role="img" aria-labelledby="fig6 desc6">
+<title id="fig6">怎样从预测中选出动作</title><desc id="desc6">当前观测和候选动作驱动预测。目标图只进入终点代价。CEM 基于代价迭代优化动作分布，最后执行首步，再次观察。</desc>
+<defs>
+<marker id="f6data" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#295779" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f6predict" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#006B63" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f6target" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#694998" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f6cost" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#994412" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f6control" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#4A6071" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FCFDFC"/>
+<g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="32" y="41" text-anchor="start" font-size="23" font-weight="700" fill="#006B63">06</text>
+<text x="89" y="42" text-anchor="start" font-size="25" font-weight="650" fill="#132E44">怎样从预测中选出动作</text>
+<text x="1008" y="40" text-anchor="end" font-size="16" font-weight="550" fill="#41596B">V-JEPA 2-AC   /   规划与执行</text>
+<path d="M32 64L1008 64" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<rect x="32" y="100" width="278" height="90" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="171.0" y="140.0" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">现实中的当前状态</text>
+<text x="171.0" y="164.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">当前图像编码 zₜ 和位姿 sₜ</text>
+<rect x="391" y="100" width="280" height="90" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="531.0" y="140.0" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">让模型试走</text>
+<text x="531.0" y="164.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">用候选动作向前推演 H 步</text>
+<rect x="748" y="100" width="260" height="90" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="878.0" y="140.0" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">预测的终点</text>
+<text x="878.0" y="164.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">未来视觉表征 ẑ</text>
+<path d="M310 145H387" marker-end="url(#f6data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M671 145H744" marker-end="url(#f6predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="391" y="258" width="280" height="89" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="531.0" y="297.5" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">CEM 动作搜索</text>
+<text x="531.0" y="321.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">采样多组候选动作序列</text>
+<path d="M531 258V194" marker-end="url(#f6data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="547" y="230" text-anchor="start" font-size="16" font-weight="550" fill="#295779">候选序列</text>
+<rect x="748" y="258" width="260" height="89" rx="12" fill="#FCEEDC" stroke="#994412" stroke-width="1.45"/>
+<text x="878.0" y="297.5" text-anchor="middle" font-size="20" font-weight="650" fill="#994412">目标代价</text>
+<text x="878.0" y="321.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">终点和目标的 L1 距离</text>
+<path d="M878 190V254" marker-end="url(#f6predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="748" y="423" width="260" height="93" rx="12" fill="#F1ECFA" stroke="#694998" stroke-width="1.45"/>
+<text x="878.0" y="464.5" text-anchor="middle" font-size="20" font-weight="650" fill="#694998">预先给定的目标图</text>
+<text x="878.0" y="488.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">同一编码器得到 z_g</text>
+<path d="M878 423V351" marker-end="url(#f6target)"  stroke="#694998" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="893" y="392" text-anchor="start" font-size="16" font-weight="550" fill="#694998">只参与比较</text>
+<path d="M783 347V392H609V351" marker-end="url(#f6cost)"  stroke="#994412" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="691" y="414" text-anchor="middle" font-size="16" font-weight="550" fill="#994412">用较优序列更新分布</text>
+<rect x="32" y="258" width="278" height="89" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="171.0" y="297.5" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">取迭代后的均值序列</text>
+<text x="171.0" y="321.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">只把第一个动作交给机器人</text>
+<path d="M391 303H314" marker-end="url(#f6data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170 258V194" marker-end="url(#f6data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="185" y="230" text-anchor="start" font-size="16" font-weight="550" fill="#295779">执行后重看</text>
+<text x="32" y="453" text-anchor="start" font-size="17" font-weight="550" fill="#4A6071">实机实验   /   附录 B.2</text>
+<text x="32" y="485" text-anchor="start" font-size="19" font-weight="550" fill="#295779">H = 1    ·    800 条候选    ·    取前 10 条    ·    迭代 10 轮</text>
+<text x="32" y="515" text-anchor="start" font-size="16" font-weight="550" fill="#4A6071">每轮优化的是动作分布。推演期间模型参数保持固定。</text>
+<path d="M32 540L1008 540" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<text x="32" y="571" text-anchor="start" font-size="15" font-weight="450" fill="#41596B">论文重绘   ·   V-JEPA 2 图 7、式 5   ·   目标是靠近指定图像，规划阶段不需要知道真实未来。</text>
+<text x="1008" y="571" text-anchor="end" font-size="14" font-weight="650" fill="#006B63">SILIN    /    ORION</text>
+</g></svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="543" viewBox="0 0 1040 543" role="img" aria-labelledby="fig2 desc2">
+<title id="fig2">JEPA 在哪里比较预测与现实</title><desc id="desc2">上下文 x 经过编码和预测得到目标表征的估计。与真实 y 的编码在表征空间比较。可选潜变量 z 表示上下文不能确定的因素。</desc>
+<defs>
+<marker id="f2data" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#295779" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f2predict" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#006B63" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f2target" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#694998" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f2cost" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#994412" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f2control" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#4A6071" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FCFDFC"/>
+<g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="32" y="41" text-anchor="start" font-size="23" font-weight="700" fill="#006B63">02</text>
+<text x="89" y="42" text-anchor="start" font-size="25" font-weight="650" fill="#132E44">JEPA 在哪里比较预测与现实</text>
+<text x="1008" y="40" text-anchor="end" font-size="16" font-weight="550" fill="#41596B">联合嵌入预测架构   /   通用形式</text>
+<path d="M32 64L1008 64" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<text x="32" y="103" text-anchor="start" font-size="18" font-weight="550" fill="#006B63">预测路径   ·   先看到的部分</text>
+<rect x="32" y="138" width="146" height="84" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="105.0" y="175.0" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">上下文 x</text>
+<text x="105.0" y="199.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">已知信息</text>
+<rect x="236" y="138" width="182" height="84" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="327.0" y="175.0" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">编码器 E_x</text>
+<text x="327.0" y="199.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">得到 s_x = E_x(x)</text>
+<rect x="485" y="138" width="211" height="84" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="590.5" y="175.0" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">预测器 P</text>
+<text x="590.5" y="199.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">从 s_x 推测目标</text>
+<rect x="763" y="138" width="245" height="84" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="885.5" y="175.0" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">预测表征 ŝ_y</text>
+<text x="885.5" y="199.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">P(s_x, z)</text>
+<path d="M178 180H232" marker-end="url(#f2data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M418 180H481" marker-end="url(#f2data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M696 180H759" marker-end="url(#f2predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="485" y="266" width="211" height="80" rx="12" fill="#F1F4F5" stroke="#4A6071" stroke-width="1.45"/>
+<text x="590.5" y="301.0" text-anchor="middle" font-size="20" font-weight="650" fill="#4A6071">可选潜变量 z</text>
+<text x="590.5" y="325.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">容纳多种可能</text>
+<path d="M591 266V226" marker-end="url(#f2control)" stroke-dasharray="7 6" stroke="#4A6071" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="351" text-anchor="start" font-size="18" font-weight="550" fill="#694998">参照路径   ·   学习时能看到的部分</text>
+<rect x="32" y="377" width="146" height="84" rx="12" fill="#F1ECFA" stroke="#694998" stroke-width="1.45"/>
+<text x="105.0" y="414.0" text-anchor="middle" font-size="20" font-weight="650" fill="#694998">目标 y</text>
+<text x="105.0" y="438.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">实际观测</text>
+<rect x="236" y="377" width="182" height="84" rx="12" fill="#F1ECFA" stroke="#694998" stroke-width="1.45"/>
+<text x="327.0" y="414.0" text-anchor="middle" font-size="20" font-weight="650" fill="#694998">编码器 E_y</text>
+<text x="327.0" y="438.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">提取训练目标</text>
+<rect x="485" y="377" width="211" height="84" rx="12" fill="#F1ECFA" stroke="#694998" stroke-width="1.45"/>
+<text x="590.5" y="414.0" text-anchor="middle" font-size="20" font-weight="650" fill="#694998">实际表征 s_y</text>
+<text x="590.5" y="438.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">E_y(y)</text>
+<path d="M178 419H232" marker-end="url(#f2target)"  stroke="#694998" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M418 419H481" marker-end="url(#f2target)"  stroke="#694998" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="763" y="312" width="245" height="149" rx="12" fill="#FCEEDC" stroke="#994412" stroke-width="1.45"/>
+<text x="885.5" y="357.5" text-anchor="middle" font-size="20" font-weight="650" fill="#994412">表征差异 D</text>
+<text x="885.5" y="381.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">D(ŝ_y, s_y)</text>
+<text x="885.5" y="404.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">评价这次预测</text>
+<text x="885.5" y="427.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">可用于学习</text>
+<path d="M696 419H759" marker-end="url(#f2target)"  stroke="#694998" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M885 222V308" marker-end="url(#f2predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="275" text-anchor="start" font-size="16" font-weight="550" fill="#4A6071">两个编码器可以共享参数，也可以不同。</text>
+<text x="32" y="301" text-anchor="start" font-size="16" font-weight="550" fill="#4A6071">训练还要防止所有输入都映成同一个值。</text>
+<path d="M32 493L1008 493" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<text x="32" y="524" text-anchor="start" font-size="15" font-weight="450" fill="#41596B">原理重绘   ·   LeCun，图 12–14   ·   z 表示尚未确定的因素。目标位置、已知动作可另作条件。</text>
+<text x="1008" y="524" text-anchor="end" font-size="14" font-weight="650" fill="#006B63">SILIN    /    ORION</text>
+</g></svg>

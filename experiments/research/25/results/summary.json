@@ -1,0 +1,1318 @@
+{
+  "life": {
+    "base/0/sign": {
+      "n": 512,
+      "meanLife": 745.457031,
+      "alive": 237,
+      "accessible": 96161,
+      "aimed": 5192,
+      "aimRate": 0.053993,
+      "aim60": {
+        "mean": 3.492188,
+        "ci95": [
+          3.172738,
+          3.811637
+        ]
+      },
+      "touch": 3184,
+      "targetedContacts": 1816,
+      "wins": 0,
+      "losses": 0,
+      "raw": 0,
+      "absorbed": 0,
+      "extra": 0
+    },
+    "base/0/net": {
+      "n": 512,
+      "meanLife": 745.457031,
+      "alive": 237,
+      "accessible": 96161,
+      "aimed": 5192,
+      "aimRate": 0.053993,
+      "aim60": {
+        "mean": 3.492188,
+        "ci95": [
+          3.172738,
+          3.811637
+        ]
+      },
+      "touch": 3184,
+      "targetedContacts": 1816,
+      "wins": 0,
+      "losses": 0,
+      "raw": 0,
+      "absorbed": 0,
+      "extra": 0
+    },
+    "base/2/sign": {
+      "n": 512,
+      "meanLife": 788.042969,
+      "alive": 292,
+      "accessible": 92254,
+      "aimed": 19860,
+      "aimRate": 0.215275,
+      "aim60": {
+        "mean": 4.464844,
+        "ci95": [
+          4.039362,
+          4.890326
+        ]
+      },
+      "touch": 5515,
+      "targetedContacts": 4300,
+      "wins": 2733,
+      "losses": 2782,
+      "raw": -98,
+      "absorbed": -117.44,
+      "extra": 0
+    },
+    "base/2/net": {
+      "n": 512,
+      "meanLife": 734.25,
+      "alive": 228,
+      "accessible": 94324,
+      "aimed": 5202,
+      "aimRate": 0.05515,
+      "aim60": {
+        "mean": 3.359375,
+        "ci95": [
+          3.056491,
+          3.662259
+        ]
+      },
+      "touch": 3150,
+      "targetedContacts": 1762,
+      "wins": 1564,
+      "losses": 1586,
+      "raw": -44,
+      "absorbed": -55.76,
+      "extra": 0
+    },
+    "base/18/sign": {
+      "n": 512,
+      "meanLife": 654.089844,
+      "alive": 187,
+      "accessible": 74703,
+      "aimed": 16588,
+      "aimRate": 0.222053,
+      "aim60": {
+        "mean": 4.308594,
+        "ci95": [
+          3.902646,
+          4.714541
+        ]
+      },
+      "touch": 4560,
+      "targetedContacts": 3579,
+      "wins": 2292,
+      "losses": 2268,
+      "raw": 432,
+      "absorbed": -2767.8,
+      "extra": 0
+    },
+    "base/18/net": {
+      "n": 512,
+      "meanLife": 654.394531,
+      "alive": 186,
+      "accessible": 83301,
+      "aimed": 6218,
+      "aimRate": 0.074645,
+      "aim60": {
+        "mean": 2.910156,
+        "ci95": [
+          2.637262,
+          3.183051
+        ]
+      },
+      "touch": 3030,
+      "targetedContacts": 1623,
+      "wins": 1473,
+      "losses": 1557,
+      "raw": -1512,
+      "absorbed": -4578.56,
+      "extra": 0
+    },
+    "buffer/0/sign": {
+      "n": 512,
+      "meanLife": 1000,
+      "alive": 512,
+      "accessible": 129889,
+      "aimed": 484,
+      "aimRate": 0.003726,
+      "aim60": {
+        "mean": 0.298828,
+        "ci95": [
+          0.21355,
+          0.384106
+        ]
+      },
+      "touch": 3163,
+      "targetedContacts": 243,
+      "wins": 0,
+      "losses": 0,
+      "raw": 0,
+      "absorbed": 0,
+      "extra": 303061.72
+    },
+    "buffer/0/net": {
+      "n": 512,
+      "meanLife": 1000,
+      "alive": 512,
+      "accessible": 129889,
+      "aimed": 484,
+      "aimRate": 0.003726,
+      "aim60": {
+        "mean": 0.298828,
+        "ci95": [
+          0.21355,
+          0.384106
+        ]
+      },
+      "touch": 3163,
+      "targetedContacts": 243,
+      "wins": 0,
+      "losses": 0,
+      "raw": 0,
+      "absorbed": 0,
+      "extra": 303061.72
+    },
+    "buffer/2/sign": {
+      "n": 512,
+      "meanLife": 1000,
+      "alive": 512,
+      "accessible": 128146,
+      "aimed": 2334,
+      "aimRate": 0.018214,
+      "aim60": {
+        "mean": 0.445313,
+        "ci95": [
+          0.293266,
+          0.597359
+        ]
+      },
+      "touch": 3627,
+      "targetedContacts": 907,
+      "wins": 1802,
+      "losses": 1825,
+      "raw": -46,
+      "absorbed": -130.04,
+      "extra": 302935.68
+    },
+    "buffer/2/net": {
+      "n": 512,
+      "meanLife": 1000,
+      "alive": 512,
+      "accessible": 129426,
+      "aimed": 491,
+      "aimRate": 0.003794,
+      "aim60": {
+        "mean": 0.302734,
+        "ci95": [
+          0.217045,
+          0.388424
+        ]
+      },
+      "touch": 3234,
+      "targetedContacts": 252,
+      "wins": 1596,
+      "losses": 1638,
+      "raw": -84,
+      "absorbed": -172.8,
+      "extra": 302940.24
+    },
+    "buffer/18/sign": {
+      "n": 512,
+      "meanLife": 999.957031,
+      "alive": 511,
+      "accessible": 128405,
+      "aimed": 2885,
+      "aimRate": 0.022468,
+      "aim60": {
+        "mean": 0.390625,
+        "ci95": [
+          0.275677,
+          0.505573
+        ]
+      },
+      "touch": 3731,
+      "targetedContacts": 1006,
+      "wins": 1925,
+      "losses": 1806,
+      "raw": 2142,
+      "absorbed": -11566.08,
+      "extra": 302476.76
+    },
+    "buffer/18/net": {
+      "n": 512,
+      "meanLife": 998.414063,
+      "alive": 511,
+      "accessible": 131151,
+      "aimed": 788,
+      "aimRate": 0.006008,
+      "aim60": {
+        "mean": 0.265625,
+        "ci95": [
+          0.188237,
+          0.343013
+        ]
+      },
+      "touch": 3374,
+      "targetedContacts": 351,
+      "wins": 1764,
+      "losses": 1610,
+      "raw": 2772,
+      "absorbed": -11570,
+      "extra": 301925.64
+    },
+    "full/0/sign": {
+      "n": 512,
+      "meanLife": 1000,
+      "alive": 512,
+      "accessible": 128505,
+      "aimed": 0,
+      "aimRate": 0,
+      "aim60": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "touch": 3138,
+      "targetedContacts": 0,
+      "wins": 0,
+      "losses": 0,
+      "raw": 0,
+      "absorbed": 0,
+      "extra": 417103.52
+    },
+    "full/0/net": {
+      "n": 512,
+      "meanLife": 1000,
+      "alive": 512,
+      "accessible": 128505,
+      "aimed": 0,
+      "aimRate": 0,
+      "aim60": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "touch": 3138,
+      "targetedContacts": 0,
+      "wins": 0,
+      "losses": 0,
+      "raw": 0,
+      "absorbed": 0,
+      "extra": 417103.52
+    },
+    "full/2/sign": {
+      "n": 512,
+      "meanLife": 1000,
+      "alive": 512,
+      "accessible": 128505,
+      "aimed": 0,
+      "aimRate": 0,
+      "aim60": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "touch": 3138,
+      "targetedContacts": 0,
+      "wins": 1603,
+      "losses": 1535,
+      "raw": 136,
+      "absorbed": -1467,
+      "extra": 418565.52
+    },
+    "full/2/net": {
+      "n": 512,
+      "meanLife": 1000,
+      "alive": 512,
+      "accessible": 128505,
+      "aimed": 0,
+      "aimRate": 0,
+      "aim60": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "touch": 3138,
+      "targetedContacts": 0,
+      "wins": 1603,
+      "losses": 1535,
+      "raw": 136,
+      "absorbed": -1467,
+      "extra": 418565.52
+    },
+    "full/18/sign": {
+      "n": 512,
+      "meanLife": 1000,
+      "alive": 512,
+      "accessible": 128505,
+      "aimed": 0,
+      "aimRate": 0,
+      "aim60": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "touch": 3138,
+      "targetedContacts": 0,
+      "wins": 1603,
+      "losses": 1535,
+      "raw": 1224,
+      "absorbed": -26027,
+      "extra": 443077.52
+    },
+    "full/18/net": {
+      "n": 512,
+      "meanLife": 1000,
+      "alive": 512,
+      "accessible": 128505,
+      "aimed": 0,
+      "aimRate": 0,
+      "aim60": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "touch": 3138,
+      "targetedContacts": 0,
+      "wins": 1603,
+      "losses": 1535,
+      "raw": 1224,
+      "absorbed": -26027,
+      "extra": 443077.52
+    }
+  },
+  "paired": {
+    "base/0": {
+      "signMinusNetLife": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "signMinusNetEarly": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "base/2": {
+      "signMinusNetLife": {
+        "mean": 53.792969,
+        "ci95": [
+          26.713941,
+          80.871997
+        ]
+      },
+      "signMinusNetEarly": {
+        "mean": 1.105469,
+        "ci95": [
+          0.883342,
+          1.327595
+        ]
+      }
+    },
+    "base/18": {
+      "signMinusNetLife": {
+        "mean": -0.304687,
+        "ci95": [
+          -32.744531,
+          32.135156
+        ]
+      },
+      "signMinusNetEarly": {
+        "mean": 1.398438,
+        "ci95": [
+          1.14,
+          1.656875
+        ]
+      }
+    },
+    "buffer/0": {
+      "signMinusNetLife": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "signMinusNetEarly": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "buffer/2": {
+      "signMinusNetLife": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "signMinusNetEarly": {
+        "mean": 0.142578,
+        "ci95": [
+          0.059985,
+          0.225172
+        ]
+      }
+    },
+    "buffer/18": {
+      "signMinusNetLife": {
+        "mean": 1.542969,
+        "ci95": [
+          -1.566774,
+          4.652712
+        ]
+      },
+      "signMinusNetEarly": {
+        "mean": 0.125,
+        "ci95": [
+          0.055814,
+          0.194186
+        ]
+      }
+    },
+    "full/0": {
+      "signMinusNetLife": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "signMinusNetEarly": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "full/2": {
+      "signMinusNetLife": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "signMinusNetEarly": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    },
+    "full/18": {
+      "signMinusNetLife": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "signMinusNetEarly": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "probe": {
+    "25/new/0/sign": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "25/new/2/sign": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "25/new/18/sign": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "25/balanced/0/sign": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 0
+    },
+    "25/balanced/2/sign": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "25/balanced/18/sign": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "60/new/0/sign": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "60/new/2/sign": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "60/new/18/sign": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "60/balanced/0/sign": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 0
+    },
+    "60/balanced/2/sign": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "60/balanced/18/sign": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "95/new/0/sign": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 13
+    },
+    "95/new/2/sign": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 13
+    },
+    "95/new/18/sign": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 13
+    },
+    "95/balanced/0/sign": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 0
+    },
+    "95/balanced/2/sign": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 13
+    },
+    "95/balanced/18/sign": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 13
+    },
+    "25/new/0/net": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "25/new/2/net": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "25/new/18/net": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "25/balanced/0/net": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 0
+    },
+    "25/balanced/2/net": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 0
+    },
+    "25/balanced/18/net": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 0
+    },
+    "60/new/0/net": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "60/new/2/net": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "60/new/18/net": {
+      "n": 1024,
+      "turn": 0.930664,
+      "target": 0.917969,
+      "estimate": 13
+    },
+    "60/balanced/0/net": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 0
+    },
+    "60/balanced/2/net": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 0
+    },
+    "60/balanced/18/net": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 0
+    },
+    "95/new/0/net": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 13
+    },
+    "95/new/2/net": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 13
+    },
+    "95/new/18/net": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 13
+    },
+    "95/balanced/0/net": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 0
+    },
+    "95/balanced/2/net": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 0
+    },
+    "95/balanced/18/net": {
+      "n": 1024,
+      "turn": 0.152344,
+      "target": 0,
+      "estimate": 0
+    }
+  },
+  "fork": {
+    "2/0.5/use": {
+      "n": 512,
+      "paid": {
+        "mean": 0.988281,
+        "ci95": [
+          0.97895,
+          0.997612
+        ]
+      },
+      "paidMajority": 506,
+      "net": {
+        "mean": 0.497986,
+        "ci95": [
+          0.490165,
+          0.505807
+        ]
+      },
+      "eat": 0.007813,
+      "skip": 0.003906,
+      "wins": 65565,
+      "losses": 545,
+      "paidRounds": 129536
+    },
+    "2/0.5/sham": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.001343,
+        "ci95": [
+          -0.003389,
+          0.006075
+        ]
+      },
+      "eat": 0.185516,
+      "skip": 0.814484,
+      "wins": 12202,
+      "losses": 12114,
+      "paidRounds": 0
+    },
+    "2/0.5/locked": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.001831,
+        "ci95": [
+          -0.002981,
+          0.006643
+        ]
+      },
+      "eat": 0.185516,
+      "skip": 0.814484,
+      "wins": 12218,
+      "losses": 12098,
+      "paidRounds": 0
+    },
+    "2/2/use": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.001251,
+        "ci95": [
+          -0.003599,
+          0.006102
+        ]
+      },
+      "eat": 0.189423,
+      "skip": 0.810577,
+      "wins": 12455,
+      "losses": 12373,
+      "paidRounds": 0
+    },
+    "2/2/sham": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.001251,
+        "ci95": [
+          -0.003599,
+          0.006102
+        ]
+      },
+      "eat": 0.189423,
+      "skip": 0.810577,
+      "wins": 12455,
+      "losses": 12373,
+      "paidRounds": 0
+    },
+    "2/2/locked": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.001251,
+        "ci95": [
+          -0.003599,
+          0.006102
+        ]
+      },
+      "eat": 0.189423,
+      "skip": 0.810577,
+      "wins": 12455,
+      "losses": 12373,
+      "paidRounds": 0
+    },
+    "2/6/use": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.001312,
+        "ci95": [
+          -0.003537,
+          0.006161
+        ]
+      },
+      "eat": 0.187469,
+      "skip": 0.812531,
+      "wins": 12329,
+      "losses": 12243,
+      "paidRounds": 0
+    },
+    "2/6/sham": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.001312,
+        "ci95": [
+          -0.003537,
+          0.006161
+        ]
+      },
+      "eat": 0.187469,
+      "skip": 0.812531,
+      "wins": 12329,
+      "losses": 12243,
+      "paidRounds": 0
+    },
+    "2/6/locked": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.001312,
+        "ci95": [
+          -0.003537,
+          0.006161
+        ]
+      },
+      "eat": 0.187469,
+      "skip": 0.812531,
+      "wins": 12329,
+      "losses": 12243,
+      "paidRounds": 0
+    },
+    "2/10/use": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.001312,
+        "ci95": [
+          -0.003537,
+          0.006161
+        ]
+      },
+      "eat": 0.187469,
+      "skip": 0.812531,
+      "wins": 12329,
+      "losses": 12243,
+      "paidRounds": 0
+    },
+    "2/10/sham": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.001312,
+        "ci95": [
+          -0.003537,
+          0.006161
+        ]
+      },
+      "eat": 0.187469,
+      "skip": 0.812531,
+      "wins": 12329,
+      "losses": 12243,
+      "paidRounds": 0
+    },
+    "2/10/locked": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.001312,
+        "ci95": [
+          -0.003537,
+          0.006161
+        ]
+      },
+      "eat": 0.187469,
+      "skip": 0.812531,
+      "wins": 12329,
+      "losses": 12243,
+      "paidRounds": 0
+    },
+    "18/0.5/use": {
+      "n": 512,
+      "paid": {
+        "mean": 1,
+        "ci95": [
+          1,
+          1
+        ]
+      },
+      "paidMajority": 512,
+      "net": {
+        "mean": 8.539413,
+        "ci95": [
+          8.489688,
+          8.589139
+        ]
+      },
+      "eat": 0,
+      "skip": 0,
+      "wins": 65823,
+      "losses": 0,
+      "paidRounds": 131072
+    },
+    "18/0.5/sham": {
+      "n": 512,
+      "paid": {
+        "mean": 0.044922,
+        "ci95": [
+          0.026962,
+          0.062881
+        ]
+      },
+      "paidMajority": 23,
+      "net": {
+        "mean": -0.014908,
+        "ci95": [
+          -0.062385,
+          0.032569
+        ]
+      },
+      "eat": 0.187469,
+      "skip": 0.767609,
+      "wins": 14483,
+      "losses": 14428,
+      "paidRounds": 5888
+    },
+    "18/0.5/locked": {
+      "n": 512,
+      "paid": {
+        "mean": 0.060547,
+        "ci95": [
+          0.039868,
+          0.081226
+        ]
+      },
+      "paidMajority": 31,
+      "net": {
+        "mean": -0.038788,
+        "ci95": [
+          -0.092943,
+          0.015368
+        ]
+      },
+      "eat": 0.189423,
+      "skip": 0.750031,
+      "wins": 16351,
+      "losses": 16413,
+      "paidRounds": 7936
+    },
+    "18/2/use": {
+      "n": 512,
+      "paid": {
+        "mean": 1,
+        "ci95": [
+          1,
+          1
+        ]
+      },
+      "paidMajority": 512,
+      "net": {
+        "mean": 7.039413,
+        "ci95": [
+          6.989688,
+          7.089139
+        ]
+      },
+      "eat": 0,
+      "skip": 0,
+      "wins": 65823,
+      "losses": 0,
+      "paidRounds": 131072
+    },
+    "18/2/sham": {
+      "n": 512,
+      "paid": {
+        "mean": 0.003906,
+        "ci95": [
+          -0.001502,
+          0.009315
+        ]
+      },
+      "paidMajority": 2,
+      "net": {
+        "mean": -0.000122,
+        "ci95": [
+          -0.04607,
+          0.045826
+        ]
+      },
+      "eat": 0.188507,
+      "skip": 0.807587,
+      "wins": 12575,
+      "losses": 12519,
+      "paidRounds": 512
+    },
+    "18/2/locked": {
+      "n": 512,
+      "paid": {
+        "mean": 0.001953,
+        "ci95": [
+          -0.001875,
+          0.005781
+        ]
+      },
+      "paidMajority": 1,
+      "net": {
+        "mean": 0.010101,
+        "ci95": [
+          -0.035607,
+          0.05581
+        ]
+      },
+      "eat": 0.186554,
+      "skip": 0.811493,
+      "wins": 12405,
+      "losses": 12303,
+      "paidRounds": 256
+    },
+    "18/6/use": {
+      "n": 512,
+      "paid": {
+        "mean": 0.836861,
+        "ci95": [
+          0.804881,
+          0.86884
+        ]
+      },
+      "paidMajority": 428,
+      "net": {
+        "mean": 2.553223,
+        "ci95": [
+          2.441751,
+          2.664694
+        ]
+      },
+      "eat": 0.054688,
+      "skip": 0.108452,
+      "wins": 58763,
+      "losses": 3608,
+      "paidRounds": 109689
+    },
+    "18/6/sham": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.015106,
+        "ci95": [
+          -0.027885,
+          0.058097
+        ]
+      },
+      "eat": 0.187469,
+      "skip": 0.812531,
+      "wins": 12341,
+      "losses": 12231,
+      "paidRounds": 0
+    },
+    "18/6/locked": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.015106,
+        "ci95": [
+          -0.027885,
+          0.058097
+        ]
+      },
+      "eat": 0.185516,
+      "skip": 0.814484,
+      "wins": 12213,
+      "losses": 12103,
+      "paidRounds": 0
+    },
+    "18/10/use": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.018951,
+        "ci95": [
+          -0.023361,
+          0.061263
+        ]
+      },
+      "eat": 0.185516,
+      "skip": 0.814484,
+      "wins": 12227,
+      "losses": 12089,
+      "paidRounds": 0
+    },
+    "18/10/sham": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.015106,
+        "ci95": [
+          -0.027885,
+          0.058097
+        ]
+      },
+      "eat": 0.187469,
+      "skip": 0.812531,
+      "wins": 12341,
+      "losses": 12231,
+      "paidRounds": 0
+    },
+    "18/10/locked": {
+      "n": 512,
+      "paid": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ]
+      },
+      "paidMajority": 0,
+      "net": {
+        "mean": 0.015106,
+        "ci95": [
+          -0.027885,
+          0.058097
+        ]
+      },
+      "eat": 0.185516,
+      "skip": 0.814484,
+      "wins": 12213,
+      "losses": 12103,
+      "paidRounds": 0
+    }
+  }
+}

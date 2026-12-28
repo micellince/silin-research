@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620" role="img" aria-labelledby="fig1 desc1">
+<title id="fig1">一个智能体如何决定下一步</title><desc id="desc1">配置器调节感知、行动者、世界模型与代价。行动者可以直接执行，也能反复试算候选行动。短时记忆保存状态和代价。</desc>
+<defs>
+<marker id="f1data" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#295779" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f1predict" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#006B63" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f1target" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#694998" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f1cost" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#994412" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f1control" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#4A6071" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FCFDFC"/>
+<g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="32" y="41" text-anchor="start" font-size="23" font-weight="700" fill="#006B63">01</text>
+<text x="89" y="42" text-anchor="start" font-size="25" font-weight="650" fill="#132E44">一个智能体如何决定下一步</text>
+<text x="1008" y="40" text-anchor="end" font-size="16" font-weight="550" fill="#41596B">LeCun   /   2022   ·   系统构想</text>
+<path d="M32 64L1008 64" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<rect x="32" y="87" width="976" height="69" rx="12" fill="#F1F4F5" stroke="#4A6071" stroke-width="1.45"/>
+<text x="520.0" y="116.5" text-anchor="middle" font-size="20" font-weight="650" fill="#4A6071">配置器   Configurator</text>
+<text x="520.0" y="140.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">按当前任务调节下方四个模块，也接收各模块的反馈。为简明省略回传线。</text>
+<path d="M114 156V212" marker-end="url(#f1control)" stroke-dasharray="7 6" stroke="#4A6071" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M338 156V212" marker-end="url(#f1control)" stroke-dasharray="7 6" stroke="#4A6071" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600 156V212" marker-end="url(#f1control)" stroke-dasharray="7 6" stroke="#4A6071" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M882 156V212" marker-end="url(#f1control)" stroke-dasharray="7 6" stroke="#4A6071" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="216" width="164" height="111" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="114.0" y="254.5" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">感知</text>
+<text x="114.0" y="278.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">Perception</text>
+<text x="114.0" y="301.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">估计当前状态</text>
+<rect x="256" y="216" width="164" height="111" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="338.0" y="254.5" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">行动者</text>
+<text x="338.0" y="278.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">Actor</text>
+<text x="338.0" y="301.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">提出动作序列</text>
+<rect x="484" y="216" width="232" height="111" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="600.0" y="254.5" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">世界模型</text>
+<text x="600.0" y="278.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">World model</text>
+<text x="600.0" y="301.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">补全当下，推演后果</text>
+<rect x="780" y="216" width="228" height="111" rx="12" fill="#FCEEDC" stroke="#994412" stroke-width="1.45"/>
+<text x="894.0" y="254.5" text-anchor="middle" font-size="20" font-weight="650" fill="#994412">代价   Cost</text>
+<text x="894.0" y="278.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">固定的即时需要</text>
+<text x="894.0" y="301.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">可学习的长期估计</text>
+<path d="M196 272H252" marker-end="url(#f1data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="225" y="258" text-anchor="middle" font-size="16" font-weight="550" fill="#295779">状态</text>
+<path d="M420 272H480" marker-end="url(#f1data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="452" y="258" text-anchor="middle" font-size="16" font-weight="550" fill="#295779">动作</text>
+<path d="M716 272H776" marker-end="url(#f1predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="748" y="258" text-anchor="middle" font-size="16" font-weight="550" fill="#006B63">预测</text>
+<path d="M175 216V185H549V212" marker-end="url(#f1data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="456" y="179" text-anchor="middle" font-size="16" font-weight="550" fill="#295779">当前状态</text>
+<path d="M888 327V374H338V331" marker-end="url(#f1cost)"  stroke="#994412" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="606" y="363" text-anchor="middle" font-size="16" font-weight="550" fill="#994412">规划时反复比较代价，修改候选动作</text>
+<rect x="32" y="439" width="386" height="91" rx="12" fill="#F1F4F5" stroke="#4A6071" stroke-width="1.45"/>
+<text x="225.0" y="479.5" text-anchor="middle" font-size="20" font-weight="650" fill="#4A6071">外界与身体</text>
+<text x="225.0" y="503.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">执行动作，得到真实的新观察</text>
+<path d="M281 327V435" marker-end="url(#f1data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="268" y="404" text-anchor="end" font-size="16" font-weight="550" fill="#295779">执行</text>
+<path d="M114 439V331" marker-end="url(#f1data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="393" text-anchor="end" font-size="16" font-weight="550" fill="#295779">再感知</text>
+<rect x="484" y="439" width="524" height="91" rx="12" fill="#F1ECFA" stroke="#694998" stroke-width="1.45"/>
+<text x="746.0" y="479.5" text-anchor="middle" font-size="20" font-weight="650" fill="#694998">短时记忆   Short-term memory</text>
+<text x="746.0" y="503.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">保留当前状态、预测状态及相应代价，供后续学习使用</text>
+<path d="M969 327V435" marker-end="url(#f1target)"  stroke="#694998" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="956" y="407" text-anchor="end" font-size="16" font-weight="550" fill="#694998">记录状态与代价</text>
+<text x="493" y="414" text-anchor="start" font-size="16" font-weight="550" fill="#295779">直接反应可从行动者走向执行</text>
+<path d="M32 570L1008 570" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<text x="32" y="601" text-anchor="start" font-size="15" font-weight="450" fill="#41596B">原理重绘   ·   A Path Towards Autonomous Machine Intelligence，图 2–5   ·   虚线表示任务配置</text>
+<text x="1008" y="601" text-anchor="end" font-size="14" font-weight="650" fill="#006B63">SILIN    /    ORION</text>
+</g></svg>

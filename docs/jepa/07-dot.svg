@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="654" viewBox="0 0 1040 654" role="img" aria-labelledby="fig7 desc7">
+<title id="fig7">小圆点需要预测什么</title><desc id="desc7">第27轮直接预测四项数值和一个概率。待测方案从后续主观快照学习目标表征，分开评估风险校准和行为偏好。</desc>
+<defs>
+<marker id="f7data" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#295779" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f7predict" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#006B63" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f7target" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#694998" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f7cost" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#994412" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f7control" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#4A6071" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FCFDFC"/>
+<g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="32" y="41" text-anchor="start" font-size="23" font-weight="700" fill="#006B63">07</text>
+<text x="89" y="42" text-anchor="start" font-size="25" font-weight="650" fill="#132E44">小圆点需要预测什么</text>
+<text x="1008" y="40" text-anchor="end" font-size="16" font-weight="550" fill="#41596B">Silin   /   已测基线与待测假说</text>
+<path d="M32 64L1008 64" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<text x="32" y="105" text-anchor="start" font-size="18" font-weight="550" fill="#295779">已测    /    第 27 轮，直接监督动作后果</text>
+<rect x="32" y="129" width="248" height="90" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="156.0" y="169.0" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">主观快照 + 动作</text>
+<text x="156.0" y="193.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">328 个输入值</text>
+<rect x="330" y="129" width="155" height="90" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="407.5" y="169.0" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">隐藏层</text>
+<text x="407.5" y="193.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">32 个单元</text>
+<rect x="535" y="129" width="258" height="90" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="664.0" y="169.0" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">5 项输出</text>
+<text x="664.0" y="193.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">体力、困意、积压、风险、球数</text>
+<rect x="843" y="129" width="165" height="90" rx="12" fill="#FCEEDC" stroke="#994412" stroke-width="1.45"/>
+<text x="925.5" y="169.0" text-anchor="middle" font-size="20" font-weight="650" fill="#994412">程序评分</text>
+<text x="925.5" y="193.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">另有游走分支</text>
+<path d="M280 174H326" marker-end="url(#f7data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M485 174H531" marker-end="url(#f7data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M793 174H839" marker-end="url(#f7predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="257" text-anchor="start" font-size="16" font-weight="550" fill="#4A6071">同一颗紫球，困意 30 → 90。模型估计的耗尽风险从 6.24% 升到 10.06%，规则给出的概率始终为 30%。</text>
+<path d="M32 286L1008 286" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<text x="32" y="328" text-anchor="start" font-size="18" font-weight="550" fill="#006B63">待测    /    对照两种训练目标，检查模型保留了什么</text>
+<rect x="32" y="360" width="248" height="83" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="156.0" y="396.5" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">当前主观快照</text>
+<text x="156.0" y="420.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">编码眼前、身体与经历</text>
+<rect x="330" y="360" width="246" height="83" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="453.0" y="396.5" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">动作条件预测器</text>
+<text x="453.0" y="420.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">给定动作，预测后续表征</text>
+<rect x="633" y="360" width="375" height="83" rx="12" fill="#FCEEDC" stroke="#994412" stroke-width="1.45"/>
+<text x="820.5" y="396.5" text-anchor="middle" font-size="20" font-weight="650" fill="#994412">冻结后检查能读出什么</text>
+<text x="820.5" y="420.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">同样的风险读出器，另测动作偏好</text>
+<path d="M280 401H326" marker-end="url(#f7data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M576 401H629" marker-end="url(#f7predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="496" width="248" height="83" rx="12" fill="#F1ECFA" stroke="#694998" stroke-width="1.45"/>
+<text x="156.0" y="532.5" text-anchor="middle" font-size="20" font-weight="650" fill="#694998">实际后续快照</text>
+<text x="156.0" y="556.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">动作结束时重新观察</text>
+<rect x="330" y="496" width="246" height="83" rx="12" fill="#F1ECFA" stroke="#694998" stroke-width="1.45"/>
+<text x="453.0" y="532.5" text-anchor="middle" font-size="20" font-weight="650" fill="#694998">目标编码器</text>
+<text x="453.0" y="556.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">提取实际后续表征</text>
+<rect x="633" y="496" width="375" height="83" rx="12" fill="#FCEEDC" stroke="#994412" stroke-width="1.45"/>
+<text x="820.5" y="532.5" text-anchor="middle" font-size="20" font-weight="650" fill="#994412">训练时比较两份表征</text>
+<text x="820.5" y="556.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">同时检查表示是否塌缩</text>
+<path d="M280 538H326" marker-end="url(#f7target)"  stroke="#694998" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M576 538H629" marker-end="url(#f7target)"  stroke="#694998" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M546 443V469H752V492" marker-end="url(#f7predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="777" y="478" text-anchor="start" font-size="16" font-weight="550" fill="#006B63">预测表征</text>
+<path d="M32 604L1008 604" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<text x="32" y="635" text-anchor="start" font-size="15" font-weight="450" fill="#41596B">Silin 27   ·   上半图为第 711 步前的情景试算，体力固定为 19.44   ·   下半图为实验设计，尚未训练。</text>
+<text x="1008" y="635" text-anchor="end" font-size="14" font-weight="650" fill="#006B63">SILIN    /    ORION</text>
+</g></svg>

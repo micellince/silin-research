@@ -1,0 +1,118 @@
+{
+ "cuts": {
+  "all": 0.5,
+  "both": 1.0523453,
+  "cos": 0.6708204999999999,
+  "distinct": 1.1000001000000001,
+  "exact": 0.5,
+  "gap": 0.4126435,
+  "linear": 513.0259603999999,
+  "strict": 514.0
+ },
+ "scores": {
+  "all": {
+   "coverage": 0.9238527483610691,
+   "falseNew": 1002,
+   "falseOld": 903.0,
+   "falseRate": 0.8329177057356608,
+   "got": 3591.0,
+   "new": 1203,
+   "old": 4746,
+   "precision": 0.6533842794759825,
+   "recall": 0.7566371681415929,
+   "returned": 5496,
+   "total": 5949
+  },
+  "both": {
+   "coverage": 0.31753235837955956,
+   "falseNew": 42,
+   "falseOld": 94.0,
+   "falseRate": 0.034912718204488775,
+   "got": 1753.0,
+   "new": 1203,
+   "old": 4746,
+   "precision": 0.9280042350449974,
+   "recall": 0.3693636746734092,
+   "returned": 1889,
+   "total": 5949
+  },
+  "cos": {
+   "coverage": 0.3333333333333333,
+   "falseNew": 41,
+   "falseOld": 142.0,
+   "falseRate": 0.03408146300914381,
+   "got": 1800.0,
+   "new": 1203,
+   "old": 4746,
+   "precision": 0.9077155824508321,
+   "recall": 0.37926675094816686,
+   "returned": 1983,
+   "total": 5949
+  },
+  "distinct": {
+   "coverage": 0.3133299714237687,
+   "falseNew": 34,
+   "falseOld": 81.0,
+   "falseRate": 0.02826267664172901,
+   "got": 1749.0,
+   "new": 1203,
+   "old": 4746,
+   "precision": 0.9383047210300429,
+   "recall": 0.36852085967130216,
+   "returned": 1864,
+   "total": 5949
+  },
+  "exact": {
+   "coverage": 0.07345772398722475,
+   "falseNew": 4,
+   "falseOld": 24.0,
+   "falseRate": 0.0033250207813798837,
+   "got": 409.0,
+   "new": 1203,
+   "old": 4746,
+   "precision": 0.9359267734553776,
+   "recall": 0.08617783396544458,
+   "returned": 437,
+   "total": 5949
+  },
+  "gap": {
+   "coverage": 0.2538241721297697,
+   "falseNew": 38,
+   "falseOld": 63.0,
+   "falseRate": 0.03158769742310889,
+   "got": 1409.0,
+   "new": 1203,
+   "old": 4746,
+   "precision": 0.9331125827814569,
+   "recall": 0.296881584492204,
+   "returned": 1510,
+   "total": 5949
+  },
+  "linear": {
+   "coverage": 0.31585140359724323,
+   "falseNew": 34,
+   "falseOld": 80.0,
+   "falseRate": 0.02826267664172901,
+   "got": 1765.0,
+   "new": 1203,
+   "old": 4746,
+   "precision": 0.9393294305481639,
+   "recall": 0.3718921196797303,
+   "returned": 1879,
+   "total": 5949
+  },
+  "strict": {
+   "coverage": 0.3087913935115145,
+   "falseNew": 33,
+   "falseOld": 74.0,
+   "falseRate": 0.02743142144638404,
+   "got": 1730.0,
+   "new": 1203,
+   "old": 4746,
+   "precision": 0.9417528579205225,
+   "recall": 0.3645174884112937,
+   "returned": 1837,
+   "total": 5949
+  }
+ }
+}

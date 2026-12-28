@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="647" viewBox="0 0 1040 647" role="img" aria-labelledby="fig5 desc5">
+<title id="fig5">动作和身体状态从哪里进入网络</title><desc id="desc5">冻结视觉编码器，分别映射视觉、位姿和动作后拼接。块因果预测器只预测视觉特征。用教师强制和回喂预测得到两项损失。</desc>
+<defs>
+<marker id="f5data" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#295779" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f5predict" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#006B63" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f5target" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#694998" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f5cost" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#994412" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+<marker id="f5control" orient="auto" markerUnits="userSpaceOnUse" refX="10" refY="6" markerWidth="13" markerHeight="12"><path d="M1 1L10 6 1 11" fill="none" stroke="#4A6071" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FCFDFC"/>
+<g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="32" y="41" text-anchor="start" font-size="23" font-weight="700" fill="#006B63">05</text>
+<text x="89" y="42" text-anchor="start" font-size="25" font-weight="650" fill="#132E44">动作和身体状态从哪里进入网络</text>
+<text x="1008" y="40" text-anchor="end" font-size="16" font-weight="550" fill="#41596B">V-JEPA 2-AC   /   训练</text>
+<path d="M32 64L1008 64" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<rect x="32" y="97" width="287" height="86" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="175.5" y="135.0" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">图像 xₜ</text>
+<text x="175.5" y="159.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">冻结的 ViT-g 编码每帧</text>
+<rect x="377" y="97" width="284" height="86" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="519.0" y="135.0" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">末端状态 sₜ</text>
+<text x="519.0" y="159.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">位置、姿态、夹爪，共 7 维</text>
+<rect x="719" y="97" width="289" height="86" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="863.5" y="135.0" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">实际动作 aₜ</text>
+<text x="863.5" y="159.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">相邻末端状态的变化，7 维</text>
+<path d="M175 183V233" marker-end="url(#f5data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M519 183V233" marker-end="url(#f5data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M863 183V233" marker-end="url(#f5data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="192" y="215" text-anchor="start" font-size="16" font-weight="550" fill="#295779">16 × 16 × 1,408</text>
+<text x="538" y="215" text-anchor="start" font-size="16" font-weight="550" fill="#295779">映射为 1 个 token</text>
+<text x="879" y="215" text-anchor="start" font-size="16" font-weight="550" fill="#295779">1 个 token</text>
+<rect x="32" y="237" width="976" height="75" rx="12" fill="#EAF1F7" stroke="#295779" stroke-width="1.45"/>
+<text x="520.0" y="269.5" text-anchor="middle" font-size="20" font-weight="650" fill="#295779">分别投影到 1,024 维，按时间拼接</text>
+<text x="520.0" y="293.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">每步排列为  [ 1 个动作  ·  1 个末端状态  ·  256 个视觉 token ]   ×   已观测时间步</text>
+<path d="M204 312V354" marker-end="url(#f5data)"  stroke="#295779" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="358" width="344" height="83" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="204.0" y="394.5" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">块因果 Transformer</text>
+<text x="204.0" y="418.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">24 层，16 头，可看同帧及过去</text>
+<rect x="443" y="358" width="254" height="83" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="570.0" y="394.5" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">保留视觉输出</text>
+<text x="570.0" y="418.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">移去动作和状态 token</text>
+<rect x="762" y="358" width="246" height="83" rx="12" fill="#DDF3EC" stroke="#006B63" stroke-width="1.45"/>
+<text x="885.0" y="394.5" text-anchor="middle" font-size="20" font-weight="650" fill="#006B63">下一帧视觉预测</text>
+<text x="885.0" y="418.5" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">投回 256 × 1,408</text>
+<path d="M376 399H439" marker-end="url(#f5predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M697 399H758" marker-end="url(#f5predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M883 358V335H312V354" marker-end="url(#f5predict)" stroke-dasharray="7 6" stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="598" y="330" text-anchor="middle" font-size="16" font-weight="550" fill="#006B63">多步训练时回喂视觉预测</text>
+<rect x="32" y="481" width="344" height="86" rx="12" fill="#F1ECFA" stroke="#694998" stroke-width="1.45"/>
+<text x="204.0" y="519.0" text-anchor="middle" font-size="20" font-weight="650" fill="#694998">实测后续帧</text>
+<text x="204.0" y="543.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">用同一冻结编码器得到参照</text>
+<rect x="443" y="481" width="565" height="86" rx="12" fill="#FCEEDC" stroke="#994412" stroke-width="1.45"/>
+<text x="725.5" y="519.0" text-anchor="middle" font-size="20" font-weight="650" fill="#994412">两项损失相加，只更新动作条件预测器</text>
+<text x="725.5" y="543.0" text-anchor="middle" font-size="16" font-weight="450" fill="#132E44">输入真实历史的单步误差  +  回喂预测后的推演误差</text>
+<path d="M376 524H439" marker-end="url(#f5target)"  stroke="#694998" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M885 441V477" marker-end="url(#f5predict)"  stroke="#006B63" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 597L1008 597" fill="none" stroke="#C8D5DC" stroke-width="1.3"/>
+<text x="32" y="628" text-anchor="start" font-size="15" font-weight="450" fill="#41596B">论文与实现重绘   ·   V-JEPA 2 §3.1，图 6   ·   尺寸取自论文中的机械臂配置，视觉编码器保持冻结。</text>
+<text x="1008" y="628" text-anchor="end" font-size="14" font-weight="650" fill="#006B63">SILIN    /    ORION</text>
+</g></svg>

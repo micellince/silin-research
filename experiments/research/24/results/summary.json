@@ -1,0 +1,431 @@
+{
+  "plan": {
+    "lo": 240001,
+    "n": 512,
+    "flip": 300,
+    "limit": 1000
+  },
+  "densities": {
+    "6": {
+      "wander": {
+        "n": 512,
+        "mean": 115.1641,
+        "survivors": 0,
+        "contacts": 837,
+        "meals": 394,
+        "precision": 0.4707,
+        "by60": 179,
+        "first60": 48.4746,
+        "waste": 0.0092,
+        "per100": 0.8343,
+        "needMinus": {
+          "mean": 245.916,
+          "interval": [
+            226.8574,
+            264.7969
+          ],
+          "win": 476,
+          "tie": 2,
+          "loss": 34
+        }
+      },
+      "blind": {
+        "n": 512,
+        "mean": 354.1934,
+        "survivors": 13,
+        "contacts": 8810,
+        "meals": 4455,
+        "precision": 0.5057,
+        "by60": 474,
+        "first60": 17.1602,
+        "waste": 0.0211,
+        "per100": 2.9708,
+        "needMinus": {
+          "mean": 6.8867,
+          "interval": [
+            -14.5195,
+            27.9863
+          ],
+          "win": 228,
+          "tie": 64,
+          "loss": 220
+        }
+      },
+      "always": {
+        "n": 512,
+        "mean": 354.7754,
+        "survivors": 12,
+        "contacts": 7656,
+        "meals": 4936,
+        "precision": 0.6447,
+        "by60": 481,
+        "first60": 15.0605,
+        "waste": 0.1182,
+        "per100": 3.3028,
+        "needMinus": {
+          "mean": 6.3047,
+          "interval": [
+            -16.7129,
+            29.3809
+          ],
+          "win": 232,
+          "tie": 36,
+          "loss": 244
+        }
+      },
+      "steady": {
+        "n": 512,
+        "mean": 348.7324,
+        "survivors": 26,
+        "contacts": 6761,
+        "meals": 4755,
+        "precision": 0.7033,
+        "by60": 440,
+        "first60": 21.7188,
+        "waste": 0.1048,
+        "per100": 3.2532,
+        "needMinus": {
+          "mean": 12.3477,
+          "interval": [
+            -12.6016,
+            37.6348
+          ],
+          "win": 289,
+          "tie": 16,
+          "loss": 207
+        }
+      },
+      "need": {
+        "n": 512,
+        "mean": 361.0801,
+        "survivors": 15,
+        "contacts": 6906,
+        "meals": 4556,
+        "precision": 0.6597,
+        "by60": 479,
+        "first60": 16.752,
+        "waste": 0.0277,
+        "per100": 3.0087
+      },
+      "reversed": {
+        "n": 512,
+        "mean": 189.9961,
+        "survivors": 0,
+        "contacts": 4255,
+        "meals": 1702,
+        "precision": 0.4,
+        "by60": 461,
+        "first60": 18.9922,
+        "waste": 0.0289,
+        "per100": 2.1263,
+        "needMinus": {
+          "mean": 171.084,
+          "interval": [
+            152.9746,
+            189.6152
+          ],
+          "win": 408,
+          "tie": 46,
+          "loss": 58
+        }
+      }
+    },
+    "9": {
+      "wander": {
+        "n": 512,
+        "mean": 131.457,
+        "survivors": 0,
+        "contacts": 1390,
+        "meals": 659,
+        "precision": 0.4741,
+        "by60": 242,
+        "first60": 43.832,
+        "waste": 0.0177,
+        "per100": 1.2225,
+        "needMinus": {
+          "mean": 584.4492,
+          "interval": [
+            556.5273,
+            611.5879
+          ],
+          "win": 495,
+          "tie": 0,
+          "loss": 17
+        }
+      },
+      "blind": {
+        "n": 512,
+        "mean": 721.6758,
+        "survivors": 240,
+        "contacts": 22305,
+        "meals": 11496,
+        "precision": 0.5154,
+        "by60": 505,
+        "first60": 11.9961,
+        "waste": 0.0491,
+        "per100": 3.7655,
+        "needMinus": {
+          "mean": -5.7695,
+          "interval": [
+            -41.373,
+            28.4629
+          ],
+          "win": 185,
+          "tie": 133,
+          "loss": 194
+        }
+      },
+      "always": {
+        "n": 512,
+        "mean": 689.252,
+        "survivors": 204,
+        "contacts": 18740,
+        "meals": 13870,
+        "precision": 0.7401,
+        "by60": 506,
+        "first60": 10.1621,
+        "waste": 0.2564,
+        "per100": 4.7523,
+        "needMinus": {
+          "mean": 26.6543,
+          "interval": [
+            -9.4082,
+            62.2246
+          ],
+          "win": 216,
+          "tie": 111,
+          "loss": 185
+        }
+      },
+      "steady": {
+        "n": 512,
+        "mean": 666.5684,
+        "survivors": 191,
+        "contacts": 17253,
+        "meals": 13246,
+        "precision": 0.7678,
+        "by60": 482,
+        "first60": 15.334,
+        "waste": 0.2519,
+        "per100": 4.707,
+        "needMinus": {
+          "mean": 49.3379,
+          "interval": [
+            12.9141,
+            85.0078
+          ],
+          "win": 235,
+          "tie": 107,
+          "loss": 170
+        }
+      },
+      "need": {
+        "n": 512,
+        "mean": 715.9063,
+        "survivors": 227,
+        "contacts": 15863,
+        "meals": 11485,
+        "precision": 0.724,
+        "by60": 506,
+        "first60": 11.498,
+        "waste": 0.0677,
+        "per100": 3.8325
+      },
+      "reversed": {
+        "n": 512,
+        "mean": 206.4785,
+        "survivors": 0,
+        "contacts": 6146,
+        "meals": 2027,
+        "precision": 0.3298,
+        "by60": 490,
+        "first60": 14.6914,
+        "waste": 0.0464,
+        "per100": 2.3212,
+        "needMinus": {
+          "mean": 509.4277,
+          "interval": [
+            481.1172,
+            535.5527
+          ],
+          "win": 480,
+          "tie": 6,
+          "loss": 26
+        }
+      }
+    },
+    "12": {
+      "wander": {
+        "n": 512,
+        "mean": 153.8555,
+        "survivors": 0,
+        "contacts": 2148,
+        "meals": 1036,
+        "precision": 0.4823,
+        "by60": 296,
+        "first60": 39.4961,
+        "waste": 0.035,
+        "per100": 1.6427,
+        "needMinus": {
+          "mean": 745.7344,
+          "interval": [
+            724.6719,
+            765.1484
+          ],
+          "win": 508,
+          "tie": 0,
+          "loss": 4
+        }
+      },
+      "blind": {
+        "n": 512,
+        "mean": 911.0391,
+        "survivors": 420,
+        "contacts": 31309,
+        "meals": 16076,
+        "precision": 0.5135,
+        "by60": 512,
+        "first60": 9.4609,
+        "waste": 0.0941,
+        "per100": 4.1862,
+        "needMinus": {
+          "mean": -11.4492,
+          "interval": [
+            -36.8184,
+            12.8496
+          ],
+          "win": 79,
+          "tie": 334,
+          "loss": 99
+        }
+      },
+      "always": {
+        "n": 512,
+        "mean": 891.4043,
+        "survivors": 393,
+        "contacts": 30635,
+        "meals": 23771,
+        "precision": 0.7759,
+        "by60": 512,
+        "first60": 8.0801,
+        "waste": 0.3982,
+        "per100": 6.2608,
+        "needMinus": {
+          "mean": 8.1855,
+          "interval": [
+            -18.2461,
+            32.2207
+          ],
+          "win": 103,
+          "tie": 319,
+          "loss": 90
+        }
+      },
+      "steady": {
+        "n": 512,
+        "mean": 880.6309,
+        "survivors": 381,
+        "contacts": 29498,
+        "meals": 23443,
+        "precision": 0.7947,
+        "by60": 501,
+        "first60": 10.916,
+        "waste": 0.3972,
+        "per100": 6.2613,
+        "needMinus": {
+          "mean": 18.959,
+          "interval": [
+            -8.3437,
+            45.3496
+          ],
+          "win": 109,
+          "tie": 308,
+          "loss": 95
+        }
+      },
+      "need": {
+        "n": 512,
+        "mean": 899.5898,
+        "survivors": 395,
+        "contacts": 22963,
+        "meals": 16319,
+        "precision": 0.7107,
+        "by60": 512,
+        "first60": 8.748,
+        "waste": 0.1282,
+        "per100": 4.3385
+      },
+      "reversed": {
+        "n": 512,
+        "mean": 218.7344,
+        "survivors": 0,
+        "contacts": 7799,
+        "meals": 2320,
+        "precision": 0.2975,
+        "by60": 502,
+        "first60": 12.3496,
+        "waste": 0.0745,
+        "per100": 2.4973,
+        "needMinus": {
+          "mean": 680.8555,
+          "interval": [
+            660.4043,
+            700.0234
+          ],
+          "win": 502,
+          "tie": 4,
+          "loss": 6
+        }
+      }
+    }
+  },
+  "probe": {
+    "all": {
+      "trials": 2048,
+      "hungry": 0.9355,
+      "sated": 0.1514,
+      "changed": 0.7842,
+      "noTraining": 0.4727
+    },
+    "touched": {
+      "trials": 2048,
+      "hungry": 0.9355,
+      "sated": 0.1514,
+      "changed": 0.7842,
+      "noTraining": 0.4727
+    },
+    "color1": {
+      "trials": 1024,
+      "hungry": 0.9355,
+      "sated": 0.1514,
+      "changed": 0.7842,
+      "noTraining": 0.4727
+    },
+    "color2": {
+      "trials": 1024,
+      "hungry": 0.9355,
+      "sated": 0.1514,
+      "changed": 0.7842,
+      "noTraining": 0.4727
+    }
+  },
+  "change": {
+    "n": 436,
+    "oldPreferred": 436,
+    "recovered": 342,
+    "updateLife": 445.3303,
+    "frozenLife": 134.6399,
+    "updateSurvives": 190,
+    "frozenSurvives": 2,
+    "updateMinusFrozen": {
+      "mean": 310.6904,
+      "interval": [
+        286.2179,
+        334.4977
+      ],
+      "win": 336,
+      "tie": 86,
+      "loss": 14
+    }
+  }
+}

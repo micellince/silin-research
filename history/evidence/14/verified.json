@@ -1,0 +1,12 @@
+{
+  "slots": 1024,
+  "other_predictions_checked": 1047552,
+  "other_predictions_changed": 0,
+  "restored": 1024,
+  "invalid_rejected": 6,
+  "bytes": 12288,
+  "median_us": 1.916,
+  "p95_us": 2.166,
+  "elapsed_s": 2.445530334021896,
+  "sha256": "64877728f89b090646865842266156bfb36e6a1741948d442d82d111a0c38687"
+}

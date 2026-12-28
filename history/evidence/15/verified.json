@@ -1,0 +1,19 @@
+{
+  "state_bytes": 12288,
+  "legacy_weight_bytes": 11264,
+  "packed_precise": 512,
+  "net": 324,
+  "overhead": 188,
+  "legacy_unchanged": 1024,
+  "migration_slots_including_zero": 9216,
+  "other_checks": 1047552,
+  "spills": 0,
+  "restore": 1024,
+  "distinct_slot_checks": 96,
+  "rejections": 78,
+  "damaged_rejected": 12288,
+  "states": 6561,
+  "p50_us": 9.542,
+  "p95_us": 10.541,
+  "sha256": "aab47a9d955500d800f7febd6e6db25b274144cc30e2be5be6a9ccc27b962725"
+}

@@ -1,0 +1,197 @@
+{
+  "locomo": {
+    "unchanged": {
+      "all10": 69.9847,
+      "first": 50.2074
+    },
+    "neutral": {
+      "all10": 69.4608,
+      "first": 48.0681
+    },
+    "refit": {
+      "all10": 69.439,
+      "first": 49.1159
+    },
+    "reserve5": {
+      "all10": 69.8319,
+      "first": 38.3104
+    },
+    "reserve5_refit": {
+      "all10": 69.1989,
+      "first": 38.3104
+    }
+  },
+  "longmemeval": {
+    "metrics": {
+      "unchanged": {
+        "n": 441,
+        "valid_turns": 412,
+        "chars": {
+          "n": 441,
+          "p50": 5782.0,
+          "p95": 8267.0,
+          "p99": 9887.6,
+          "max": 12974.0,
+          "mean": 5797.72562
+        },
+        "kept_mean": 3.15,
+        "first": 90.0227,
+        "any_10": 98.6395,
+        "all_10": 89.3424,
+        "source_recall": 94.9433,
+        "budget_all": 56.6893,
+        "turn_first": 18.4466,
+        "turn_all": 47.0874,
+        "turn_any": 79.3689,
+        "budget_turns": 35.1942
+      },
+      "neutral": {
+        "n": 441,
+        "valid_turns": 412,
+        "chars": {
+          "n": 441,
+          "p50": 3294.0,
+          "p95": 4956.0,
+          "p99": 5971.4,
+          "max": 9241.0,
+          "mean": 3324.70295
+        },
+        "kept_mean": 5.9,
+        "first": 93.1973,
+        "any_10": 99.093,
+        "all_10": 86.8481,
+        "source_recall": 93.4732,
+        "budget_all": 75.737,
+        "turn_first": 59.7087,
+        "turn_all": 79.3689,
+        "turn_any": 97.0874,
+        "budget_turns": 62.1359
+      },
+      "refit": {
+        "n": 441,
+        "valid_turns": 412,
+        "chars": {
+          "n": 441,
+          "p50": 3351.0,
+          "p95": 5138.0,
+          "p99": 6146.8,
+          "max": 9241.0,
+          "mean": 3395.47619
+        },
+        "kept_mean": 5.751,
+        "first": 93.1973,
+        "any_10": 99.093,
+        "all_10": 87.3016,
+        "source_recall": 93.7188,
+        "budget_all": 76.8707,
+        "turn_first": 54.3689,
+        "turn_all": 79.6117,
+        "turn_any": 97.0874,
+        "budget_turns": 64.0777
+      },
+      "reserve5": {
+        "n": 441,
+        "valid_turns": 412,
+        "chars": {
+          "n": 441,
+          "p50": 4662.0,
+          "p95": 6745.0,
+          "p99": 7884.4,
+          "max": 11897.0,
+          "mean": 4664.99546
+        },
+        "kept_mean": 4.909,
+        "first": 92.517,
+        "any_10": 98.8662,
+        "all_10": 88.6621,
+        "source_recall": 94.4747,
+        "budget_all": 81.4059,
+        "turn_first": 61.6505,
+        "turn_all": 71.1165,
+        "turn_any": 94.4175,
+        "budget_turns": 66.2621
+      },
+      "reserve5_refit": {
+        "n": 441,
+        "valid_turns": 412,
+        "chars": {
+          "n": 441,
+          "p50": 3251.0,
+          "p95": 5103.0,
+          "p99": 5701.6,
+          "max": 8447.0,
+          "mean": 3322.73243
+        },
+        "kept_mean": 6.256,
+        "first": 92.517,
+        "any_10": 98.8662,
+        "all_10": 87.5283,
+        "source_recall": 93.6206,
+        "budget_all": 83.22,
+        "turn_first": 61.6505,
+        "turn_all": 81.5534,
+        "turn_any": 96.3592,
+        "budget_turns": 74.2718
+      },
+      "fusion": {
+        "n": 441,
+        "valid_turns": 412,
+        "chars": {
+          "n": 441,
+          "p50": 2782.0,
+          "p95": 4953.0,
+          "p99": 5900.8,
+          "max": 9292.0,
+          "mean": 2861.69841
+        },
+        "kept_mean": 6.612,
+        "first": 92.517,
+        "any_10": 99.3197,
+        "all_10": 92.0635,
+        "source_recall": 96.4475,
+        "budget_all": 88.2086,
+        "turn_first": 61.6505,
+        "turn_all": 83.2524,
+        "turn_any": 96.6019,
+        "budget_turns": 75.7282
+      }
+    },
+    "roles": {
+      "unchanged": {
+        "n": 4120,
+        "user_pct": 17.8398,
+        "median_chars": 594.0
+      },
+      "neutral": {
+        "n": 4120,
+        "user_pct": 58.2767,
+        "median_chars": 108.0
+      },
+      "refit": {
+        "n": 4120,
+        "user_pct": 57.4757,
+        "median_chars": 112.0
+      },
+      "reserve5": {
+        "n": 4120,
+        "user_pct": 35.4126,
+        "median_chars": 394.0
+      },
+      "reserve5_refit": {
+        "n": 4120,
+        "user_pct": 58.2524,
+        "median_chars": 109.5
+      },
+      "fusion": {
+        "n": 4120,
+        "user_pct": 62.9369,
+        "median_chars": 100.0
+      },
+      "gold": {
+        "n": 787,
+        "user_pct": 93.6468,
+        "median_chars": 89.0
+      }
+    }
+  }
+}

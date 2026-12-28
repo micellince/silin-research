@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紫球与绕路 · Silin 25</title>
+<style>
+:root {color-scheme:light dark;--background:light-dark(#ffffff,#17191c);--foreground:light-dark(#18232a,#e9eff0);--muted-foreground:light-dark(#51606b,#b5c1c8);--orange:light-dark(#be4c14,#ffa667);--line:light-dark(#d4dce0,#454b52);--viz-series-1:light-dark(#156daa,#65c1ff);--viz-series-2:light-dark(#c55c05,#ffac57);--purple:light-dark(#8051ce,#c6a4ff);--viz-series-3:light-dark(#108772,#40d4af)}
+*{box-sizing:border-box}
+body{font:15px/1.52 ui-sans-serif,system-ui,sans-serif;background:var(--background);color:var(--foreground);max-width:940px;margin:auto;padding:clamp(12px,4vw,36px)}
+h2{font-weight:600;letter-spacing:.01em;font-size:21px}
+.tabular-nums{font-variant-numeric:tabular-nums}
+.btn,.form-control,.form-select{font:inherit;border:1px solid var(--line);color:inherit;background:var(--background);border-radius:9px;min-height:40px;padding:6px 10px;max-width:100%}
+.btn-primary{background:var(--foreground);color:var(--background);border-color:transparent}
+.btn{cursor:pointer}
+.btn:hover{opacity:.8}
+.btn:disabled{opacity:.5}
+.form-control{width:9em}
+.form-range{width:100%;margin:0;accent-color:var(--foreground);min-height:24px}
+.viz-controls,.form-label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.viz-controls{gap:8px 22px}
+.form-label{color:var(--muted-foreground);font-size:14px}
+.sr-only{clip-path:inset(50%);position:absolute;width:1px;height:1px;overflow:hidden}
+aside{font-size:14px;color:var(--muted-foreground);border-top:1px solid var(--line);margin-top:24px;padding-top:12px;line-height:1.8}
+aside p{margin:0 0 8px}
+aside h2{margin:1em 0 .5em;color:var(--foreground);font-size:19px}
+aside p{margin:6px 0 12px}
+#fork{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#fork :is(th,td){text-align:right;border-bottom:1px solid var(--line);padding:9px 2px}
+#fork :is(th,td):first-child{text-align:left}
+#fork b{color:var(--foreground)}
+aside summary{cursor:pointer;font-weight:550;color:var(--foreground)}
+</style></head><body>
+<main></main>
+<aside>
+<details open><summary>怎么读这两个世界</summary>
+<p>两个圆点从相同位置出发，走法、能耗、视野和自发运动的随机数都相同。第 60 步结束，六颗紫球出现。它们每次接触才结算，不知道哪次赚、哪次亏。两组初始都把陌生球估成 13 点。左边把任何正反馈都按普通食物的 26 点学习，把失去能量也当作没获得。右边按实际正负数学习。累计加减按未截断的紫球剂量相加，未扣运动费。</p>
+<p>世界 250001 的首次分岔发生在第 235 步结束时。选择“每步补满”可以观察同样的算法在没有食欲时怎么走。选择“只传递信号”时，两边身体都不因紫球加减能量，学习时仍接收原来的正负信号。</p>
+</details>
+<h2>值得绕路去看一眼吗？</h2>
+<p>以下是另一组独立岔路实验，和上方地图分开。每轮选放弃、直接吃，或先花能量看线索。每一条件训练 512 个体，再冻结学习，每个测试 256 次。选择一组条件查看实际绕路率与每轮净收益。</p>
+<div class="viz-controls">
+<label class="form-label">紫球<select id="fa" class="form-select"><option>2</option><option selected>18</option></select>点，正负各半</label>
+<label class="form-label">绕路费<select id="fc" class="form-select"><option>0.5</option><option selected>2</option><option>6</option><option>10</option></select>点</label>
+</div>
+<table id="fork"><thead><tr><th>线索条件</th><th>绕路率</th><th>每轮净能量</th></tr></thead>
+<tbody><tr><td>准确，能改选</td><td id="useRate"></td><td id="useNet"></td></tr>
+<tr><td>随机，能改选</td><td id="shamRate"></td><td id="shamNet"></td></tr>
+<tr><td>准确，必须吃</td><td id="lockedRate"></td><td id="lockedNet"></td></tr></tbody></table>
+<p id="value" aria-live="polite"></p>
+<p>Silin 25 · Orion · 本地仿真。箭头和选择都由程序与学习结果生成。没有赋予主观体验，也不能从这些数字推断人的行为。</p>
+</aside>
+<script>
+const data25=FORK_DATA
+function showFork(){
+ const a=document.getElementById('fa').value,c=document.getElementById('fc').value
+ for(const k of ['use','sham','locked']){
+  const v=data25[a+'/'+c+'/'+k]
+  document.getElementById(k+'Rate').textContent=(v.paid.mean*100).toFixed(2)+'%'
+  document.getElementById(k+'Net').textContent=v.net.mean.toFixed(3)
+ }
+ document.getElementById('value').textContent='如果线索完全准确，看到正收益才吃，理想策略每轮绕路的期望净值为 '+(a/2-c).toFixed(1)+' 点。'
+}
+document.getElementById('fa').onchange=document.getElementById('fc').onchange=showFork
+showFork()
+</script>
+</body></html>
