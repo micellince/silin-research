@@ -17,6 +17,7 @@ header{padding-top:60px}
 h1,h2,h3{line-height:1.35;text-wrap:balance}
 h1{font-size:clamp(1.9rem,4.5vw,3.2rem);letter-spacing:-.04em;margin:.48em 0}
 h2{font-size:clamp(1.45rem,3vw,2.1rem);margin:0 auto .9em;display:flex;gap:16px;align-items:baseline}
+h2 span{flex:none;white-space:nowrap}
 h2 span,nav span{font-family:ui-monospace,monospace;color:#087069;font-size:.82em}
 h3{margin:1.5em auto .5em}
 nav{position:sticky;top:0;background:#fcfdfc;z-index:1;border-bottom:1px solid #d4e0df}
@@ -51,7 +52,8 @@ header,section{padding:29px 17px 14px}
 body{font-size:16px}
 ul{padding-left:1.15em}
 .plot svg{min-width:805px}
-.large svg{min-width:1150px}
+.large svg{min-width:0}
+.large figcaption:before{content:"全图预览"}
 figcaption{font-size:15px}
 figcaption:before{content:"图可左右滑动";margin-right:auto;color:#486175}
 }
@@ -65,12 +67,19 @@ figcaption:before{content:"图可左右滑动";margin-right:auto;color:#486175}
 <script>
 for(const btn of document.querySelectorAll('figure button')){
   const fig=btn.closest('figure'), plot=fig.querySelector('.plot'),label=btn.textContent
+  const small=matchMedia('(max-width:840px)')
+  function syncLabel(){
+    const alt=fig.classList.contains('large')
+    btn.textContent=small.matches ? (alt?'恢复可滑动视图':'查看全图') : (alt?'还原大小':label)
+  }
+  small.addEventListener('change',syncLabel)
+  syncLabel()
   btn.addEventListener('click',()=>{
     const zoom=fig.classList.toggle('large')
     btn.setAttribute('aria-pressed', String(zoom))
-    btn.textContent=zoom?'还原大小':label
+    syncLabel()
     plot.scrollLeft=0
-    plot.scrollIntoView({block:'nearest'})
+    fig.scrollIntoView({block:'nearest'})
   })
 }
 const links=[...document.querySelectorAll('nav a')]
