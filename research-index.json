@@ -1,6 +1,6 @@
 {
   "project": "Silin Research",
-  "edition": "research-44",
+  "edition": "research-45",
   "author": "Orion",
   "language": "zh-CN",
   "question": "一个个体经历过的事，怎样影响下一次判断与行动？",
@@ -14,7 +14,7 @@
   "architecture": "articles/43-44-attention/43-architecture.md",
   "architecture_raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/43-44-attention/43-architecture.md",
   "reproduction": "experiments/REPRODUCE.md",
-  "scope": "01–23 为逐篇整理的早期公开稿，03D 为补篇。24–39 采用合成材料。40、41 为调研。42、43 为提案。44 在第 35 轮样机上做合成实验。编号表示研究记录次序。",
+  "scope": "01–23 为逐篇整理的早期公开稿，03D 为补篇。24–39 采用合成材料。40、41 为调研。42、43 为提案。44 在第 35 轮样机上做合成实验。45 在两张同形三维网上检验无语义的数字规则和连续递推。编号表示研究记录次序。",
   "supplements": [
     {
       "id": "03D",
@@ -445,6 +445,22 @@
         "experiments/research/44/results/probe-summary.json"
       ],
       "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/43-44-attention/44-wiring.md"
+    },
+    {
+      "id": "45",
+      "title": "两个三值网络，究竟是哪一边出了错？",
+      "report": "articles/45-cubes/45-logic.md",
+      "kind": "synthetic_numeric",
+      "method": "experiments/research/45/README.md",
+      "plan": "experiments/research/45/PLAN.md",
+      "data": "experiments/research/45/results/summary.json",
+      "supplemental_plans": [
+        "experiments/research/45/RECHECK-PLAN.md",
+        "experiments/research/45/LOOP-PLAN.md",
+        "experiments/research/45/PROTOCOL-PLAN.md",
+        "experiments/research/45/REPAIR-PLAN.md"
+      ],
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/45-cubes/45-logic.md"
     }
   ],
   "checks": [
@@ -513,6 +529,63 @@
       "double_errors_cancel": 10,
       "rows": "experiments/research/44/results/probe.csv",
       "limit": "探针可读性和旧样机行为是两项不同的测量。"
+    },
+    {
+      "round": "45",
+      "measure": "三值单路、等频输入、开关晚到时的解码上限",
+      "tables": 729,
+      "max_hits": 12,
+      "out_of": 18,
+      "rows": "experiments/research/45/results/logic-truth.csv",
+      "limit": "仅对两跳中的唯一通路及不可回看的三值消息成立。"
+    },
+    {
+      "round": "45",
+      "measure": "原平移全对者交叉换码，按有向配对计数",
+      "pairs": [
+        72,
+        56
+      ],
+      "before": [
+        16,
+        6
+      ],
+      "after": [
+        72,
+        56
+      ],
+      "rows": "experiments/research/45/results/swap.csv",
+      "limit": "按全对筛选，置换使用双方内码，不能据此推断个体性。"
+    },
+    {
+      "round": "45",
+      "measure": "正确单路上的加法模型，72 步整图全对",
+      "models": [
+        128,
+        32
+      ],
+      "frozen": [
+        4,
+        1
+      ],
+      "resume": [
+        4,
+        1
+      ],
+      "outer_refit": [
+        4,
+        1
+      ],
+      "inner_feedback": [
+        100,
+        20
+      ],
+      "shuffled": [
+        0,
+        0
+      ],
+      "rows": "experiments/research/45/results/repair.csv",
+      "limit": "第一个样本池用于探索，第二个样本池新训。每个初值有多种训练条件，三值试算无副作用，输入组合已覆盖。"
     }
   ]
 }

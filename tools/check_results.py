@@ -148,9 +148,36 @@ def wiring():
     print('    64 probes: 22 with both positions correct, 8 of those miss the deadline directly.')
 
 
+def cubes():
+    if not __debug__:
+        raise RuntimeError('45 requires Python without -O')
+    root = LAB / '45'
+    sys.path.insert(0, str(root))
+    try:
+        from audit45 import audit
+        report = audit(root / 'results')
+    finally:
+        sys.path.pop(0)
+    if report != summary('45/results/summary.json'):
+        raise ValueError('45 divergent recount')
+    check('45 late limit', report['limit'], dict(tables=729, max_hits=12, max_both=3))
+    check('45 period', report['geometry']['period'], 72)
+    check('45 late ceiling in finite control', report['finite']['late']['hits'], 10368)
+    check('45 aligned perfect pairs', [report['swap'][x]['selected']['after'] for x in
+          ('first', 'repeat')], [{'18': 72}, {'18': 56}])
+    check('45 frozen decodability', [report['protocol']['all_sum'].get(k, 0) for k in
+          ('already', 'outside_only', 'either', 'inside_only', 'neither')], [4, 0, 0, 96, 28])
+    for key, results in [('original', [4, 4, 4, 100, 0]), ('fresh', [1, 1, 1, 20, 0])]:
+        scores = report['repair'][key]
+        arms = ('frozen', 'continue', 'outer', 'inner', 'shuffled')
+        check('45 complete loops ' + key, [scores[a]['perfect_trajectory'] for a in arms], results)
+    print('45  Ternary cubes: 12/18 late limit. 72-step success 4 to 100 of 128, 1 to 20 of 32.')
+
+
 if __name__ == '__main__':
     learning()
     independence()
     visibility()
     branches()
     wiring()
+    cubes()

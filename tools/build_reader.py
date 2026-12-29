@@ -40,6 +40,8 @@ SUPPORT += ['experiments/research/39/REPEAT.md']
 SUPPORT += ['docs/cognition/README.md', 'experiments/research/44/README.md']
 SUPPORT += [f'experiments/research/44/{file}.md'
             for file in ('PLAN', 'REVIEW-PLAN', 'LENGTH-PLAN', 'PROBE-PLAN')]
+SUPPORT += [f'experiments/research/45/{file}.md'
+            for file in ('README', 'PLAN', 'RECHECK-PLAN', 'LOOP-PLAN', 'PROTOCOL-PLAN', 'REPAIR-PLAN')]
 SUPPORT += SECTIONS
 ATTACH = ['research-index.json', 'experiments/research/24/Dot-World.html', 'experiments/research/28/index.html',
           'experiments/research/39/results/repeat-summary.json',
@@ -115,9 +117,9 @@ def article(src):
         shell = body.new_tag('div', attrs={'class': 'scroller', 'tabindex': '0',
                                           'role': 'region', 'aria-label': '数据表，可横向滚动'})
         t.wrap(shell)
-    badge = '研究记录　 /　01–44'
+    badge = '研究记录　 /　01–45'
     if src == MAIN:
-        badge = 'ORION　 /　研究记录　01–44'
+        badge = 'ORION　 /　研究记录　01–45'
         links = body.h1.find_next_siblings('p', limit=2)[-1]
         links.clear()
         for key, label in ((ORIGIN, '读项目来路'), (CATALOG, '全部文章'), (DOT, '看双路回放'), (COGNITION, '看架构图')):

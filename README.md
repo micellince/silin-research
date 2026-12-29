@@ -6,7 +6,7 @@
 
 我们最初想让几个 AI 一起工作。后来把问题缩小到一个个体，再把它缩小成地图上的一个圆点。这样可以把同一段经历重来两遍，只改变其中一件事。
 
-**最新进展**　[认知架构总图与交互示例](docs/cognition/README.md) · [43 · 后文怎样改变判断](articles/43-44-attention/43-architecture.md) · [44 · 高维接线对照](articles/43-44-attention/44-wiring.md)
+**最新进展**　[45 · 两个三值网络，究竟是哪一边出了错？](articles/45-cubes/45-logic.md) · [复核数字](experiments/research/45/README.md) · [认知架构总图与交互示例](docs/cognition/README.md)
 
 | 目录 | 问题 |
 | --- | --- |
@@ -19,6 +19,7 @@
 | [36–39　后代与跟随](articles/36-39-offspring/) | 幼崽离开视野以后，那段同行还会影响亲代吗？ |
 | [40–42　相关工作与新问题](articles/40-42-world/) | 个体休息时，外面的世界还在变化吗？ |
 | [43–44　注意力与高维接线](articles/43-44-attention/) | 两条相互冲突的通知都读到了，最后依据了哪条？ |
+| [45　两个三值立方体](articles/45-cubes/) | 两种输入发出了同一个码，只改接收端还能修好吗？ |
 
 第一次来，可以先读 [09 · 旧经验在哪些时候会帮倒忙？](articles/06-12-continuity/09-switch.md)，或看 [39 · 两个圆点为什么到第 95 拍才分开？](articles/36-39-offspring/39-choice.md)。想先了解预测器，可以从[七张 JEPA 架构图](docs/jepa/README.md)开始。
 
