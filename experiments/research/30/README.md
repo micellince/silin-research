@@ -2,7 +2,7 @@
 
 > 以下完整复核命令使用[第 28–34 轮完整实验包](../../REPRODUCE.md)。仓库只保留部分中间数组。已解压完整包的读者可直接往下读。
 
-[研究记录](../../RESEARCH-30.md) · [实验计划](PLAN.md) · [网络](model.py) · [个人入口](personal.py) · [主测](results/assessment.json) · [顺序测试](results/challenge.json) · [逐层差异](results/diagnostics.json)
+[研究记录](../../../articles/28-35-prediction/30-prediction.md) · [实验计划](PLAN.md) · [网络](model.py) · [个人入口](personal.py) · [主测](results/assessment.json) · [顺序测试](results/challenge.json) · [逐层差异](results/diagnostics.json)
 
 第 30 轮是独立研究实现。没有安装守护、连接真实会话、写现有 Home、自动注入或代替原有 Memory 命令。所有示例人物、经历和评估数据都是虚构的。
 

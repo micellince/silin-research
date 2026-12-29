@@ -1,6 +1,6 @@
 # Silin 25 · 离线复现
 
-打开 [Dot-World-25.html](Dot-World-25.html) 查看地图回放和独立的岔路汇总。[解读](../../RESEARCH-25.md) · [计划](PLAN.md) · [原系统基线](BASELINE.md)
+打开 [Dot-World-25.html](Dot-World-25.html) 查看地图回放和独立的岔路汇总。[解读](../../../articles/24-27-dot-world/25-exploration.md) · [计划](PLAN.md) · [原系统基线](BASELINE.md)
 
 ## 重算
 

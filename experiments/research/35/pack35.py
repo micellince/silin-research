@@ -19,7 +19,9 @@ EXT={'.py','.md','.json','.npz','.csv','.tsv','.sha256'}
 
 def files(preflight):
     paths=[HERE.parent/name for name in PRIOR]
-    if not preflight: paths.append(BASE/'RESEARCH-35.md')
+    # Only standalone historical distributions keep a copy of the article here.
+    report = BASE / 'RESEARCH-35.md'
+    if not preflight and report.is_file(): paths.append(report)
     for path in HERE.rglob('*'):
         if path.is_symlink() or not path.is_file(): continue
         rel=path.relative_to(HERE)

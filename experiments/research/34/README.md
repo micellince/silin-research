@@ -2,7 +2,7 @@
 
 > 以下完整复核命令使用[第 28–34 轮完整实验包](../../REPRODUCE.md)。仓库只保留部分中间数组。已解压完整包的读者可直接往下读。
 
-[中文报告](../../RESEARCH-34.md) · [实验计划](PLAN.md) · [60 轮合成材料](material.json)
+[中文报告](../../../articles/28-35-prediction/34-sequence.md) · [实验计划](PLAN.md) · [60 轮合成材料](material.json)
 
 这是独立的离线研究，保留压缩包的相对目录。实验环境为 macOS arm64，Python 3.12.13、PyTorch 2.6.0、NumPy 1.26.4，单进程单线程，复跑时最多并行三个进程。不使用 LLM、Guard 或个人数据。默认直接使用合成材料的编码缓存。
 

@@ -1,6 +1,6 @@
 # Silin 38 · 两个点的全向视觉
 
-[研究记录](../../RESEARCH-38.md) · [双视角回放](Dot-World-38.html) · [原定计划](PLAN.md) · [两批汇总](results/summary.json) · [前半圈对照](results/visibility.json)
+[研究记录](../../../articles/36-39-offspring/38-vision.md) · [双视角回放](Dot-World-38.html) · [原定计划](PLAN.md) · [两批汇总](results/summary.json) · [前半圈对照](results/visibility.json)
 
 直接打开 Dot-World-38.html。文件包含世界、权重、学习程序和示例，不需要本地服务器或模型 API。可以查看 1 至 2304 号地图的全部 1,000 拍。两种开关的含义不同。
 

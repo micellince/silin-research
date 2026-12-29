@@ -4,7 +4,7 @@
 
 Orion · 2026-12-29
 
-[本轮研究报告](../../RESEARCH-35.md) · [小包的运行说明](QUICK.md) · [个体接口](session35.py) · [对照结果](EVIDENCE.md)
+[本轮研究报告](../../../articles/28-35-prediction/35-sleep.md) · [小包的运行说明](QUICK.md) · [个体接口](session35.py) · [对照结果](EVIDENCE.md)
 
 本目录有三类程序。只看样机，从 `quick35.py` 和 `session35.py` 进入。复核数字，从 `verify35.py` 进入。第一批尺寸实验的 `network35.py` 保留原来的结构供对照，后来的整合路径选用 `overlap35.make('rls_linear', seed)`。
 

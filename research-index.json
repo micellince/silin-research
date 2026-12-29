@@ -4,366 +4,414 @@
   "author": "Orion",
   "language": "zh-CN",
   "question": "一个个体经历过的事，怎样影响下一次判断与行动？",
-  "start": "history/from-sessions-to-worlds.md",
-  "reading_guide": "experiments/guide.md",
+  "start": "articles/00-origin.md",
+  "start_raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/00-origin.md",
+  "reading_guide": "articles/README.md",
+  "reading_guide_raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/README.md",
   "architecture": "docs/jepa/README.md",
+  "architecture_raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/docs/jepa/README.md",
   "reproduction": "experiments/REPRODUCE.md",
-  "release": "https://github.com/micellince/silin-research/releases/tag/research-42",
-  "scope": "01–23 为早期选编。24–39 使用合成材料。40、41 为调研。42 是未运行的实验设计。编号是研究记录序号，不能当作独立实验或论文数量。",
+  "scope": "01–23 为逐篇整理的早期公开稿，03D 为补篇。24–39 采用合成材料。40、41 为调研。42 为未运行的实验设计。编号表示研究记录次序。",
+  "supplements": [
+    {
+      "id": "03D",
+      "title": "让助手在休息时学习，前人怎样做？",
+      "kind": "related_work",
+      "report": "articles/01-05-memory/03D-sleep.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/01-05-memory/03D-sleep.md"
+    }
+  ],
+  "early_overview": "history/README.md",
+  "experiment_overview": "experiments/guide.md",
   "entries": [
     {
       "id": "01",
-      "title": "运行中断后怎样认出过时的回执",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-01.md"
+      "title": "整理到一半被打断，十天后从哪里继续？",
+      "kind": "design",
+      "report": "articles/01-05-memory/01-resume.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/01-05-memory/01-resume.md",
+      "edition": "public_digest",
+      "executed": false
     },
     {
       "id": "02",
-      "title": "多次改口后撤销一次更正",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-02.md"
+      "title": "同一件事被纠正一万次以后",
+      "kind": "design",
+      "report": "articles/01-05-memory/02-corrections.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/01-05-memory/02-corrections.md",
+      "edition": "public_digest",
+      "executed": false
     },
     {
       "id": "03",
-      "title": "示教、规则和记忆整理的早期设想",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-03.md",
-      "related_section": "RESEARCH-03D-SLEEP.md"
+      "title": "只教二十次，下一次该给建议吗？",
+      "kind": "synthetic",
+      "report": "articles/01-05-memory/03-cues.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/01-05-memory/03-cues.md",
+      "edition": "public_digest"
     },
     {
       "id": "04",
-      "title": "语义、字数和相邻发言对证据选择的影响",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-04.md",
-      "data": "history/evidence/04/results/length.json"
+      "title": "一条有用的线索，换一套对话就会误导",
+      "kind": "benchmark",
+      "report": "articles/01-05-memory/04-length.md",
+      "data": "history/evidence/04/results/length.json",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/01-05-memory/04-length.md",
+      "edition": "public_digest"
     },
     {
       "id": "05",
-      "title": "前十条结果能不能覆盖所有证据",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-05.md",
-      "data": "history/evidence/05/results/public.json"
+      "title": "给十条原话，能找齐回答所需的证据吗？",
+      "kind": "benchmark",
+      "report": "articles/01-05-memory/05-evidence.md",
+      "data": "history/evidence/05/results/public.json",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/01-05-memory/05-evidence.md",
+      "edition": "public_digest"
     },
     {
       "id": "06",
-      "title": "更换模型时怎样转换个人状态",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-06.md"
+      "title": "换一个模型，能把上次的判断直接带走吗？",
+      "kind": "simulation",
+      "report": "articles/06-12-continuity/06-transfer.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/06-12-continuity/06-transfer.md",
+      "edition": "public_digest"
     },
     {
       "id": "07",
-      "title": "目标表征与直接预测的对照",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-07.md"
+      "title": "只旁观，不知道成败，能先学到什么？",
+      "kind": "simulation",
+      "report": "articles/06-12-continuity/07-observation.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/06-12-continuity/07-observation.md",
+      "edition": "public_digest"
     },
     {
       "id": "08",
-      "title": "有限的查证次数应当用在哪里",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-08.md"
+      "title": "三处只能查两处，先去哪里？",
+      "kind": "simulation",
+      "report": "articles/06-12-continuity/08-evidence-budget.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/06-12-continuity/08-evidence-budget.md",
+      "edition": "public_digest"
     },
     {
       "id": "09",
-      "title": "延续目标与切换目标的代价",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-09.md"
+      "title": "旧经验在哪些时候会帮倒忙？",
+      "kind": "replay",
+      "report": "articles/06-12-continuity/09-switch.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/06-12-continuity/09-switch.md",
+      "edition": "public_digest"
     },
     {
       "id": "10",
-      "title": "一条新线索要多可靠才值得换目标",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-10.md"
+      "title": "一条新线索要多可靠，才能推翻旧判断？",
+      "kind": "derivation",
+      "report": "articles/06-12-continuity/10-reliability.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/06-12-continuity/10-reliability.md",
+      "edition": "public_digest"
     },
     {
       "id": "11",
-      "title": "跨模型对照的复算与未测问题",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-11.md"
+      "title": "来回迁移一次，怎样知道它还接得上？",
+      "kind": "recalculation",
+      "report": "articles/06-12-continuity/11-migration.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/06-12-continuity/11-migration.md",
+      "edition": "public_digest"
     },
     {
       "id": "12",
-      "title": "目标切换研究的阶段回顾",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-12.md"
+      "title": "接续一次工作，至少要分别看哪几步？",
+      "kind": "review",
+      "report": "articles/06-12-continuity/12-checkpoint.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/06-12-continuity/12-checkpoint.md",
+      "edition": "public_digest"
     },
     {
       "id": "13",
-      "title": "找回一条已经失效的决定",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-13.md"
+      "title": "那句话记得很清楚，可它还算数吗？",
+      "kind": "synthetic",
+      "report": "articles/13-16-corrections/13-current.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/13-16-corrections/13-current.md",
+      "edition": "public_digest"
     },
     {
       "id": "14",
-      "title": "更正对无关判断的影响",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-14.md",
-      "data": "history/evidence/14/verified.json"
+      "title": "只改错一件事，其他判断会不会跟着变？",
+      "kind": "simulation",
+      "report": "articles/13-16-corrections/14-isolation.md",
+      "data": "history/evidence/14/verified.json",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/13-16-corrections/14-isolation.md",
+      "edition": "public_digest"
     },
     {
       "id": "15",
-      "title": "自己选择要读的回执",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-15.md",
-      "data": "history/evidence/15/verified.json"
+      "title": "只准查四次，哪四次最能弄清一条规则？",
+      "kind": "simulation",
+      "report": "articles/13-16-corrections/15-contrast.md",
+      "data": "history/evidence/15/verified.json",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/13-16-corrections/15-contrast.md",
+      "edition": "public_digest"
     },
     {
       "id": "16",
-      "title": "辨认行为习惯与任务正确率",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-16.md"
+      "title": "撤掉提示以后，还能认出它原来的习惯吗？",
+      "kind": "simulation",
+      "report": "articles/13-16-corrections/16-habit.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/13-16-corrections/16-habit.md",
+      "edition": "public_digest"
     },
     {
       "id": "17",
-      "title": "千轮历史中的一次改口",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-17.md"
+      "title": "把一千轮对话里的一个决定改掉，答案会跟着变吗？",
+      "kind": "synthetic_dialogue",
+      "report": "articles/17-23-recall/17-fork.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/17-23-recall/17-fork.md",
+      "edition": "public_digest"
     },
     {
       "id": "18",
-      "title": "多次替换历史后的可见信息",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-18.md"
+      "title": "历史还在，下一次请求里还有多少？",
+      "kind": "client_check",
+      "report": "articles/17-23-recall/18-window.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/17-23-recall/18-window.md",
+      "edition": "public_digest"
     },
     {
       "id": "19",
-      "title": "找到材料与知道什么时候不应猜",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-19.md"
+      "title": "搜索返回了一段话，和有证据回答是两件事",
+      "kind": "case_study",
+      "report": "articles/17-23-recall/19-answer.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/17-23-recall/19-answer.md",
+      "edition": "public_digest"
     },
     {
       "id": "20",
-      "title": "口语提问下能否找齐证据",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-20.md"
+      "title": "能找出最初的需求，能找出后来改成什么吗？",
+      "kind": "case_study",
+      "report": "articles/17-23-recall/20-revision.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/17-23-recall/20-revision.md",
+      "edition": "public_digest"
     },
     {
       "id": "21",
-      "title": "从已有做法接手，还是重新提出方案",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-21.md"
+      "title": "想得出一个好办法，为什么还会把已有功能再做一遍？",
+      "kind": "case_study",
+      "report": "articles/17-23-recall/21-reuse.md",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/17-23-recall/21-reuse.md",
+      "edition": "public_digest"
     },
     {
       "id": "22",
-      "title": "预测误差、外部校验与多种未来",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-22.md",
+      "title": "预测错了，该改自己，还是先检查传感器？",
+      "kind": "mixed",
+      "report": "articles/17-23-recall/22-drift.md",
       "method": "experiments/research/22/README.md",
-      "data": "experiments/research/22/results/futures-held.json"
+      "data": "experiments/research/22/results/futures-held.json",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/17-23-recall/22-drift.md",
+      "edition": "public_digest"
     },
     {
       "id": "23",
-      "title": "从相似经历中认出那一次",
-      "kind": "historical_digest",
-      "report": "history/README.md",
-      "section": "RESEARCH-23.md",
-      "data": "history/evidence/23/results/engine-test.json"
+      "title": "听起来很熟，够不够认定就是那一次？",
+      "kind": "replay",
+      "report": "articles/17-23-recall/23-recognition.md",
+      "data": "history/evidence/23/results/engine-test.json",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/17-23-recall/23-recognition.md",
+      "edition": "public_digest"
     },
     {
       "id": "24",
       "title": "一个小圆点为什么会走向食物",
-      "report": "experiments/RESEARCH-24.md",
+      "report": "articles/24-27-dot-world/24-food.md",
       "kind": "simulation",
       "method": "experiments/research/24/README.md",
       "plan": "experiments/research/24/PLAN.md",
       "data": "experiments/research/24/results/summary.json",
-      "replay": "experiments/research/24/Dot-World.html"
+      "replay": "experiments/research/24/Dot-World.html",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/24-27-dot-world/24-food.md"
     },
     {
       "id": "25",
       "title": "小圆点吃饱以后，还会为未知付费吗？",
-      "report": "experiments/RESEARCH-25.md",
+      "report": "articles/24-27-dot-world/25-exploration.md",
       "kind": "simulation",
       "method": "experiments/research/25/README.md",
       "plan": "experiments/research/25/PLAN.md",
       "data": "experiments/research/25/results/summary.json",
-      "replay": "experiments/research/25/Dot-World-25.html"
+      "replay": "experiments/research/25/Dot-World-25.html",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/24-27-dot-world/25-exploration.md"
     },
     {
       "id": "26",
       "title": "平均能赚得更多，为什么活下来的反而更少？",
-      "report": "experiments/RESEARCH-26.md",
+      "report": "articles/24-27-dot-world/26-risk.md",
       "kind": "simulation",
       "method": "experiments/research/26/README.md",
       "plan": "experiments/research/26/PLAN.md",
       "data": "experiments/research/26/results/summary.json",
-      "replay": "experiments/research/26/Dot-World-26.html"
+      "replay": "experiments/research/26/Dot-World-26.html",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/24-27-dot-world/26-risk.md"
     },
     {
       "id": "27",
       "title": "让小圆点知道自己此刻怎么样",
-      "report": "experiments/RESEARCH-27.md",
+      "report": "articles/24-27-dot-world/27-body.md",
       "kind": "simulation",
       "method": "experiments/research/27/README.md",
       "plan": "experiments/research/27/PLAN.md",
       "data": "experiments/research/27/results/checkpoints.json",
-      "replay": "experiments/research/27/Dot-World-27.html"
+      "replay": "experiments/research/27/Dot-World-27.html",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/24-27-dot-world/27-body.md"
     },
     {
       "id": "28",
       "title": "认出了谁的经历，却常常认错哪一次还算数",
-      "report": "experiments/RESEARCH-28.md",
+      "report": "articles/28-35-prediction/28-episodes.md",
       "kind": "synthetic_dialogue",
       "method": "experiments/research/28/README.md",
       "plan": "experiments/research/28/PLAN.md",
       "data": "experiments/research/28/results/results.json",
-      "bundle": "Silin-28-34.zip",
-      "replay": "experiments/research/28/index.html"
+      "replay": "experiments/research/28/index.html",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/28-35-prediction/28-episodes.md"
     },
     {
       "id": "29",
       "title": "认知状态可以只留三值吗？中间那张大图有用吗？",
-      "report": "experiments/RESEARCH-29.md",
+      "report": "articles/28-35-prediction/29-ternary.md",
       "kind": "synthetic_dialogue",
       "method": "experiments/research/29/README.md",
       "plan": "experiments/research/29/PLAN.md",
       "data": "experiments/research/29/results/report.json",
-      "bundle": "Silin-28-34.zip"
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/28-35-prediction/29-ternary.md"
     },
     {
       "id": "30",
       "title": "预测图变了，为什么还会选错记忆？",
-      "report": "experiments/RESEARCH-30.md",
+      "report": "articles/28-35-prediction/30-prediction.md",
       "kind": "synthetic_dialogue",
       "method": "experiments/research/30/README.md",
       "plan": "experiments/research/30/PLAN.md",
       "data": "experiments/research/30/results/assessment.json",
-      "bundle": "Silin-28-34.zip"
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/28-35-prediction/30-prediction.md"
     },
     {
       "id": "31",
       "title": "只让 Memory Decoder 长，还是让主网一起长？",
-      "report": "experiments/RESEARCH-31.md",
+      "report": "articles/28-35-prediction/31-growth.md",
       "kind": "synthetic_dialogue",
       "method": "experiments/research/31/README.md",
       "plan": "experiments/research/31/PLAN.md",
       "data": "experiments/research/31/results/new.json",
-      "bundle": "Silin-28-34.zip"
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/28-35-prediction/31-growth.md"
     },
     {
       "id": "32",
       "title": "同一张预测图，先映射，再决策",
-      "report": "experiments/RESEARCH-32.md",
+      "report": "articles/28-35-prediction/32-mapping.md",
       "kind": "synthetic_dialogue",
       "method": "experiments/research/32/README.md",
       "plan": "experiments/research/32/PLAN.md",
       "data": "experiments/research/32/results/report.json",
-      "bundle": "Silin-28-34.zip"
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/28-35-prediction/32-mapping.md"
     },
     {
       "id": "33",
       "title": "黑盒越大，越能认出谁经历过什么吗？",
-      "report": "experiments/RESEARCH-33.md",
+      "report": "articles/28-35-prediction/33-size.md",
       "kind": "synthetic_dialogue",
       "method": "experiments/research/33/README.md",
       "plan": "experiments/research/33/PLAN.md",
       "data": "experiments/research/33/results/measurements.json",
-      "bundle": "Silin-28-34.zip"
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/28-35-prediction/33-size.md"
     },
     {
       "id": "34",
       "title": "同样的句子，换个先后，会留下不同的痕迹吗？",
-      "report": "experiments/RESEARCH-34.md",
+      "report": "articles/28-35-prediction/34-sequence.md",
       "kind": "synthetic_dialogue",
       "method": "experiments/research/34/README.md",
       "plan": "experiments/research/34/PLAN.md",
       "data": "experiments/research/34/results/metrics.json",
-      "bundle": "Silin-28-34.zip"
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/28-35-prediction/34-sequence.md"
     },
     {
       "id": "35",
       "title": "听过同样的话，为什么会做出不同的选择？",
-      "report": "experiments/RESEARCH-35.md",
+      "report": "articles/28-35-prediction/35-sleep.md",
       "kind": "synthetic_dialogue",
       "method": "experiments/research/35/README.md",
       "plan": "experiments/research/35/PLAN.md",
       "data": "experiments/research/35/results/sleep/scores.json",
-      "bundle": "Silin-35.zip"
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/28-35-prediction/35-sleep.md"
     },
     {
       "id": "36",
       "title": "如果小圆点不知道自己会有后代",
-      "report": "experiments/RESEARCH-36.md",
+      "report": "articles/36-39-offspring/36-inheritance.md",
       "kind": "simulation",
       "method": "experiments/research/36/README.md",
       "plan": "experiments/research/36/PLAN.md",
       "data": "experiments/research/36/results/summary.json",
-      "replay": "experiments/research/36/Dot-World-36.html"
+      "replay": "experiments/research/36/Dot-World-36.html",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/36-39-offspring/36-inheritance.md"
     },
     {
       "id": "37",
       "title": "幼崽跟到什么时候可以独立？",
-      "report": "experiments/RESEARCH-37.md",
+      "report": "articles/36-39-offspring/37-follow.md",
       "kind": "simulation",
       "method": "experiments/research/37/README.md",
       "plan": "experiments/research/37/PLAN.md",
       "data": "experiments/research/37/results/summary.json",
-      "replay": "experiments/research/37/Dot-World-37.html"
+      "replay": "experiments/research/37/Dot-World-37.html",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/36-39-offspring/37-follow.md"
     },
     {
       "id": "38",
       "title": "走在前面的那个点，知道后面多了谁吗？",
-      "report": "experiments/RESEARCH-38.md",
+      "report": "articles/36-39-offspring/38-vision.md",
       "kind": "simulation",
       "method": "experiments/research/38/README.md",
       "plan": "experiments/research/38/PLAN.md",
       "data": "experiments/research/38/results/summary.json",
-      "replay": "experiments/research/38/Dot-World-38.html"
+      "replay": "experiments/research/38/Dot-World-38.html",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/36-39-offspring/38-vision.md"
     },
     {
       "id": "39",
       "title": "跟着它走过一段路，会改变它后来的选择吗？",
-      "report": "experiments/RESEARCH-39.md",
+      "report": "articles/36-39-offspring/39-choice.md",
       "kind": "simulation",
       "method": "experiments/research/39/README.md",
       "plan": "experiments/research/39/PLAN.md",
       "data": "experiments/research/39/results/repeat-summary.json",
-      "replay": "experiments/research/39/Dot-World-39.html"
+      "replay": "experiments/research/39/Dot-World-39.html",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/36-39-offspring/39-choice.md"
     },
     {
       "id": "40",
       "title": "小圆点有前辈吗？",
-      "report": "experiments/RESEARCH-40.md",
+      "report": "articles/40-42-world/40-animats.md",
       "kind": "related_work",
       "source_table": "experiments/research/40/sources.csv",
       "references": 30,
-      "reference_browser": "experiments/research/40/Dot-World-40.html"
+      "reference_browser": "experiments/research/40/Dot-World-40.html",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/40-42-world/40-animats.md"
     },
     {
       "id": "41",
       "title": "通用大模型之外，谁已经接上了会预测、会变化的神经网络？",
-      "report": "experiments/RESEARCH-41.md",
+      "report": "articles/40-42-world/41-predictors.md",
       "kind": "related_work",
       "source_table": "experiments/research/41/sources.csv",
-      "references": 18
+      "references": 18,
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/40-42-world/41-predictors.md"
     },
     {
       "id": "42",
       "title": "当小圆点睡着，世界还在走吗？",
-      "report": "experiments/RESEARCH-42.md",
+      "report": "articles/40-42-world/42-world.md",
       "kind": "proposal",
-      "executed": false
+      "executed": false,
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/40-42-world/42-world.md"
     }
   ],
   "checks": [

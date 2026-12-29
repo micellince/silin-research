@@ -2,7 +2,7 @@
 
 直接在浏览器打开 [Dot-World-27.html](Dot-World-27.html)。默认进入旧场景试算，滑块只修改当前预览。切换到新世界或第一次入睡，可以逐帧看原始读数与实际结果。画面只展示一个个体的自我视角。点击页面末尾可展开动作符号说明。
 
-[研究记录](../../RESEARCH-27.md) · [初始计划](PLAN.md) · [输入与预测](network.js) · [世界与记忆](world.js)
+[研究记录](../../../articles/24-27-dot-world/27-body.md) · [初始计划](PLAN.md) · [输入与预测](network.js) · [世界与记忆](world.js)
 
 ## 复现
 

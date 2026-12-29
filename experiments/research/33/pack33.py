@@ -7,7 +7,9 @@ base = R.parent
 sources = set(paths() + list(ROOT.glob('*.py')) + list(ROOT.glob('*.md')))
 sources.update(OUT.glob('*.npz'))
 sources.update(OUT.glob('*.json'))
-sources.add(base/'RESEARCH-33.md')
+# Only standalone historical distributions keep a copy of the article here.
+report = base / 'RESEARCH-33.md'
+if report.is_file(): sources.add(report)
 archive = base/'Silin-33-lab.zip'
 with ZipFile(archive,'w',compression=ZIP_DEFLATED,compresslevel=6) as z:
     for p in sorted(sources):

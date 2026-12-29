@@ -2,7 +2,7 @@
 
 > 以下完整复核命令使用[第 28–34 轮完整实验包](../../REPRODUCE.md)。仓库只保留部分中间数组。已解压完整包的读者可直接往下读。
 
-[研究记录](../../RESEARCH-29.md) · [对照计划和异常处理](PLAN.md) · [对话与金标](../28/corpus.json) · [完整指标](results/report.json)
+[研究记录](../../../articles/28-35-prediction/29-ternary.md) · [对照计划和异常处理](PLAN.md) · [对话与金标](../28/corpus.json) · [完整指标](results/report.json)
 
 ## 离线复查
 

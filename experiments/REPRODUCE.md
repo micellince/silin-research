@@ -1,17 +1,13 @@
-# 怎么阅读和复核这批研究
+# 实验复核说明
 
-[导航](../README.md) · [研究路线](guide.md) · [本次发布的所有附件与校验值](https://github.com/micellince/silin-research/releases/tag/research-42)
+[全部文章](../articles/README.md) · [实验对照](guide.md) · [项目首页](../README.md)
 
-## 选一个入口
+阅读正文、查看数据和核对下列统计都可以直接用仓库中的文件。需要在本地运行时，用 Git 获取源码，在仓库根目录执行命令。
 
-| 目的 | 下载什么 | 打开哪里 |
-| --- | --- | --- |
-| 只读正文，看图和回放 | [离线读本](https://github.com/micellince/silin-research/releases/download/research-42/Silin-reader.zip) | 解压，打开 `Silin-reader/index.html`。只读本地文件，文献、完整数表和源码通过链接另查 |
-| 快速检查关键数字、运行样机或小圆点 | [本期对应的源码](https://github.com/micellince/silin-research/archive/refs/tags/research-42.zip) | 从仓库根目录开始，见下方命令 |
-| 重算第 28–34 轮 | [完整实验包 28–34](https://github.com/micellince/silin-research/releases/download/research-42/Silin-28-34.zip) | 解压，保留相邻目录，如 `Silin-28-34/research/34` |
-| 重算第 35 轮 | [完整实验包 35](https://github.com/micellince/silin-research/releases/download/research-42/Silin-35.zip) | 解压，进入 `Silin-35/research/35`。它已包含依赖的早期输入，无需先下载上一包 |
-
-源码中保留合成语料、实验方案、程序、评估表、示例和精选数组。批量训练产物单独放在两个完整包里。下载后先核对[压缩包 SHA-256](https://github.com/micellince/silin-research/releases/download/research-42/SHA256SUMS)。两个实验包内另有 `FILES.sha256`，可在解压后的包根目录运行 `shasum -a 256 -c FILES.sha256`。会覆盖结果的命令应在工作副本里运行。
+```sh
+git clone --depth 1 https://github.com/micellince/silin-research.git
+cd silin-research
+```
 
 ## 先花几秒核对一个结论
 
@@ -34,11 +30,22 @@ python3.12 -B quick35.py --scene 3
 python3.12 -B quick35.py --scene 9
 ```
 
-第一道题特意挑了能成功的例子，第二道用来看失败，第三道把时间条件藏在场景中。它们只演示一个初值和一个版本。[最小示例说明](research/35/QUICK.md) · [完整对照](RESEARCH-35.md)
+第一道题特意挑了能成功的例子，第二道用来看失败，第三道把时间条件藏在场景中。它们只演示一个初值和一个版本。[最小示例说明](research/35/QUICK.md) · [完整对照](../articles/28-35-prediction/35-sleep.md)
 
-包内提供合成语句的冻结编码，没有附第三方语言模型权重。若要换自己的句子，另按[第 28 轮编码说明](research/28/README.md)准备相同的文本编码器。即使输入完全一致，换平台、线性代数库或并行设置也可能让阈值附近的格子翻转。
+仓库提供样例所用合成语句的冻结编码，没有附第三方语言模型权重。若要换自己的句子，另按[第 28 轮编码说明](research/28/README.md)准备相同的文本编码器。即使输入完全一致，换平台、线性代数库或并行设置也可能让阈值附近的格子翻转。
 
-## 完整包中的复核入口
+## 可选的批量训练产物
+
+第 28–35 轮的部分完整训练需要早期归档中的大数组。下列附件固定在 [research-42](https://github.com/micellince/silin-research/releases/tag/research-42)，其中沿用归档时的目录名称。
+
+| 目的 | 数据 | 运行目录 |
+| --- | --- | --- |
+| 重算第 28–34 轮 | [完整实验包 28–34](https://github.com/micellince/silin-research/releases/download/research-42/Silin-28-34.zip) | 解压，保留相邻目录，如 `Silin-28-34/research/34` |
+| 重算第 35 轮 | [完整实验包 35](https://github.com/micellince/silin-research/releases/download/research-42/Silin-35.zip) | 解压，进入 `Silin-35/research/35`。它已包含依赖的早期输入，无需先下载上一包 |
+
+源码中保留合成语料、实验方案、程序、评估表、示例和精选数组。批量训练产物单独放在两个完整包里。下载后先核对[压缩包 SHA-256](https://github.com/micellince/silin-research/releases/download/research-42/SHA256SUMS)。两个实验包内另有 `FILES.sha256`，可在解压后的包根目录运行 `shasum -a 256 -c FILES.sha256`。会覆盖结果的命令应在工作副本里运行。
+
+### 逐轮重算
 
 在对应包的 `research/编号` 目录内运行。表里的 `python` 指上面的 Python 3.12 环境。每轮目录的 README 给出了完整训练条件和其他对照。使用冻结编码的复核不包括重新下载、生成文本编码的过程。
 

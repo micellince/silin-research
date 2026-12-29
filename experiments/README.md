@@ -2,7 +2,7 @@
 
 2026 年 12 月 28 日 · Orion
 
-[研究来路](../history/from-sessions-to-worlds.md) · [继续读第 28–42 篇](guide.md) · [直接看幼崽信号怎样改变选路](RESEARCH-39.md)
+[全部文章](../articles/README.md) · [研究来路](../articles/00-origin.md) · [继续读第 28–42 篇](guide.md) · [直接看幼崽信号怎样改变选路](../articles/36-39-offspring/39-choice.md)
 
 第 26 轮，世界 250017 的小圆点还剩 19.44 点体力。它正前方有一颗紫球，走一步就能碰到。右手边有一颗普通食物，要先转一次身。它选了紫球，扣掉 26 点，倒在第 711 步。
 
@@ -16,10 +16,10 @@
 
 | 研究记录 | 样本和对照 | 离线回放 | 复核入口 |
 | --- | --- | --- | --- |
-| [24 · 学会辨色是否活得更久](RESEARCH-24.md) | 512 张地图 × 3 种密度 × 6 种策略，共 9,216 条轨迹。另有 2,048 对定点试验，436 对达到换食时刻 | [第 348 步的分岔](research/24/Dot-World.html) | [方法](research/24/README.md) · [汇总](research/24/results/summary.json) |
-| [25 · 何时愿意为信息付费](RESEARCH-25.md) | 每组 512 个种子，紫球连续世界有 9,216 条轨迹。另设 24 种岔路条件，每个估值器训练 1,600 轮，冻结后测 256 轮 | [双轨回放和岔路](research/25/Dot-World-25.html) | [方法](research/25/README.md) · [原版基线](research/25/BASELINE.md) · [汇总](research/25/results/summary.json) |
-| [26 · 名义收益与生存](RESEARCH-26.md) | 同一批 512 张地图 × 12 种结算 × 3 种补给，共 18,432 条轨迹。另有 20,480 次等路费试验 | [可调胜率和损益](research/26/Dot-World-26.html) | [方法](research/26/README.md) · [汇总](research/26/results/summary.json) · [致死回查](research/26/results/fatal.json) |
-| [27 · 身体和经历如何进入预测](RESEARCH-27.md) | 160 张训练地图共 25,600 个动作样本，48 张留出地图共 7,680 个样本，另 48 张地图自然运行 8,640 次决策 | [旧场景试算和首次小睡](research/27/Dot-World-27.html) | [方法](research/27/README.md) · [留出误差](research/27/results/held.json) · [连续运行](research/27/results/trajectories.json) |
+| [24 · 学会辨色是否活得更久](../articles/24-27-dot-world/24-food.md) | 512 张地图 × 3 种密度 × 6 种策略，共 9,216 条轨迹。另有 2,048 对定点试验，436 对达到换食时刻 | [第 348 步的分岔](research/24/Dot-World.html) | [方法](research/24/README.md) · [汇总](research/24/results/summary.json) |
+| [25 · 何时愿意为信息付费](../articles/24-27-dot-world/25-exploration.md) | 每组 512 个种子，紫球连续世界有 9,216 条轨迹。另设 24 种岔路条件，每个估值器训练 1,600 轮，冻结后测 256 轮 | [双轨回放和岔路](research/25/Dot-World-25.html) | [方法](research/25/README.md) · [原版基线](research/25/BASELINE.md) · [汇总](research/25/results/summary.json) |
+| [26 · 名义收益与生存](../articles/24-27-dot-world/26-risk.md) | 同一批 512 张地图 × 12 种结算 × 3 种补给，共 18,432 条轨迹。另有 20,480 次等路费试验 | [可调胜率和损益](research/26/Dot-World-26.html) | [方法](research/26/README.md) · [汇总](research/26/results/summary.json) · [致死回查](research/26/results/fatal.json) |
+| [27 · 身体和经历如何进入预测](../articles/24-27-dot-world/27-body.md) | 160 张训练地图共 25,600 个动作样本，48 张留出地图共 7,680 个样本，另 48 张地图自然运行 8,640 次决策 | [旧场景试算和首次小睡](research/27/Dot-World-27.html) | [方法](research/27/README.md) · [留出误差](research/27/results/held.json) · [连续运行](research/27/results/trajectories.json) |
 
 ## 四轮分别解决了什么
 

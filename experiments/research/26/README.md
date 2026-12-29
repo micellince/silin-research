@@ -1,6 +1,6 @@
 # Silin 26 · 紫球回报实验
 
-[中文解读](../../RESEARCH-26.md) · [可调回放](Dot-World-26.html) · [实验计划](PLAN.md) · [汇总](results/summary.json) · [逐次致死回查](results/fatal.json)
+[中文解读](../../../articles/24-27-dot-world/26-risk.md) · [可调回放](Dot-World-26.html) · [实验计划](PLAN.md) · [汇总](results/summary.json) · [逐次致死回查](results/fatal.json)
 
 直接打开 Dot-World-26.html 即可在本地重算回放，不需要服务和网络。赢一次可设 1 至 100，亏一次可设 0 至 100，胜率从 0% 到 100%。全程同一胜率默认开启。关掉后可设置第 531 步起的新胜率。两侧共用同一地图、补给条件和外生随机数，左侧紫球固定补 26，右侧由设置决定。下方汇总表是批跑的固定结果。手动调参只改变当前种子的回放和单次比较。
 

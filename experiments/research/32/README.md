@@ -2,7 +2,7 @@
 
 > 以下完整复核命令使用[第 28–34 轮完整实验包](../../REPRODUCE.md)。仓库只保留部分中间数组。已解压完整包的读者可直接往下读。
 
-[中文研究报告](../../RESEARCH-32.md) · [方案](PLAN.md) · [新主题](holdout.json)
+[中文研究报告](../../../articles/28-35-prediction/32-mapping.md) · [方案](PLAN.md) · [新主题](holdout.json)
 
 ## 复现
 
