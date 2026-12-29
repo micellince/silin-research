@@ -1,0 +1,74 @@
+{
+  "shared": {
+    "active": 0,
+    "gap": 1.1224706007386718,
+    "explicit": {
+      "global": 12,
+      "local": 12,
+      "random": 12,
+      "ignore_query": 12,
+      "oracle": 28
+    },
+    "implicit": {
+      "global": 2,
+      "local": 2,
+      "random": 2,
+      "ignore_query": 2,
+      "oracle": 6
+    }
+  },
+  "distinct": {
+    "active": 30,
+    "gap": 2.8320851634588986,
+    "explicit": {
+      "global": 8,
+      "local": 30,
+      "random": 5,
+      "ignore_query": 17,
+      "oracle": 30
+    },
+    "implicit": {
+      "global": 4,
+      "local": 11,
+      "random": 9,
+      "ignore_query": 5,
+      "oracle": 12
+    }
+  },
+  "half": {
+    "active": 0,
+    "gap": 1.6741588613124543,
+    "explicit": {
+      "global": 9,
+      "local": 9,
+      "random": 9,
+      "ignore_query": 9,
+      "oracle": 29
+    },
+    "implicit": {
+      "global": 3,
+      "local": 3,
+      "random": 3,
+      "ignore_query": 3,
+      "oracle": 8
+    }
+  },
+  "actual": {
+    "active": 30,
+    "gap": 2.725315139683372,
+    "explicit": {
+      "global": 13,
+      "local": 30,
+      "random": 6,
+      "ignore_query": 9,
+      "oracle": 30
+    },
+    "implicit": {
+      "global": 3,
+      "local": 9,
+      "random": 4,
+      "ignore_query": 3,
+      "oracle": 9
+    }
+  }
+}

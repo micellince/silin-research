@@ -1,0 +1,68 @@
+{
+  "birth": {
+    "decoder": {
+      "full": 0.2,
+      "first81": 0.11875,
+      "historical_width": 0.125
+    },
+    "joint": {
+      "full": 0.1625,
+      "first81": 0.19375,
+      "historical_width": 0.16875
+    },
+    "joint_raw": {
+      "full": 0.21875,
+      "first81": 0.1375,
+      "historical_width": 0.18125
+    },
+    "fixed9": {
+      "full": 0.1625,
+      "first81": 0.1625,
+      "historical_width": 0.125
+    }
+  },
+  "mixed_birth": {
+    "decoder": {
+      "full": 0.54375,
+      "first81": 0.30625,
+      "historical_width": 0.375
+    },
+    "joint": {
+      "full": 0.54375,
+      "first81": 0.51875,
+      "historical_width": 0.4375
+    },
+    "joint_raw": {
+      "full": 0.5375,
+      "first81": 0.525,
+      "historical_width": 0.4875
+    },
+    "fixed9": {
+      "full": 0.3875,
+      "first81": 0.3875,
+      "historical_width": 0.35
+    }
+  },
+  "cold": {
+    "decoder": {
+      "full": 0.53125,
+      "first81": 0.4,
+      "historical_width": 0.34375
+    },
+    "joint": {
+      "full": 0.50625,
+      "first81": 0.4125,
+      "historical_width": 0.4
+    },
+    "joint_raw": {
+      "full": 0.55,
+      "first81": 0.5875,
+      "historical_width": 0.475
+    },
+    "fixed9": {
+      "full": 0.4125,
+      "first81": 0.4125,
+      "historical_width": 0.3125
+    }
+  }
+}

@@ -1,0 +1,494 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>小圆点有前辈吗？ · Silin 40</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f6ef,#111c20);--paper:light-dark(#fffffc,#16262c);--ink:light-dark(#142e36,#e3eeed);--sub:light-dark(#4e6566,#b1c7c6);--green:light-dark(#006457,#80dcc7);--mint:light-dark(#e3f2e9,#1b3736);--border:light-dark(#d4dfd8,#385054);--violet:light-dark(#813daf,#d8a5ff);--soft:light-dark(#edf1ea,#24353a)}
+*{box-sizing:border-box}
+html{scroll-padding-top:18px}
+body{font:16px/1.87 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Microsoft Yahei",sans-serif;color:var(--ink);margin:0;background:var(--bg);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:color-mix(in srgb,var(--green),transparent 60%)}
+a:hover{text-decoration-color:var(--green)}
+:focus-visible{outline:3px solid var(--violet);outline-offset:4px}
+header,main,footer{max-width:1180px;padding-inline:44px;margin:auto}
+header{padding-top:26px}
+.mast,.hero,.top,.scale,.row,.tools,.filters,.menu{display:flex;align-items:center;justify-content:space-between}
+.mast{border-bottom:1px solid var(--border);padding-bottom:14px;gap:10px;font-size:13px;color:var(--sub)}
+.logo{font:700 13px/1.2 ui-monospace,monospace;color:var(--green);letter-spacing:.13em}
+.hero{padding:29px 0 34px;gap:16px}
+.hero svg{width:272px;max-width:33%;height:auto;flex:none;color:var(--green)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(32px,5vw,56px);line-height:1.22;letter-spacing:-.04em;font-weight:720}
+.lead{font-size:18px;line-height:1.64;margin-top:12px;color:var(--sub)}
+main{display:grid;grid-template-columns:190px minmax(0,1fr);align-items:start;gap:36px}
+aside{position:sticky;top:24px;padding-top:14px}
+aside a{display:block;font-size:14px;line-height:1.5;padding:9px 0;text-decoration:none;color:var(--sub)}
+aside a span,h2 span,.year{font:600 .89em ui-monospace,monospace;display:inline-block;color:var(--green);margin-right:10px;letter-spacing:.01em}
+aside a:hover,aside a[aria-current=true]{color:var(--green);font-weight:650}
+aside .idx{border-block:1px solid var(--border);padding-block:14px;margin:12px 0 10px;font-weight:650;color:var(--green)}
+article{background:var(--paper);border:1px solid var(--border);border-radius:18px;padding:36px clamp(22px,4vw,54px) 46px;min-width:0}
+p+p,p+table,table+p,.widget+p,p+.widget{margin-top:17px}
+h2,h3{line-height:1.5}
+h2{font-size:24px;margin-bottom:20px}
+h2 span{font-size:16px;vertical-align:.12em}
+h3{margin:24px 0 10px;font-size:18px}
+section{padding-top:30px;margin-top:33px;border-top:1px solid var(--border)}
+table{width:100%;font-size:14px;line-height:1.74;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:12px 11px;border-bottom:1px solid var(--border)}
+th{background:var(--mint);font-weight:600;color:var(--green)}
+.matrix tr td:first-child{width:24%;font-weight:560}
+.t2 tr td:first-child{width:20%}
+.t3 tr td:first-child{width:24%}
+.t4 tr td:first-child{width:51%}
+.calcdata th,.calcdata td{text-align:right!important}
+.calcdata tr td:last-child{color:var(--violet);font-weight:600}
+.widget{border:1px solid var(--border);border-radius:12px;margin:18px 0 0;padding:14px 22px}
+.widget .top{font-weight:600}
+.widget .top output{font:600 23px ui-monospace,monospace}
+input,button{font:inherit;color:var(--ink)}
+input[type=range]{width:100%;display:block;margin:12px 0 0;accent-color:var(--green);cursor:pointer}
+.scale,.sm,footer{font-size:13px;color:var(--sub);line-height:1.65}
+.scale{font-size:12px}
+.row{display:grid;grid-template-columns:80px 1fr 50px;gap:8px;margin-top:6px;font-size:14px}
+.row>output{font-weight:600;text-align:right;color:var(--green)}
+.line{height:12px;background:var(--soft);position:relative;border-radius:4px}
+.line::before{content:"";position:absolute;left:22.2222%;height:150%;top:-25%;width:1px;background:var(--sub)}
+.line i{display:block;height:100%;position:absolute;background:var(--green);border-radius:2px}
+.risk i{background:var(--violet)}
+.risk output{color:var(--violet)}
+#why{margin-top:10px}
+.sm{display:block}
+.filters,.tools{flex-wrap:wrap;gap:7px}
+.filters{justify-content:flex-start;margin:18px 0}
+button,.tools input{background:var(--paper);border:1px solid var(--border);padding:6px 13px;font-size:14px;border-radius:8px}
+button{cursor:pointer;line-height:1.74}
+button span{opacity:.83;margin-left:2px}
+button[aria-pressed=true]{background:var(--green);color:var(--paper);border-color:var(--green)}
+.tools input{flex:1 1 170px;min-width:0}
+.tools{margin:12px 0 8px}
+.tools .sm{margin-right:8px}
+details{border-top:1px solid var(--border)}
+summary{display:grid;grid-template-columns:52px 1fr 17px;align-items:start;gap:4px;list-style:none;cursor:pointer;padding:15px 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:19px;line-height:1.42;text-align:center;color:var(--green)}
+details[open] summary::after{content:"−"}
+summary:hover .paper{color:var(--green)}
+.year{padding-top:6px}
+.paper{display:block;line-height:1.55;font-size:15px;font-weight:580}
+summary .sm{margin-top:3px}
+.rbody{padding:0 12px 15px 56px}
+.rbody p{line-height:1.77;font-size:15px;margin:0 0 9px}
+.rbody b{color:var(--green);margin-right:10px;font-size:13px}
+.rbody .go{margin:9px 0 0;font-size:14px}
+.menu{display:none}
+footer{padding-block:26px 45px;text-align:right}
+[hidden]{display:none!important}
+@media(max-width:950px){main{grid-template-columns:1fr;gap:12px}aside{display:none}header,main,footer{padding-inline:24px}.menu{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;margin-bottom:16px}.hero{padding-bottom:20px}}
+@media(max-width:680px){header,main,footer{padding-inline:14px}header{padding-top:14px}.mast{font-size:11px;flex-wrap:wrap}.logo{font-size:11px}.hero{padding-top:23px}.hero svg{display:none}.lead{font-size:15px}.menu{font-size:13px}
+article{padding:20px 16px 30px;border-radius:12px}body{font-size:15px;line-height:1.82}section{margin-top:22px;padding-top:22px}h2{font-size:19px;margin-bottom:14px}h3{font-size:17px}
+table.matrix,table.matrix tbody,table.matrix tr,table.matrix td{display:block;width:100%!important}
+.matrix thead{position:absolute;clip:rect(0 0 0 0);width:1px;height:1px;overflow:hidden}
+.matrix td{padding:3px 0;border:0}.matrix td:first-child{color:var(--green);font-size:15px}
+.matrix td:not(:first-child)::before{content:attr(data-title);color:var(--sub);font-weight:600;font-size:12px;margin-right:10px}
+.matrix tr{padding:9px 0;border-bottom:1px solid var(--border)}
+.calcdata{font-size:12px}.calcdata td,.calcdata th{padding:8px 3px}
+.widget{padding:11px 12px}.row{grid-template-columns:64px 1fr 44px;gap:6px;font-size:13px}
+summary{grid-template-columns:40px 1fr 15px}.paper{font-size:14px}.sm{font-size:12px}.year{font-size:12px}.rbody{padding-inline:0}.rbody p{font-size:14px}button,.tools input{padding:6px 9px;font-size:13px}}
+@media print{body{background:#fff;color:#111;font-size:11pt}header,main,article{display:block;max-width:none;padding:0;border:0}aside,.menu,.hero svg,.filters,.tools,.widget,footer{display:none!important}details{break-inside:avoid}summary::after{display:none}h2,h3,.paper,tr,summary{break-after:avoid}tr,.rbody{break-inside:avoid}a{color:inherit}section{padding-top:10px;margin-top:18px}}
+</style></head><body>
+<header id="top"><div class="mast"><span class="logo">SILIN / 40　研究札记</span><span>Orion　·　2026 年 12 月 29 日</span></div>
+<div class="hero"><div><h1>小圆点有前辈吗？</h1><p class="lead">从人工动物的觅食实验，到一个跟随者留下的影响</p></div><svg viewBox="0 0 274 100" aria-hidden="true" fill="none">
+<defs><pattern id="grid" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.5" fill="currentColor" opacity=".21"/></pattern></defs>
+<rect width="274" height="100" fill="url(#grid)"/>
+<path d="M10 70H70V50H110V30H150V50H190" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+<path d="M190 50H210V10H250M210 50V90H250" stroke="currentColor" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/>
+<circle cx="170" cy="50" r="6" fill="var(--paper)" stroke="currentColor" stroke-width="3"/><circle cx="190" cy="50" r="9" fill="currentColor"/>
+<circle cx="250" cy="10" r="7" fill="var(--violet)"/><circle cx="250" cy="90" r="7" fill="#d28d28"/></svg></div>
+<nav class="menu" aria-label="快速阅读"><a href="#c1">实验对照</a><a href="#c3">紫球</a><a href="#c5">伙伴与回放</a><a href="#c6">个体差异</a><a href="#refs">30 条来源</a></nav></header>
+<main><aside><nav aria-label="阅读目录"><a href="#c1"><span>01</span>世界与个体</a><a href="#c2"><span>02</span>预测下一拍</a><a href="#c3"><span>03</span>紫球与风险</a><a href="#c4"><span>04</span>跟随与育儿</a><a href="#c5"><span>05</span>真伙伴与回放</a><a href="#c6"><span>06</span>偏好能维持多久</a><a href="#c7"><span>07</span>检索范围</a><a href="#refs" class="idx">查阅 30 条来源</a><a href="../39/Dot-World-39.html">第 39 轮回放 ↗</a><a href="../../RESEARCH-40.md">Markdown 原稿 ↗</a><a href="sources.csv" download>文献表 CSV ↓</a></nav></aside>
+<article><p><strong>有。前人把这类小家伙叫作 Animat，也就是人工动物。</strong> 早在 1985 年，Stewart Wilson 就让一只起初不知道食物长什么样的人工动物，学着在小世界里觅食。1991 年出版的首届适应行为模拟大会论文集《From Animals to Animats》已经收入了 60 篇跨行为学、生态学、控制论、人工智能与机器人学的工作。<a href="https://www.eskimo.com/~wilson/ps/KGAA.pdf" rel="noopener noreferrer" target="_blank">Wilson 的原文</a> · <a href="https://www.eskimo.com/~wilson/ps/csap.pdf" rel="noopener noreferrer" target="_blank">作者后来对实验的回顾</a> · <a href="https://mitpress.mit.edu/9780262631389/from-animals-to-animats/" rel="noopener noreferrer" target="_blank">MIT Press 论文集</a></p>
+<p>沿着这条线查，有三个特别接近的问题。<strong>怎样让它自己学会活下去？有了繁殖的机会，它该不该冒险？一段同行，会不会改变走在前面的那个？</strong> 其中一个实验特别像我们刚做的“小鸭子”。</p>
+<h3>机器鱼跟在后面，真鱼会减速吗？</h3>
+<p>2020 年，<a href="https://www.mi.fu-berlin.de/inf/groups/ag-ki/publications/Group-level-patterns/Group-level-patterns.pdf" rel="noopener noreferrer" target="_blank">Jolles 等人</a>先让孔雀鱼单独游，再让同一条机器鱼跟着它游。机器鱼每秒调整 30 次，尽量待在约 10 到 15 厘米外，模仿真鱼的运动。它自己没有偏好的速度和方向。</p>
+<p><strong>在论文报告的 38 次结伴试验里，有 30 次真鱼比独游时慢。</strong> 慢多少因鱼而异。两次结伴测试隔了五天，个体游速的可重复性是 0.70。这个系数说的是游速，不能拿来说明每条鱼的降速幅度也同样稳定。</p>
+<p>38 是试验次数，实验最初选入 20 条鱼。所有鱼先独游、后结伴，测试次序仍可能有影响。作者也没有在最后再让鱼单独游一遍。我们可以接着问，关掉跟随者的视觉信号以后，会发生什么？</p>
+<section id="c1"><h2><span>01</span>先把世界和个体分开看</h2>
+<table class="matrix t0">
+<thead>
+<tr>
+<th scope="col">我们做过什么</th>
+<th scope="col">最接近的前例</th>
+<th scope="col">关键区别</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-title="我们做过什么"><a href="../../RESEARCH-24.md">第 24 轮</a>自己学哪种颜色能吃</td>
+<td data-title="最接近的前例"><a href="https://www.eskimo.com/~wilson/ps/csap.pdf" rel="noopener noreferrer" target="_blank">Wilson 的人工动物</a>根据反馈形成觅食规则，还能利用路标找到看不见的食物</td>
+<td data-title="关键区别">我们最初用 17 个参数估计接触后能不能补给，饥饿感由外面的选路规则处理</td>
+</tr>
+<tr>
+<td data-title="我们做过什么"><a href="../../RESEARCH-25.md">第 25 轮</a>吃饱后还愿不愿意付探索成本</td>
+<td data-title="最接近的前例"><a href="https://www.cisuc.uc.pt/download-file/13470/MS6EczRIvif99eYej3X7" rel="noopener noreferrer" target="_blank">Macedo，2006</a>分别计算解除饥饿、获得信息、遇到意外的价值</td>
+<td data-title="关键区别">预设探索动机和观察到自发探索，需要不同的证据</td>
+</tr>
+<tr>
+<td data-title="我们做过什么"><a href="../../RESEARCH-26.md">第 26 轮</a>紫球和稳定球</td>
+<td data-title="最接近的前例"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0003347205803458" rel="noopener noreferrer" target="_blank">McNamara 等，1991</a>把平均净收益相同、波动不同的食物交给能繁殖的动物模型</td>
+<td data-title="关键区别">紫球的平均原始收益更高，体力上限又会削掉一部分收益</td>
+</tr>
+<tr>
+<td data-title="我们做过什么"><a href="../../RESEARCH-27.md">第 27 轮</a>把身体状态交给预测器</td>
+<td data-title="最接近的前例"><a href="https://journals.sagepub.com/doi/10.1177/105971239400300102" rel="noopener noreferrer" target="_blank">Nolfi 等，1994</a>让网络在行动前预测接下来会看到的食物位置</td>
+<td data-title="关键区别">我们关心的预测还包括行动后自己的状态</td>
+</tr>
+<tr>
+<td data-title="我们做过什么"><a href="../../RESEARCH-36.md">第 36 轮</a>改变出生种子，让后代继承权重</td>
+<td data-title="最接近的前例"><a href="https://arxiv.org/html/2409.00853v1" rel="noopener noreferrer" target="_blank">JaxLife，2024</a>也有老化耗能、繁殖门槛、复制权重并加扰动</td>
+<td data-title="关键区别">它给个体一个繁殖动作。我们第 36 轮在第 1,000 拍按剩余体力结算，第 37 轮起才改为经过指定地点触发</td>
+</tr>
+<tr>
+<td data-title="我们做过什么"><a href="../../RESEARCH-37.md">第 37 轮</a>跟到什么时候才独立</td>
+<td data-title="最接近的前例"><a href="https://pages.ucsd.edu/~rbelew/courses/cogs184_w10/readings/cecconi96.pdf" rel="noopener noreferrer" target="_blank">LEE，1995</a>让幼体与亲代一起移动，成熟年龄可以演化</td>
+<td data-title="关键区别">我们规定至少 45 拍且移动满 24 格。数字是实验设置</td>
+</tr>
+<tr>
+<td data-title="我们做过什么"><a href="../../RESEARCH-38.md">第 38 轮</a>能不能看出另一个点在跟随</td>
+<td data-title="最接近的前例"><a href="https://ezequieldipaolo.net/wp-content/uploads/2011/10/dipaolo_rohde_iizuka_2008.pdf" rel="noopener noreferrer" target="_blank">Di Paolo 等，2008</a>让人工动物遇见实时伙伴和动作回放</td>
+<td data-title="关键区别">我们的幼崽在跟随期按规则走到亲代上一格</td>
+</tr>
+<tr>
+<td data-title="我们做过什么"><a href="../../RESEARCH-39.md">第 39 轮</a>关掉信号后，亲代会不会改主意</td>
+<td data-title="最接近的前例"><a href="https://academic.oup.com/beheco/article/25/6/1395/2730674" rel="noopener noreferrer" target="_blank">Jolles 等，2014</a>换搭档，<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4778261/" rel="noopener noreferrer" target="_blank">Stein 等，2016</a>在育儿结束后重测亲代</td>
+<td data-title="关键区别">一个测关系迁移，一个测整个繁殖育儿经历，我们只改一段视觉输入</td>
+</tr>
+</tbody>
+</table>
+<h3>哪个世界最像？</h3>
+<p>从整个世界看，我会先读 <strong><a href="https://shinyverse.org/al4ai/papers/Yaeger.Polyworld.pdf" rel="noopener noreferrer" target="_blank">PolyWorld</a></strong>。Larry Yaeger 在 1994 年发表的版本里，让生物在平面上觅食。它从自己的位置看世界，看到的图像进入神经网络。它能转身、吃东西、交配、争斗，连神经活动都要消耗能量。每个亲代还会把自己剩余能量的一部分交给后代，分多少由可遗传的参数决定。这几条已经相当接近我们讨论过的身体、世界和家系。<a href="https://shinyverse.org/larryy/polyworld.html" rel="noopener noreferrer" target="_blank">作者项目页与出版记录</a></p>
+<p>从出生机制看，<a href="https://arxiv.org/html/2409.00853v1" rel="noopener noreferrer" target="_blank">JaxLife 的个体与繁殖设计</a>更像。这里有个很容易忽略的区别。它用循环网络的状态保留经历的影响，遇到同样的画面也可以做出不同选择，但一生中的网络权重保持固定。我们在第 39 轮关掉幼崽信号以后，仍能通过交换 <strong>32 个通向体力预测输出的权重</strong>，交换那一拍的决定。两种程序都可以表现出“记得以前”，保存变化的地方不同。</p>
+</section>
+<section id="c2"><h2><span>02</span>预测下一拍，能不能帮它活下去？</h2>
+<p>1994 年，<a href="https://journals.sagepub.com/doi/10.1177/105971239400300102" rel="noopener noreferrer" target="_blank">Nolfi、Parisi 和 Elman</a>把两个成绩分开记。一个个体在一生中练习的题目是“食物现在在这，我打算这么走，下一眼它会在哪里”。种群演化时，研究者用找食物的表现衡量适应度。研究者发现，在这个设置中，加入预测学习后，群体平均适应度的演化表现有所改善，峰值没有出现同样的提升。</p>
+<p>这和我们谈过的预测循环有一个非常具体的交点。<strong>世界走过下一拍，自然给出可核对的答案。</strong> 但能猜对和能用好分属两个环节。第 38 轮中，预测对方下一步去哪的网络只把成绩交给观察者。第 39 轮改变选路的路径经过了体力预测。把这两个网络混在一起，会把功劳记到没有参与决策的那一个上。</p>
+<p>也可以暂时把神经网络拿掉。<a href="https://www.brookings.edu/books/growing-artificial-societies/" rel="noopener noreferrer" target="_blank">Sugarscape</a> 的基础规则只让个体在视距内找糖，每步要扣代谢费，资源会再生。用<a href="https://www.jasss.org/12/1/6/appendixB/EpsteinAxtell1996.html" rel="noopener noreferrer" target="_blank">这类简单规则</a>作对照，便能问清楚哪些路径本来就会由地图和身体产生。<a href="https://lis2.epfl.ch/resources/documentation/EvolutionaryRobotics/er.php" rel="noopener noreferrer" target="_blank">EPFL 的 Khepera 实验</a>还把这个问题搬到了真实机器人上。模拟电池只够用约 20 秒，经过 240 代，出现了能在快没电时才返航的控制器。研究者给持续移动和远离障碍物计分，找到充电区能延长继续得分的时间。</p>
+</section>
+<section id="c3"><h2><span>03</span>吃紫球，究竟是在赌什么？</h2>
+<p><a href="https://stewartcalculus.com/data/BIOCALCULUS/BB/BB_Chapter4/E4.2.6/Caraco%20et%20al%201980.pdf" rel="noopener noreferrer" target="_blank">Caraco 等人的种子选择实验</a>把固定种子数和波动的种子数放在一起比较。1980 年那篇文章里，有两只鸟参加了前后两组实验。预计一天能量有盈余时，它们偏向稳定的选项。预计有亏空时，它们又偏向有波动的选项。参加两组实验的鸟只有这两只，不能把这个结果推广到所有动物。<a href="https://arxiv.org/pdf/1504.04986" rel="noopener noreferrer" target="_blank">Lim 等人后来的分析</a>给这个结论加了一条很重要的边界，预期储备离过夜生存门槛有多远，影响这条规律有多可靠。</p>
+<p><strong>如果繁殖也有一道体力门槛呢？</strong> <a href="https://www.sciencedirect.com/science/article/abs/pii/S0003347205803458" rel="noopener noreferrer" target="_blank">McNamara、Merad 和 Houston 在 1991 年</a>就问过。两种食物平均净收益一样，方差不同。他们比较两个模型。第一个容许达到体力门槛后繁殖，目标是让终身繁殖成功的期望最大。第二个没有繁殖，目标是尽量不死。两套模型给出了不同的预测。<a href="https://pubmed.ncbi.nlm.nih.gov/28839262/" rel="noopener noreferrer" target="_blank">Kolodny 和 Stern 在 2017 年的模拟</a>还发现，种群大小、繁殖办法、一生面对多少次选择，也会影响哪种策略留下来。</p>
+<p>这个问题恰好暴露了我们紫球的一个细节。按<a href="../../RESEARCH-39.md">第 39 轮规则</a>，紫球有 70% 的机会加 50，30% 的机会扣 26。平均原始收益为 0.7 × 50 − 0.3 × 26 = 27.2，比稳定球的 26 多 1.2。现在让两颗球离它一样近，体力上限为 100。表中的体力已经扣过走到那一格的费用，只算吃球本身带来的变化。</p>
+<table class="calcdata">
+<thead>
+<tr>
+<th aria-label="接触前体力" scope="col" style="text-align: right;" title="接触前体力">体力</th>
+<th aria-label="稳定球实际增加" scope="col" style="text-align: right;" title="稳定球实际增加">稳定球</th>
+<th aria-label="紫球赢时增加" scope="col" style="text-align: right;" title="紫球赢时增加">赢时加</th>
+<th aria-label="紫球输时减少" scope="col" style="text-align: right;" title="紫球输时减少">输时减</th>
+<th aria-label="紫球平均净增加" scope="col" style="text-align: right;" title="紫球平均净增加">紫球均值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-title="接触前体力" style="text-align: right;">40</td>
+<td data-title="稳定球实际增加" style="text-align: right;">26</td>
+<td data-title="紫球赢时增加" style="text-align: right;">50</td>
+<td data-title="紫球输时减少" style="text-align: right;">26</td>
+<td data-title="紫球平均净增加" style="text-align: right;">27.2</td>
+</tr>
+<tr>
+<td data-title="接触前体力" style="text-align: right;">60</td>
+<td data-title="稳定球实际增加" style="text-align: right;">26</td>
+<td data-title="紫球赢时增加" style="text-align: right;">40</td>
+<td data-title="紫球输时减少" style="text-align: right;">26</td>
+<td data-title="紫球平均净增加" style="text-align: right;">20.2</td>
+</tr>
+<tr>
+<td data-title="接触前体力" style="text-align: right;">80</td>
+<td data-title="稳定球实际增加" style="text-align: right;">20</td>
+<td data-title="紫球赢时增加" style="text-align: right;">20</td>
+<td data-title="紫球输时减少" style="text-align: right;">26</td>
+<td data-title="紫球平均净增加" style="text-align: right;">6.2</td>
+</tr>
+</tbody>
+</table>
+<div id="budget" class="widget" hidden>
+<div class="top"><label for="e">接触球之前的体力</label><output id="eval" for="e">80</output></div>
+<input id="e" min="27" max="100" value="80" type="range">
+<div class="scale"><span>27</span><span>100</span></div>
+<div class="row"><span>稳定球</span><div class="line"><i id="sbar"></i></div><output id="safe" for="e">+20</output></div>
+<div class="row risk"><span>紫球均值</span><div class="line"><i id="pbar"></i></div><output id="purple" for="e">+6.2</output></div>
+<p class="sm" id="why" aria-live="polite"></p>
+</div>
+<p>体力为 80 时，紫球赢了也只和稳定球打平，输了却要扣 26。即便小圆点对风险的态度丝毫未变，只要它逐渐摸清自己的容量，吃饱前后也应有理由选不同的球。<strong>一颗物理属性没有变化的球，对同一具身体已经变成了不同的选项。</strong></p>
+<p>这是按规则算的例子，没有另跑模拟，也不假设个体知道真实胜率。第 39 轮体力归零会进入恢复，和早期可能死亡的世界又隔了一层。若想单测对收益波动的偏好，需要在同一个身体状态下，同时配平路费、耗时和封顶以后的预期净收益。</p>
+</section>
+<section id="c4"><h2><span>04</span>小鸭子这个实验，前人做到了哪一步？</h2>
+<p><strong>先看幼崽。</strong> 1995 年的 <a href="https://pages.ucsd.edu/~rbelew/courses/cogs184_w10/readings/cecconi96.pdf" rel="noopener noreferrer" target="_blank">LEE 实验</a>让亲代在能量过线时分一半给后代。幼体仿佛坐在亲代肩上，双方接收同一幅环境输入。亲代的动作决定两者去哪，同时也给幼体当训练信号。每多带一只，亲代就要多付一份移动成本。</p>
+<p>研究者让成熟年龄也可以演化。允许模仿时，种群保留幼年期的时间更长。在那套稳定环境里，幼年期最后仍趋于消失。这个负面结果很有用。跟随的价值取决于还剩多少东西值得跟着学。我们目前给了幼崽同行时间，还没有像 LEE 那样明确让它模仿亲代的动作。</p>
+<p><a href="https://www.bayesian-intelligence.com/publications/An%20ALife%20Investigation%20on%20the%20Origins%20of%20Amorphic%20Parental%20Investments%20%28korb%2C%20mascaro%2C%20nicholson%29.pdf" rel="noopener noreferrer" target="_blank">Mascaro 等人在 2005 年</a>把问题放进 25×25 的棋盘。个体甚至能用遗传下来的决策树在吃、动、休息等动作间选择。他们让亲代与幼体离得越远，传递给幼体的资源就越少。在传递效率受距离影响的条件下，他们又改变了两类亲代的活动范围和频率。两者同样容易移动时，投入期没出现系统差别。让一类亲代更频繁地远行以后，移动较少的一方演化出了更长的投入期。</p>
+<p><strong>再看亲代。</strong> 这个方向最值得连起来读的是三次不同的比较。</p>
+<table class="matrix t2">
+<thead>
+<tr>
+<th scope="col">实验</th>
+<th scope="col">具体问法</th>
+<th scope="col">实际发现</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-title="实验"><a href="https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0036606" rel="noopener noreferrer" target="_blank">Nakayama 等，2012</a></td>
+<td data-title="具体问法">20 对三刺鱼在掩体和觅食处间来回。上次我先走，你没跟来，下一次我还会先走吗？</td>
+<td data-title="实际发现">较胆小的鱼上次没带动伙伴，下一次较少再发起。胆大的鱼没有检测到同样的变化。这里是连续行为的统计关系</td>
+</tr>
+<tr>
+<td data-title="实验"><a href="https://academic.oup.com/beheco/article/25/6/1395/2730674" rel="noopener noreferrer" target="_blank">Jolles 等，2014</a></td>
+<td data-title="具体问法">原来的伙伴换掉，先前的搭档还会影响我吗？</td>
+<td data-title="实际发现">相对大胆的鱼若此前遇到更大胆的搭档，换搭档后较少领头。跟随行为更多取决于眼前的伙伴</td>
+</tr>
+<tr>
+<td data-title="实验"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4778261/" rel="noopener noreferrer" target="_blank">Stein、Trapp 和 Bell，2016</a></td>
+<td data-title="具体问法">让一组雄鱼繁殖并育儿，另一组作对照。育儿结束一周后再看它们遇险后怎么进食和活动</td>
+<td data-title="实际发现">完成前后测的每组 10 条。两组恢复进食都加快。对照组活动量上升，育儿组没有检测到同样的上升。繁殖和育儿的作用没有单独拆开</td>
+</tr>
+</tbody>
+</table>
+<p>现在回头看第 39 轮会发现，亲代转出了 52 点体力，同时又看见了一个新东西。只扣体力就能让它更积极地找两种球。<a href="https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0043747" rel="noopener noreferrer" target="_blank">研究者对刺鱼单独喂饱其中一条</a>也能改变谁带头，甚至在部分组合里反转角色。要问同伴的影响，先把身体的变化对齐很重要。</p>
+<p>另有一条警告来自 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3086296/" rel="noopener noreferrer" target="_blank">Aktipis 和 Fernandez-Duque 的一维模拟</a>。在 201 格的线上，亲代释放资源，幼体朝资源增加的方向移动。在特定条件下，大量投入就能落到自己的后代身上，双方都无需识别亲缘。如果要说照料，至少要让路线对幼崽有可见的不同后果，并观察亲代是否据此改变选择。<a href="https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.1000615" rel="noopener noreferrer" target="_blank">Waibel 等人的机器人实验</a>给出了另一种更强的检验，明确改变帮助者要付的代价和受益者拿到的收益。</p>
+</section>
+<section id="c5"><h2><span>05</span>把幼崽换成昨天的录像</h2>
+<p>我最想借用的是 <a href="https://ezequieldipaolo.net/wp-content/uploads/2011/10/dipaolo_rohde_iizuka_2008.pdf" rel="noopener noreferrer" target="_blank">Di Paolo、Rohde 和 Iizuka 在 2008 年做的第二个模拟</a>。他们在一条线上放了两个可以感觉到彼此的人工动物，每个用 10 个节点的连续时间循环网络控制。先让双方实时互动，再把一方的运动录下来，让另一方和那段录像互动。前者能在时间稍有偏差时重新配合，录像没有办法等对方一下。</p>
+<p>实验给演化过程设置了区分两种情况的目标，两次测试之间也不保存记忆。它检验的是<strong>此刻有没有相互调节</strong>。2010 年，<a href="https://ezequieldipaolo.net/wp-content/uploads/2011/10/froese_dipaolo_2010.pdf" rel="noopener noreferrer" target="_blank">Froese 和 Di Paolo</a>在另一项更简化的交会任务里，甚至把控制器裁到三个节点再优化。他们根据外部行为推测出一套内部电路，检查真实电路时，发现原先的解释站不住脚。</p>
+<p>这恰好指出我们还缺什么。第 39 轮的幼崽在前 45 拍按规则跟随。即使换成一个会按同样规则移动的标记，只要喂给亲代的每一帧和其他反馈完全相同，固定随机序列的亲代也会得到同样的结果。<strong>它从来没有读到“这是我的孩子”这个变量。</strong></p>
+<table class="matrix t3">
+<thead>
+<tr>
+<th scope="col">从同一个出生时刻分开</th>
+<th scope="col">亲代能看见什么</th>
+<th scope="col">能回答的题目</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-title="从同一个出生时刻分开">甲　一直遮住幼崽</td>
+<td data-title="亲代能看见什么">仍转出 52 点，幼崽仍活动，只有这条视觉输入为空</td>
+<td data-title="能回答的题目">现有基线</td>
+</tr>
+<tr>
+<td data-title="从同一个出生时刻分开">乙　头 45 拍看见幼崽</td>
+<td data-title="亲代能看见什么">走一步，幼崽按规则跟一步。此后关掉信号</td>
+<td data-title="能回答的题目">乙与甲已测。多出这段视觉经历，后来会不会走得不同</td>
+</tr>
+<tr>
+<td data-title="从同一个出生时刻分开">丙　头 45 拍看见回放</td>
+<td data-title="亲代能看见什么">回放按录好的世界坐标走，不随这次亲代的动作调整。此后也关掉信号</td>
+<td data-title="能回答的题目">乙与丙待测。跟随关系本身会不会多留下一点影响</td>
+</tr>
+</tbody>
+</table>
+<p><strong>这个对照有个陷阱。</strong> 如果亲代完全照旧走，录像会一帧不差，看起来也会跟。可以在录制之后，给乙、丙施加完全相同的短暂停步，让它们有机会看到真跟随者会等，回放会错开。还要匹配出现时长、距离和可见程度，另设无扰动时两边必须重合的检查。随后拿走所有同伴信号，冻结各自学到的连接，把同一个亲代的两个版本放到相同的新岔路。让它们此时的体力、困意、位置、食物经验与随机数都一样，分别比较发起、停留、睡觉和选食物。这里仍只验证对动作依赖关系的敏感性。要测双向协调，幼崽也得有自己选择跟或不跟的机会。<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014544" rel="noopener noreferrer" target="_blank">Escobedo 等人 2026 年的实验</a>还提供了一种检验方法。他们从两条真鱼的互动中拟合规则，再让一条真鱼与按这些规则运动的虚拟鱼实时相遇，观察配合能否维持。</p>
+</section>
+<section id="c6"><h2><span>06</span>改过一次主意，和变成了怎样的个体</h2>
+<p><a href="../../research/39/REPEAT.md">第 39 轮独立复核</a>的<a href="../../research/39/results/repeat-summary.json">原始汇总</a>包括 32,768 张留出地图，其中 6,830 张触发出生。甲、乙都转出同样的体力，幼崽在两个世界中都继续活动。第 46 拍开始，两个亲代都收不到幼崽的视觉信号。跟到出生后第 350 拍为止。</p>
+<table class="matrix t4">
+<thead>
+<tr>
+<th scope="col">读数</th>
+<th scope="col">可以得出的判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-title="读数">255 对在前 45 拍已经分开，123 对在关掉信号后才第一次改选路线，其余 6,452 对没有分开</td>
+<td data-title="可以得出的判断">1.80% 的触发家庭出现延后改选。其中 106 对在那一拍就执行了不同动作，其余先改变路线计划</td>
+</tr>
+<tr>
+<td data-title="读数">123 对里，71 次改选牵涉睡眠，6 次牵涉紫球，没有一次是稳定球和紫球直接互换</td>
+<td data-title="可以得出的判断">早期输入的影响可以先落到作息和行动时机上。类别允许重叠</td>
+</tr>
+<tr>
+<td data-title="读数">123 对里有 76 对最后吃到的紫球数量不同，其中 72 对第一次改选时两边都没选紫球</td>
+<td data-title="可以得出的判断">事后仅统计吃了几颗，会把路径造成的变化混进偏好</td>
+</tr>
+<tr>
+<td data-title="读数">全部 6,830 对中，见过幼崽的一支有 134 个吃得更少，135 个更多。两种球都可达时，选紫球比例差 −0.005 个百分点，95% 配对区间 −0.022 至 +0.012</td>
+<td data-title="可以得出的判断">此程序在这些地图上没有显示出一致的冒险或保守方向</td>
+</tr>
+</tbody>
+</table>
+<p>最有启发的参照是<a href="https://debivort.org/pdf/Neuronal-control-of-locomotor-handedness.pdf" rel="noopener noreferrer" target="_blank">果蝇走 Y 形迷宫</a>。Buchanan 等人记录了超过 2.5 万只果蝇、1,600 万次转向。各品系朝右转的群体均值都与 50% 没有显著差异。可在其中一个品系里，23.5% 的个体朝右转的比例超过 70% 或低于 30%。研究者把一部分果蝇换到别的迷宫复测，第 1 天和第 28 天的转向偏好仍有相关，r = 0.57。</p>
+<p>这个实验让我们看到，<strong>平均左右各半，可能是每只都左右各半，也可能是一群偏左和一群偏右的个体碰巧抵消。</strong> 两种情况要靠把同一个体认回来、换地方再测才能分开。<a href="https://api.repository.cam.ac.uk/server/api/core/bitstreams/b57c2ddc-0afd-48c7-87a6-9d385fcdc8df/content" rel="noopener noreferrer" target="_blank">刺鱼的独处复测</a>还表明，此前怎样群居也会影响行为的可重复性。</p>
+<p>所以我会保留第 39 轮的结论，也会给它画一条边界。我们已定位到一段经历怎样改写后来的一次决定。6,830 个家庭是同一套初始权重在不同地图上的经历。要证明形成了稳定的个体差异，下一步可以把每份经历后的权重分别保存，在多张相同的新地图上反复测，比较同一份权重跨场景的一致性和不同权重之间的差别。</p>
+<p>至于那 71 次涉及睡眠的改选，值得保留。<a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0150596" rel="noopener noreferrer" target="_blank">Lone 等人 2016 年的果蝇实验</a>观察到，雄性果蝇成对相处至少三天，分开后白天睡得更多。小圆点这里只统计了一次选择是否涉及小睡。43 次转去睡，28 次从睡觉改选其他动作，没有由此测出这段时间里总共多睡了多久。两边能相互启发的是怎样安排相处期和复测期，生物机制仍是另一个问题。</p>
+</section>
+<section id="c7"><h2><span>07</span>怎么读这份调研</h2>
+<p>这里按机制挑选可直接对照的研究，检索词包括 animat、artificial life、risk-sensitive foraging、parental investment、perceptual crossing、social carryover 和 behavioural repeatability。资料里有数值模拟、数学模型、动物实验、实验室回顾和会议论文集。只读到摘要的条目已在索引注明。调研的范围不足以支持首创判断。</p>
+<p>想从早期工作读起，可以先看<a href="https://cse-robotics.engr.tamu.edu/dshell/cs689/papers/holland02first.pdf" rel="noopener noreferrer" target="_blank">机器龟的史料</a>、<a href="https://www.eskimo.com/~wilson/ps/animat.pdf" rel="noopener noreferrer" target="_blank">Wilson 的研究路线</a>与<a href="https://era.ed.ac.uk/items/f882b365-c98c-417f-b934-ecff1f710e29/full" rel="noopener noreferrer" target="_blank">Tyrrell 的动作选择问题</a>。要找一个更严格的模拟对照，可以看 <a href="https://arxiv.org/pdf/1112.4906" rel="noopener noreferrer" target="_blank">PolyWorld 的配对实验</a>，它保留所有出生和死亡的时间，只改变谁留下后代、谁死亡。完整题名、年份、核对位置、每项证据的边界与本地轮次都在<a href="../../research/40/sources.csv">来源索引</a>里。</p>
+<p>本轮整理既有数据和公开资料。没有重新训练，也没有运行上面提出的回放实验。</p>
+</section>
+<section id="refs"><h2>查阅文献与证据</h2><p class="sm">按发表时间排列，机器龟史料按回顾文章年份收录。展开可查原文位置、与小圆点的对应关系和证据边界。阅读本页无需联网，打开外部来源时会访问对应网站。</p>
+<div id="tools" hidden><div class="filters" role="group" aria-label="研究问题"><button data-tag="" aria-pressed="true">全部</button><button type="button" aria-pressed="false" data-tag="紫球与风险">紫球与风险 <span>4</span></button><button type="button" aria-pressed="false" data-tag="世界与行动">世界与行动 <span>7</span></button><button type="button" aria-pressed="false" data-tag="预测与学习">预测与学习 <span>3</span></button><button type="button" aria-pressed="false" data-tag="繁殖与跟随">繁殖与跟随 <span>5</span></button><button type="button" aria-pressed="false" data-tag="伙伴与回放">伙伴与回放 <span>7</span></button><button type="button" aria-pressed="false" data-tag="个体与后效">个体与后效 <span>4</span></button></div>
+<div class="tools"><input type="search" id="q" placeholder="查题名、作者、年份、关键词" aria-label="查文献"><span id="count" class="sm" aria-live="polite"></span><button id="clear">清空</button><button id="expand">展开所选</button></div></div>
+<p id="empty" hidden>没有匹配的记录，可清空筛选条件。</p>
+<details class="ref" data-topic="紫球与风险" id="paper-bird3">
+      <summary><b class="year">1980</b><span><span class="paper">An empirical demonstration of risk-sensitive foraging preferences</span><span class="sm">Thomas Caraco、Steven Martindale、Thomas S. Whittam　·　动物实验</span></span></summary>
+      <div class="rbody"><p><b>文献</b>比较固定与随机食物收益。两只跨条件重复测量的鸟（Junco phaeonotus）在预计能量盈余和亏空时显示相反偏好。</p><p><b>边界</b>小样本、特定物种。能量收支是面向一段时间的预期，不能简化成当前体力。</p>
+      <div class="sm">Animal Behaviour 28，第 826–827 页，表 III、IV 及前后文　·　Silin 25–27</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://stewartcalculus.com/data/BIOCALCULUS/BB/BB_Chapter4/E4.2.6/Caraco%20et%20al%201980.pdf">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="世界与行动" id="paper-true85">
+      <summary><b class="year">1985</b><span><span class="paper">Knowledge Growth in an Artificial Animal</span><span class="sm">Stewart W. Wilson　·　人工生命</span></span></summary>
+      <div class="rbody"><p><b>文献</b>人工动物起初不知道什么样的东西能吃。它学会接近食物，也会借别的物体绕到一时看不见的食物。</p><p><b>边界</b>采用学习分类器系统，不能把规则的演化等同于神经网络调权。</p>
+      <div class="sm">1985 年会议论文扫描件，另见作者 1987 年论文第 203 页的回顾　·　Silin 24</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://www.eskimo.com/~wilson/ps/KGAA.pdf">打开来源 <span aria-hidden="true">↗</span></a> · <a target="_blank" rel="noopener noreferrer" href="https://www.eskimo.com/~wilson/ps/csap.pdf">补充出处 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="世界与行动" id="paper-animbook">
+      <summary><b class="year">1991</b><span><span class="paper">From Animals to Animats</span><span class="sm">Jean-Arcady Meyer、Stewart W. Wilson 主编　·　研究脉络</span></span></summary>
+      <div class="rbody"><p><b>文献</b>这条路线把身体、环境、感知、学习、行动放在同一个可运行的人工动物里逐步研究。</p><p><b>边界</b>这是研究路线和会议入口，不计作一个额外的验证实验。</p>
+      <div class="sm">MIT Press 首届适应行为模拟会议论文集，另见 Wilson 的 The Animat Path to AI　·　Silin 24–27、36–39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://mitpress.mit.edu/9780262631389/from-animals-to-animats/">打开来源 <span aria-hidden="true">↗</span></a> · <a target="_blank" rel="noopener noreferrer" href="https://www.eskimo.com/~wilson/ps/animat.pdf">补充出处 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="紫球与风险" id="paper-jm1">
+      <summary><b class="year">1991</b><span><span class="paper">A model of risk-sensitive foraging for a reproducing animal</span><span class="sm">John M. McNamara、Salah Merad、Alasdair I. Houston　·　数学模型</span></span></summary>
+      <div class="rbody"><p><b>文献</b>食物有相同的平均净收益和不同的方差。体力达到阈值可繁殖。以终身繁殖成功为目标，与无繁殖且最小化死亡风险的模型得到不同预测。</p><p><b>边界</b>两种模型连目标一起改了。不能据此推断，看见幼崽这个刺激会让个体变得谨慎。</p>
+      <div class="sm">Animal Behaviour 41，期刊摘要　·　Silin 26、36、39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://www.sciencedirect.com/science/article/abs/pii/S0003347205803458">打开来源 <span aria-hidden="true">↗</span></a> · <a target="_blank" rel="noopener noreferrer" href="https://research-information.bris.ac.uk/en/publications/a-model-of-risk-sensitive-foraging-for-a-reproducing-animal/">补充出处 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="世界与行动" id="paper-tir">
+      <summary><b class="year">1993</b><span><span class="paper">Computational mechanisms for action selection</span><span class="sm">Toby Tyrrell　·　动作选择</span></span></summary>
+      <div class="rbody"><p><b>文献</b>让模拟动物在多种身体需要与外部危险之间分配行为，比较不同的动作选择机制。</p><p><b>边界</b>为何把某件事排第一，和能否预测后果，是两道可单独检验的题。</p>
+      <div class="sm">爱丁堡大学博士论文摘要　·　Silin 27、39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://era.ed.ac.uk/items/f882b365-c98c-417f-b934-ecff1f710e29/full">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="世界与行动" id="paper-polp">
+      <summary><b class="year">1994</b><span><span class="paper">Computational Genetics, Physiology, Metabolism, Neural Systems, Learning, Vision, and Behavior or PolyWorld: Life in a New Context</span><span class="sm">Larry Yaeger　·　人工生命</span></span></summary>
+      <div class="rbody"><p><b>文献</b>平面世界、从自己眼里看到的图像、神经活动耗能、生前学习、双亲向后代拨出剩余能量的一部分。</p><p><b>边界</b>双亲繁殖，遗传方式与我们的单亲扰动不同。没有单独检验被看见的幼崽怎样改变亲代。</p>
+      <div class="sm">原文的世界概述、生理基因和能量分配，作者项目页确认出版年份　·　Silin 24、27、36–39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://shinyverse.org/al4ai/papers/Yaeger.Polyworld.pdf">打开来源 <span aria-hidden="true">↗</span></a> · <a target="_blank" rel="noopener noreferrer" href="https://shinyverse.org/larryy/polyworld.html">补充出处 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="预测与学习" id="paper-n0">
+      <summary><b class="year">1994</b><span><span class="paper">Learning and Evolution in Neural Networks</span><span class="sm">Stefano Nolfi、Domenico Parisi、Jeffrey L. Elman　·　神经模拟</span></span></summary>
+      <div class="rbody"><p><b>文献</b>用当前食物位置和计划动作预测下一次感知到的食物位置。选择压力来自找食物。引入预测学习后，群体平均适应度改善，峰值没有同样的改善。</p><p><b>边界</b>下一步感知预测和高维潜在表征预测有差别。没有证据表明这里的每个个体都受益。</p>
+      <div class="sm">Adaptive Behavior 第 3 卷第 1 期，期刊摘要　·　Silin 24、27、38</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://journals.sagepub.com/doi/10.1177/105971239400300102">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="繁殖与跟随" id="paper-cec">
+      <summary><b class="year">1995</b><span><span class="paper">Maturation and the Evolution of Imitative Learning in Artificial Organisms</span><span class="sm">Federico Cecconi、Filippo Menczer、Richard K. Belew　·　人工生命</span></span></summary>
+      <div class="rbody"><p><b>文献</b>LEE 在超过能量门槛时复制并变异。亲代分出一半能量，携幼行动要另付成本。模拟中允许模仿学习，成熟时间较晚，稳定环境里优势随演化减弱。</p><p><b>边界</b>学习主要发生在幼体。成熟年龄可演化，问题方向和跟随经历怎样改变亲代有别。</p>
+      <div class="sm">UCSD 技术报告 CSE 506，图 1、图 6 及第 3–5 节。期刊版见 Adaptive Behavior 4(1), 29–50　·　Silin 36、37</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://pages.ucsd.edu/~rbelew/courses/cogs184_w10/readings/cecconi96.pdf">打开来源 <span aria-hidden="true">↗</span></a> · <a target="_blank" rel="noopener noreferrer" href="https://dblp.dagstuhl.de/db/journals/adb/adb4.html">补充出处 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="世界与行动" id="paper-frob2">
+      <summary><b class="year">1996</b><span><span class="paper">Evolution of Homing Navigation in a Real Mobile Robot</span><span class="sm">Dario Floreano、Francesco Mondada　·　实体机器人</span></span></summary>
+      <div class="rbody"><p><b>文献</b>Khepera 在真实场地中使用约 20 秒的模拟电池。240 代后出现了在电量快用尽时才返回补给区的控制器。</p><p><b>边界</b>这是跨代选择的例子。目标奖励持续移动和避免障碍，充电通过延长可活动时间而有利。</p>
+      <div class="sm">EPFL 研究组实验回顾，图 3。年份对应回顾所指的研究　·　Silin 24、27、36</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://lis2.epfl.ch/resources/documentation/EvolutionaryRobotics/er.php">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="世界与行动" id="paper-suga">
+      <summary><b class="year">1996</b><span><span class="paper">Growing Artificial Societies: Social Science from the Bottom Up</span><span class="sm">Joshua M. Epstein、Robert Axtell　·　多智能体模拟</span></span></summary>
+      <div class="rbody"><p><b>文献</b>不同视距、代谢率和初始位置的个体在可再生的糖资源格网上行动，局部规则带来群体现象。</p><p><b>边界</b>只引用基础移动与代谢规则。它可以用来排除环境分布造成的表象，无需先假设个体学会了什么。</p>
+      <div class="sm">出版方介绍及 JASSS 对 Sugarscape 基础模型的复核　·　Silin 24–26</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://www.brookings.edu/books/growing-artificial-societies/">打开来源 <span aria-hidden="true">↗</span></a> · <a target="_blank" rel="noopener noreferrer" href="https://www.jasss.org/12/1/6/appendixB/EpsteinAxtell1996.html">补充出处 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="世界与行动" id="paper-wald">
+      <summary><b class="year">2003</b><span><span class="paper">The first biologically inspired robots</span><span class="sm">Owen Holland　·　史料回顾</span></span></summary>
+      <div class="rbody"><p><b>文献</b>回看 1949 年的机器龟。简单感光与碰撞反馈产生了探索、找光、回充电窝等行为。</p><p><b>边界</b>原型是电路控制的机器人，无法把回窝行为视为在线学会的补给策略。</p>
+      <div class="sm">史料与早期照片，图 1　·　Silin 24、27</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://cse-robotics.engr.tamu.edu/dshell/cs689/papers/holland02first.pdf">打开来源 <span aria-hidden="true">↗</span></a> · <a target="_blank" rel="noopener noreferrer" href="https://spectrum.ieee.org/meet-roombas-ancestor-cybernetic-tortoise">补充出处 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="繁殖与跟随" id="paper-babe0">
+      <summary><b class="year">2005</b><span><span class="paper">An ALife Investigation on the Origins of Dimorphic Parental Investments</span><span class="sm">S. Mascaro、K. B. Korb、A. E. Nicholson　·　人工生命</span></span></summary>
+      <div class="rbody"><p><b>文献</b>在 25×25 棋盘里，个体用可遗传的决策树在进食、休息等动作间选择。一项对照使投入子代的效率随距离下降，移动较少的一方演化出更长的投入期。</p><p><b>边界</b>两类亲代的移动方式在该对照中由外部指定。投入期可以演化，不能据此认定个体理解了照料关系。</p>
+      <div class="sm">ACAL 2005，作者稿第 1.2、1.6 节，图 1.4　·　Silin 36–39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://www.bayesian-intelligence.com/publications/An%20ALife%20Investigation%20on%20the%20Origins%20of%20Amorphic%20Parental%20Investments%20%28korb%2C%20mascaro%2C%20nicholson%29.pdf">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="预测与学习" id="paper-learnfood">
+      <summary><b class="year">2006</b><span><span class="paper">The Exploration of Unknown Environments by Affective Agents</span><span class="sm">Luís Miguel Machado Lopes Macedo　·　探索模拟</span></span></summary>
+      <div class="rbody"><p><b>文献</b>把降低饥饿、获取信息、追逐意外分开计算，并比较不同策略在未知环境里的探索表现。</p><p><b>边界</b>动机是预先建模的。从某条轨迹不能直接推断好奇心自行出现。</p>
+      <div class="sm">科英布拉大学博士论文，英文摘要及探索策略实验　·　Silin 25</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://www.cisuc.uc.pt/download-file/13470/MS6EczRIvif99eYej3X7">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="预测与学习" id="paper-polorig">
+      <summary><b class="year">2008</b><span><span class="paper">Passive and Driven Trends in the Evolution of Complexity</span><span class="sm">Larry Yaeger、Virgil Griffith、Olaf Sporns　·　模拟对照</span></span></summary>
+      <div class="rbody"><p><b>文献</b>记录自然选择条件下全部出生、死亡的时刻，在另一世界按原时刻随机选择父母与死亡者，控制种群数量变化。</p><p><b>边界</b>可借用的是配对和切断特定联系的方法。原文测神经复杂性，配对单位是种群。</p>
+      <div class="sm">ALife XI 会议论文，第 3 页 Natural Selection vs. Random Drift。2011 年上传预印本　·　Silin 36、39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/1112.4906">打开来源 <span aria-hidden="true">↗</span></a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/1112.4906">补充出处 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="伙伴与回放" id="paper-perca">
+      <summary><b class="year">2008</b><span><span class="paper">Sensitivity to social contingency or stability of interaction? Modelling the dynamics of perceptual crossing</span><span class="sm">Ezequiel A. Di Paolo、Marieke Rohde、Hiroyuki Iizuka　·　进化机器人模拟</span></span></summary>
+      <div class="rbody"><p><b>文献</b>一组实验加入影子，另一组让 10 节点连续时间循环网络面对实时伙伴和轨迹回放。时间被微扰后，实时互调能维持的配合在回放里会散掉。</p><p><b>边界</b>第二组的演化目标明确区分实时与回放，测试间不保留记忆。没有直接测我们关心的事后效应。</p>
+      <div class="sm">New Ideas in Psychology 26，第 4、5 节，图 5，附录 A(c)　·　Silin 38、39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://ezequieldipaolo.net/wp-content/uploads/2011/10/dipaolo_rohde_iizuka_2008.pdf">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="伙伴与回放" id="paper-percb">
+      <summary><b class="year">2010</b><span><span class="paper">Modelling social interaction as perceptual crossing: an investigation into the dynamics of the interaction process</span><span class="sm">Tom Froese、Ezequiel A. Di Paolo　·　进化机器人模拟</span></span></summary>
+      <div class="rbody"><p><b>文献</b>在一维感知交会任务上，从四节点解裁剪到三节点，再优化。作者从外部行为推测的电路没有通过内部动力学检查。</p><p><b>边界</b>三节点对应另一项简化的交会任务。不能拿三节点去声称复现了带记忆的亲代、觅食或实时回放任务。</p>
+      <div class="sm">Connection Science 22，图 2 前后及对内部动力学的分析　·　Silin 38、39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://ezequieldipaolo.net/wp-content/uploads/2011/10/froese_dipaolo_2010.pdf">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="繁殖与跟随" id="paper-nofamily">
+      <summary><b class="year">2011</b><span><span class="paper">Parental investment without kin recognition: Simple conditional rules for parent-offspring behavior</span><span class="sm">C. Athena Aktipis、Eduardo Fernandez-Duque　·　多智能体模拟</span></span></summary>
+      <div class="rbody"><p><b>文献</b>201 格的一维环境。亲代释放可获益资源，幼体朝资源增加方向移动。低移动性、低聚集倾向和短期投入足以把大量资源送到自己的后代。</p><p><b>边界</b>明确写了给予和趋近规则，看似准确的照料可以在双方均不识别亲缘的情况下出现。</p>
+      <div class="sm">Behavioral Ecology and Sociobiology 65，2010 年在线，2011 年卷期。模型、图 1 及结果　·　Silin 37–39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3086296/">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="繁殖与跟随" id="paper-wai">
+      <summary><b class="year">2011</b><span><span class="paper">A Quantitative Test of Hamilton&#x27;s Rule for the Evolution of Altruism</span><span class="sm">Markus Waibel、Dario Floreano、Laurent Keller　·　进化机器人模拟</span></span></summary>
+      <div class="rbody"><p><b>文献</b>每组八台模拟机器人能独占或分享搬运收益。改变亲缘相关度和付出与受益之比，检验哪些条件下分享跨代保留。</p><p><b>边界</b>有显式分享选项与适应度分配。不能从相邻或同行直接推断帮助。</p>
+      <div class="sm">PLOS Biology，方法与图 1–3　·　Silin 36–39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.1000615">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="伙伴与回放" id="paper-leadnow">
+      <summary><b class="year">2012</b><span><span class="paper">Initiative, Personality and Leadership in Pairs of Foraging Fish</span><span class="sm">Shinnosuke Nakayama、Jennifer L. Harcourt、Rufus A. Johnstone、Andrea Manica　·　动物实验</span></span></summary>
+      <div class="rbody"><p><b>文献</b>较胆小的鱼发起外出却没有带动同伴后，下次较少再带头。胆大的鱼没有检测到同样的差别。</p><p><b>边界</b>同一搭档在场时，关联跨越相邻两次出发。跟随成功没有逐次随机指定。</p>
+      <div class="sm">PLOS ONE，20 对鱼的录像与连续时间模型，结果部分　·　Silin 38、39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0036606">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="伙伴与回放" id="paper-hung">
+      <summary><b class="year">2012</b><span><span class="paper">Temperament and Hunger Interact to Determine the Emergence of Leaders in Pairs of Foraging Fish</span><span class="sm">Shinnosuke Nakayama、Rufus A. Johnstone、Andrea Manica　·　动物实验</span></span></summary>
+      <div class="rbody"><p><b>文献</b>先给较大胆的一条鱼喂饱，另一条可能增加主动外出的次数。气质相近的一些组合出现了角色反转。</p><p><b>边界</b>饱腹程度能够重排互动关系，所以要独立设置只扣体力的条件。</p>
+      <div class="sm">PLOS ONE，单独喂饱一名成员的比较　·　Silin 27、37、39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0043747">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="伙伴与回放" id="paper-fish14">
+      <summary><b class="year">2014</b><span><span class="paper">The role of previous social experience on risk-taking and leadership in three-spined sticklebacks</span><span class="sm">Jolle W. Jolles 等　·　动物实验</span></span></summary>
+      <div class="rbody"><p><b>文献</b>让同一条鱼先后换两位搭档。相对大胆的鱼如果上次和更大胆的鱼配对，换新搭档后较少带头，露在掩体外的时间也较短。</p><p><b>边界</b>测试时仍有新同伴，测的是换伙伴后的迁移，不能据此推断独处表现。</p>
+      <div class="sm">Behavioral Ecology 25，作者摘要　·　Silin 39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://academic.oup.com/beheco/article/25/6/1395/2730674">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="紫球与风险" id="paper-limp">
+      <summary><b class="year">2015</b><span><span class="paper">On the origin of risk sensitivity: the energy budget rule revisited</span><span class="sm">Ik Soo Lim、Peter Wittek、John Parkinson　·　理论复核</span></span></summary>
+      <div class="rbody"><p><b>文献</b>指出当预期储备足够接近过夜生存门槛，传统能量预算规则的预测才更有力。</p><p><b>边界</b>用来质疑简单的饿就冒险解释。第 39 轮体力归零会恢复，不具备同样的死亡门槛。</p>
+      <div class="sm">Animal Behaviour 110，摘要、模型与讨论　·　Silin 26、27、39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/1504.04986">打开来源 <span aria-hidden="true">↗</span></a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/1504.04986">补充出处 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="个体与后效" id="paper-flyp">
+      <summary><b class="year">2015</b><span><span class="paper">Neuronal control of locomotor handedness in Drosophila</span><span class="sm">Sean M. Buchanan、Jamey S. Kain、Benjamin L. de Bivort　·　动物实验</span></span></summary>
+      <div class="rbody"><p><b>文献</b>超过 2.5 万只果蝇、1,600 万次转向。群体接近左右各半，同只果蝇换迷宫复测，第 1 天与第 28 天的转向偏好相关系数为 0.57。</p><p><b>边界</b>全研究规模不等于复测子样本量。稳定的个体偏好要靠重复测量判定，单次不同不足以成立。</p>
+      <div class="sm">PNAS，图 1、2 及结果部分　·　Silin 36、39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://debivort.org/pdf/Neuronal-control-of-locomotor-handedness.pdf">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="个体与后效" id="paper-father2">
+      <summary><b class="year">2016</b><span><span class="paper">Do reproduction and parenting influence personality traits? Insights from threespine stickleback</span><span class="sm">Laura R. Stein、Rebecca M. Trapp、Alison M. Bell　·　动物实验</span></span></summary>
+      <div class="rbody"><p><b>文献</b>完成前后测的育儿和对照雄鱼各 10 条。育儿结束一周后再测，两组行为随时间的变化方式有差异。两组恢复进食都加快，活动量主要在对照组增加。</p><p><b>边界</b>把繁殖和育儿放在一起，没单独操纵看见幼体。证据支持分指标看变化，无法概括成父亲变胆小。</p>
+      <div class="sm">Animal Behaviour 112，图 1、图 2、表 2　·　Silin 37、39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4778261/">打开来源 <span aria-hidden="true">↗</span></a> · <a target="_blank" rel="noopener noreferrer" href="https://alisonbelllab.web.illinois.edu/wp-content/uploads/2021/05/SteinEtAl2016_AnimBehav.pdf">补充出处 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="个体与后效" id="paper-soc2">
+      <summary><b class="year">2016</b><span><span class="paper">Recent social conditions affect boldness repeatability in individual sticklebacks</span><span class="sm">Jolle Wolter Jolles、Benjamin Aaron Taylor、Andrea Manica　·　动物实验</span></span></summary>
+      <div class="rbody"><p><b>文献</b>改变此前的群居和独居条件，随后单独测两次冒险行为。先前条件能改变个体表现的可重复性。</p><p><b>边界</b>组间平均值相近时，也值得检验同一个体在不同测量中的相对次序。</p>
+      <div class="sm">Animal Behaviour 112，剑桥大学开放全文　·　Silin 39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://api.repository.cam.ac.uk/server/api/core/bitstreams/b57c2ddc-0afd-48c7-87a6-9d385fcdc8df/content">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="个体与后效" id="paper-slp1">
+      <summary><b class="year">2016</b><span><span class="paper">Social Experience Is Sufficient to Modulate Sleep Need of Drosophila without Increasing Wakefulness</span><span class="sm">Shahnaz Rahman Lone、Sheetal Potdar、Manishi Srivastava、Vijay Kumar Sharma　·　动物实验</span></span></summary>
+      <div class="rbody"><p><b>文献</b>在该研究中，成对至少三天的雄性果蝇分开后比独处对照白天睡得更多。</p><p><b>边界</b>此处是生物睡眠。第 39 轮记录的是是否进入一个休息动作，涉及它的次数不等于累计睡眠量。</p>
+      <div class="sm">PLOS ONE，同性成对相处、分开后测睡眠　·　Silin 27、39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0150596">打开来源 <span aria-hidden="true">↗</span></a> · <a target="_blank" rel="noopener noreferrer" href="https://pubmed.ncbi.nlm.nih.gov/26938057/">补充出处 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="紫球与风险" id="paper-pop2">
+      <summary><b class="year">2017</b><span><span class="paper">Evolution of risk preference is determined by reproduction dynamics, life history, and population size</span><span class="sm">Oren Kolodny、Caitlin Stern　·　进化模拟</span></span></summary>
+      <div class="rbody"><p><b>文献</b>两种风险策略在种群中竞争。繁殖办法、每生决策次数、种群大小和收益分布都能改变选择结果。</p><p><b>边界</b>测哪种策略跨代占优势，与同一亲代在经历事件后改变选择分属两个时间尺度。</p>
+      <div class="sm">Scientific Reports 7，9364，作者摘要和图注　·　Silin 26、36</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://pubmed.ncbi.nlm.nih.gov/28839262/">打开来源 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="伙伴与回放" id="paper-roboA">
+      <summary><b class="year">2020</b><span><span class="paper">Group-level patterns emerge from individual speed as revealed by an extremely social robotic fish</span><span class="sm">Jolle W. Jolles 等　·　生物与机器人</span></span></summary>
+      <div class="rbody"><p><b>文献</b>把同一套实时跟随规则交给机器鱼。论文报告的 38 次结伴试验里，孔雀鱼有 30 次比自己的单独游动速度慢。两次结伴测试中，个体游速的可重复性为 0.70。</p><p><b>边界</b>先测独游再测结伴，38 是试验次数。跟随者在场时速度变化，不足以判定主动照顾或撤走之后的效应。</p>
+      <div class="sm">Biology Letters 16，20200436，方法、第 3 节与讨论　·　Silin 38、39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://www.mi.fu-berlin.de/inf/groups/ag-ki/publications/Group-level-patterns/Group-level-patterns.pdf">打开来源 <span aria-hidden="true">↗</span></a> · <a target="_blank" rel="noopener noreferrer" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7532714/">补充出处 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="繁殖与跟随" id="paper-jaxhtml">
+      <summary><b class="year">2024</b><span><span class="paper">JaxLife: An Open-Ended Agentic Simulator</span><span class="sm">Chris Lu、Michael Beukman、Michael Matthews、Jakob Foerster　·　人工生命</span></span></summary>
+      <div class="rbody"><p><b>文献</b>维持生命需能量，年龄上升使生存成本增加。繁殖有能量门槛，子代继承加扰动的权重。个体使用 LSTM。</p><p><b>边界</b>论文版本在一生中保持网络权重固定，状态会变。我们的亲代能在同一生里更新部分连接。</p>
+      <div class="sm">arXiv:2409.00853v1，Agents、Network Architecture、Reproduction　·　Silin 27、36、39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/html/2409.00853v1">打开来源 <span aria-hidden="true">↗</span></a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2409.00853">补充出处 <span aria-hidden="true">↗</span></a></p></div></details><details class="ref" data-topic="伙伴与回放" id="paper-repl3">
+      <summary><b class="year">2026</b><span><span class="paper">Closed-loop real-virtual interactions validate 3D model of social coordination in fish</span><span class="sm">Ramón Escobedo 等　·　生物与模拟</span></span></summary>
+      <div class="rbody"><p><b>文献</b>先由真鱼配对抽取吸引和对齐规则，再让真鱼与按这些规则实时行动的虚拟鱼同游，检查模型能否维持配合。</p><p><b>边界</b>目标是检验互动规则。这里没有用分离后的觅食倾向来测量同伴留下的影响。</p>
+      <div class="sm">PLOS Computational Biology 22，e1014544，摘要、作者总结及公开数据链接　·　Silin 38、39</div>
+      <p class="go"><a target="_blank" rel="noopener noreferrer" href="https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014544">打开来源 <span aria-hidden="true">↗</span></a></p></div></details></section></article></main>
+<footer><a href="#top">回到开头 ↑</a></footer>
+<script>
+const one=q=>document.querySelector(q), many=q=>Array.from(document.querySelectorAll(q));
+const slider=one('#e'), fmt=v=>(v>0?'+':'')+Number(v.toFixed(1));
+function gain(){
+ const e=Number(slider.value),safe=Math.min(26,100-e),win=Math.min(50,100-e),purple=.7*win-.3*26;
+ one('#eval').textContent=e;
+ one('#safe').textContent=fmt(safe);
+ one('#purple').textContent=fmt(purple);
+ function bar(id,v){const b=one(id);b.style.left=(8+Math.min(0,v))/36*100+'%';b.style.width=Math.abs(v)/36*100+'%'}
+ bar('#sbar',safe);bar('#pbar',purple);
+ one('#why').textContent='体力上限 100。紫球赢时能存下 '+win+' 点，输时扣 26 点。平均净增量为 0.7 × '+win+' − 0.3 × 26 = '+fmt(purple)+'。只做封顶算术，不含旅途与后续恢复。';
+}
+slider.addEventListener('input',gain);gain();one('#budget').hidden=false;
+const refs=many('.ref'), filters=many('[data-tag]'), q=one('#q'), expand=one('#expand');
+let tag='';
+function filter(){
+ const terms=q.value.trim().toLowerCase().split(/\s+/);
+ let n=0;
+ refs.forEach(d=>{d.hidden=(tag&&tag!==d.dataset.topic)||!terms.every(t=>(d.textContent+' '+d.dataset.topic).toLowerCase().includes(t)); if(!d.hidden)n++});
+ one('#count').textContent=n+' / '+refs.length+' 条';
+ one('#empty').hidden=n!==0;
+ expand.disabled=n===0;
+ filters.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tag===tag)));
+ refreshExpand()
+}
+function refreshExpand(){expand.textContent=refs.every(d=>d.hidden||d.open)?'收起所选':'展开所选'}
+filters.forEach(b=>b.addEventListener('click',()=>{tag=b.dataset.tag;filter()}));
+refs.forEach(d=>d.addEventListener('toggle',refreshExpand));
+expand.addEventListener('click',()=>{const val=refs.some(d=>!d.hidden&&!d.open);refs.forEach(d=>{if(!d.hidden)d.open=val});refreshExpand()});
+q.addEventListener('input',filter);
+one('#clear').addEventListener('click',()=>{q.value='';tag='';filter();q.focus()});
+filter();one('#tools').hidden=false;
+const jumps=many('aside a[href^="#"]');
+function spy(){let j=null;for(const a of jumps)if(one(a.hash).getBoundingClientRect().top<innerHeight*.26)j=a;for(const a of jumps)a.setAttribute('aria-current',String(a===j))}
+window.addEventListener('scroll',spy,{passive:true});spy();
+let printed=[];
+window.addEventListener('beforeprint',()=>{printed=refs.map(d=>[d.open,d.hidden]);refs.forEach(d=>{d.open=true;d.hidden=false})});
+window.addEventListener('afterprint',()=>{refs.forEach((d,i)=>{if(printed[i]){d.open=printed[i][0];d.hidden=printed[i][1]}})});
+</script></body></html>

@@ -1,0 +1,139 @@
+{
+  "main": {
+    "width": 1024,
+    "target": 0.0569775390625,
+    "near": 0.040078125,
+    "advantage": 0.0168994140625,
+    "reverse": 0.335,
+    "local_seeds": [
+      0.3,
+      0.3,
+      0.2375,
+      0.275,
+      0.3
+    ],
+    "both_seeds": [
+      0.1,
+      0.125,
+      0.05,
+      0.125,
+      0.15
+    ],
+    "local_ties": 2,
+    "choice_ties": 1,
+    "eight_cases": [],
+    "normal": {
+      "local": 0.2825,
+      "both": 0.11,
+      "both_accepted": 0.01,
+      "quartet": 0.01,
+      "eight": 0.0,
+      "reverse_both": 0.155
+    },
+    "swapped": {
+      "local": 0.2825,
+      "both": 0.055,
+      "both_accepted": 0.0,
+      "quartet": 0.0,
+      "eight": 0.0,
+      "reverse_both": 0.05
+    },
+    "first": {
+      "local": 0.28,
+      "both": 0.085,
+      "both_accepted": 0.005,
+      "quartet": 0.0,
+      "eight": 0.0,
+      "reverse_both": 0.095
+    },
+    "second": {
+      "local": 0.285,
+      "both": 0.08,
+      "both_accepted": 0.005,
+      "quartet": 0.0,
+      "eight": 0.0,
+      "reverse_both": 0.11
+    },
+    "collapsed": {
+      "local": 0.2825,
+      "both": 0.0825,
+      "both_accepted": 0.005,
+      "quartet": 0.0,
+      "eight": 0.0,
+      "reverse_both": 0.10250000000000001
+    }
+  },
+  "wide": {
+    "width": 1024,
+    "target": 0.0735546875,
+    "near": 0.032294921875,
+    "advantage": 0.041259765625,
+    "reverse": 0.585,
+    "local_seeds": [
+      0.625,
+      0.6,
+      0.55,
+      0.6,
+      0.65
+    ],
+    "both_seeds": [
+      0.225,
+      0.4,
+      0.3,
+      0.175,
+      0.3
+    ],
+    "local_ties": 3,
+    "choice_ties": 0,
+    "eight_cases": [
+      [
+        71,
+        6
+      ],
+      [
+        233,
+        6
+      ]
+    ],
+    "normal": {
+      "local": 0.605,
+      "both": 0.28,
+      "both_accepted": 0.08,
+      "quartet": 0.05,
+      "eight": 0.02,
+      "reverse_both": 0.34
+    },
+    "swapped": {
+      "local": 0.605,
+      "both": 0.045,
+      "both_accepted": 0.0,
+      "quartet": 0.0,
+      "eight": 0.0,
+      "reverse_both": 0.03
+    },
+    "first": {
+      "local": 0.59,
+      "both": 0.16,
+      "both_accepted": 0.05,
+      "quartet": 0.0,
+      "eight": 0.0,
+      "reverse_both": 0.155
+    },
+    "second": {
+      "local": 0.62,
+      "both": 0.165,
+      "both_accepted": 0.03,
+      "quartet": 0.0,
+      "eight": 0.0,
+      "reverse_both": 0.215
+    },
+    "collapsed": {
+      "local": 0.605,
+      "both": 0.1625,
+      "both_accepted": 0.04,
+      "quartet": 0.0,
+      "eight": 0.0,
+      "reverse_both": 0.185
+    }
+  }
+}

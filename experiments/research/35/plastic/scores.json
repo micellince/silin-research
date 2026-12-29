@@ -1,0 +1,3945 @@
+{
+  "max_margin_error": 2.1745774470005585e-07,
+  "max_batch_errors": [
+    [
+      0.0,
+      2.1583640701094975e-08,
+      3.3427759549287117e-07,
+      8.582377559740451e-07
+    ],
+    [
+      7.105427357601002e-14,
+      1.957126211094007e-08,
+      2.90720728934879e-07,
+      6.086543404837386e-07
+    ]
+  ],
+  "same": {
+    "0": {
+      "facts": {
+        "B_both": 0.87,
+        "B_both_accepted": 0.7491666666666666,
+        "B_changed": 0.0,
+        "C_diff_between_methods": 0.0
+      },
+      "cumulative": {
+        "fact_C_changed": 0.0,
+        "explicit": {
+          "initial": 55,
+          "original": 55,
+          "reversed": 0,
+          "retained": 55,
+          "converted": 0,
+          "neither": 0,
+          "newly_original": 0,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            9,
+            11,
+            14,
+            11,
+            10
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 55
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 13,
+          "converted": 0,
+          "neither": 0,
+          "newly_original": 0,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            2,
+            4,
+            2,
+            5,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 13
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.0,
+        "explicit": {
+          "initial": 55,
+          "original": 55,
+          "reversed": 0,
+          "retained": 55,
+          "converted": 0,
+          "neither": 0,
+          "newly_original": 0,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            9,
+            11,
+            14,
+            11,
+            10
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 55
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 13,
+          "converted": 0,
+          "neither": 0,
+          "newly_original": 0,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            2,
+            4,
+            2,
+            5,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 13
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 55,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 0
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 13,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 0
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "4": {
+      "facts": {
+        "B_both": 0.8533333333333334,
+        "B_both_accepted": 0.7325,
+        "B_changed": 0.0825,
+        "C_diff_between_methods": 0.0030533854166666665
+      },
+      "cumulative": {
+        "fact_C_changed": 0.14079915364583334,
+        "explicit": {
+          "initial": 55,
+          "original": 45,
+          "reversed": 0,
+          "retained": 23,
+          "converted": 0,
+          "neither": 32,
+          "newly_original": 22,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            5,
+            10,
+            5,
+            2
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 23
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 3,
+          "converted": 0,
+          "neither": 10,
+          "newly_original": 10,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            0,
+            2,
+            0,
+            1,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 3
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.14257161458333334,
+        "explicit": {
+          "initial": 55,
+          "original": 48,
+          "reversed": 0,
+          "retained": 25,
+          "converted": 0,
+          "neither": 30,
+          "newly_original": 23,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            6,
+            10,
+            6,
+            2
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 25
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 14,
+          "reversed": 0,
+          "retained": 3,
+          "converted": 0,
+          "neither": 10,
+          "newly_original": 11,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            0,
+            2,
+            0,
+            1,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 3
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 22,
+            "cumulative_only": 1,
+            "decay_only": 3,
+            "neither": 29
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 3,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 10
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "8": {
+      "facts": {
+        "B_both": 0.8491666666666666,
+        "B_both_accepted": 0.7333333333333333,
+        "B_changed": 0.08458333333333333,
+        "C_diff_between_methods": 0.005712890625
+      },
+      "cumulative": {
+        "fact_C_changed": 0.15328450520833334,
+        "explicit": {
+          "initial": 55,
+          "original": 48,
+          "reversed": 1,
+          "retained": 23,
+          "converted": 0,
+          "neither": 32,
+          "newly_original": 25,
+          "other_reversed": 1,
+          "retained_by_seed": [
+            1,
+            6,
+            9,
+            2,
+            5
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 14
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 19,
+          "reversed": 0,
+          "retained": 6,
+          "converted": 0,
+          "neither": 7,
+          "newly_original": 13,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            2,
+            0,
+            3,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 3
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.15596516927083331,
+        "explicit": {
+          "initial": 55,
+          "original": 46,
+          "reversed": 1,
+          "retained": 21,
+          "converted": 0,
+          "neither": 34,
+          "newly_original": 25,
+          "other_reversed": 1,
+          "retained_by_seed": [
+            1,
+            5,
+            9,
+            2,
+            4
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 13
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 19,
+          "reversed": 1,
+          "retained": 6,
+          "converted": 0,
+          "neither": 7,
+          "newly_original": 13,
+          "other_reversed": 1,
+          "retained_by_seed": [
+            1,
+            2,
+            0,
+            3,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 3
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 21,
+            "cumulative_only": 2,
+            "decay_only": 0,
+            "neither": 32
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 6,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 7
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "12": {
+      "facts": {
+        "B_both": 0.8475,
+        "B_both_accepted": 0.7241666666666666,
+        "B_changed": 0.09333333333333334,
+        "C_diff_between_methods": 0.009376627604166667
+      },
+      "cumulative": {
+        "fact_C_changed": 0.15222005208333333,
+        "explicit": {
+          "initial": 55,
+          "original": 55,
+          "reversed": 0,
+          "retained": 33,
+          "converted": 0,
+          "neither": 22,
+          "newly_original": 22,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            5,
+            9,
+            6,
+            4,
+            9
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 11
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 10,
+          "reversed": 0,
+          "retained": 2,
+          "converted": 0,
+          "neither": 11,
+          "newly_original": 8,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 1
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.156279296875,
+        "explicit": {
+          "initial": 55,
+          "original": 52,
+          "reversed": 0,
+          "retained": 31,
+          "converted": 0,
+          "neither": 24,
+          "newly_original": 21,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            5,
+            7,
+            6,
+            4,
+            9
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 8
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 15,
+          "reversed": 1,
+          "retained": 3,
+          "converted": 0,
+          "neither": 10,
+          "newly_original": 12,
+          "other_reversed": 1,
+          "retained_by_seed": [
+            0,
+            2,
+            0,
+            1,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 2
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 30,
+            "cumulative_only": 3,
+            "decay_only": 1,
+            "neither": 21
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 1,
+            "cumulative_only": 1,
+            "decay_only": 2,
+            "neither": 9
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "16": {
+      "facts": {
+        "B_both": 0.8441666666666666,
+        "B_both_accepted": 0.7325,
+        "B_changed": 0.08375,
+        "C_diff_between_methods": 0.011845703124999999
+      },
+      "cumulative": {
+        "fact_C_changed": 0.14834635416666667,
+        "explicit": {
+          "initial": 55,
+          "original": 57,
+          "reversed": 0,
+          "retained": 39,
+          "converted": 0,
+          "neither": 16,
+          "newly_original": 18,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            2,
+            10,
+            10,
+            10,
+            7
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 9
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 9,
+          "reversed": 2,
+          "retained": 4,
+          "converted": 0,
+          "neither": 9,
+          "newly_original": 5,
+          "other_reversed": 2,
+          "retained_by_seed": [
+            0,
+            1,
+            0,
+            3,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.15303710937499998,
+        "explicit": {
+          "initial": 55,
+          "original": 46,
+          "reversed": 0,
+          "retained": 30,
+          "converted": 0,
+          "neither": 25,
+          "newly_original": 16,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            8,
+            10,
+            5,
+            6
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 6
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 14,
+          "reversed": 2,
+          "retained": 6,
+          "converted": 0,
+          "neither": 7,
+          "newly_original": 8,
+          "other_reversed": 2,
+          "retained_by_seed": [
+            0,
+            2,
+            0,
+            4,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 2
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 28,
+            "cumulative_only": 11,
+            "decay_only": 2,
+            "neither": 14
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 4,
+            "cumulative_only": 0,
+            "decay_only": 2,
+            "neither": 7
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "24": {
+      "facts": {
+        "B_both": 0.8441666666666666,
+        "B_both_accepted": 0.7233333333333334,
+        "B_changed": 0.08791666666666667,
+        "C_diff_between_methods": 0.016936848958333334
+      },
+      "cumulative": {
+        "fact_C_changed": 0.14724609375,
+        "explicit": {
+          "initial": 55,
+          "original": 56,
+          "reversed": 0,
+          "retained": 36,
+          "converted": 0,
+          "neither": 19,
+          "newly_original": 20,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            5,
+            11,
+            9,
+            7,
+            4
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 9
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 11,
+          "reversed": 0,
+          "retained": 5,
+          "converted": 0,
+          "neither": 8,
+          "newly_original": 6,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            0,
+            1,
+            3,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.1528564453125,
+        "explicit": {
+          "initial": 55,
+          "original": 53,
+          "reversed": 0,
+          "retained": 32,
+          "converted": 0,
+          "neither": 23,
+          "newly_original": 21,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            5,
+            6,
+            10,
+            7,
+            4
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 5
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 10,
+          "reversed": 0,
+          "retained": 3,
+          "converted": 0,
+          "neither": 10,
+          "newly_original": 7,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 31,
+            "cumulative_only": 5,
+            "decay_only": 1,
+            "neither": 18
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 3,
+            "cumulative_only": 2,
+            "decay_only": 0,
+            "neither": 8
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "32": {
+      "facts": {
+        "B_both": 0.8475,
+        "B_both_accepted": 0.7225,
+        "B_changed": 0.0825,
+        "C_diff_between_methods": 0.021484375
+      },
+      "cumulative": {
+        "fact_C_changed": 0.11971028645833333,
+        "explicit": {
+          "initial": 55,
+          "original": 68,
+          "reversed": 0,
+          "retained": 40,
+          "converted": 0,
+          "neither": 15,
+          "newly_original": 28,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            7,
+            10,
+            7,
+            9,
+            7
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 9
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 8,
+          "reversed": 0,
+          "retained": 2,
+          "converted": 0,
+          "neither": 11,
+          "newly_original": 6,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.12615397135416667,
+        "explicit": {
+          "initial": 55,
+          "original": 60,
+          "reversed": 0,
+          "retained": 34,
+          "converted": 0,
+          "neither": 21,
+          "newly_original": 26,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            7,
+            7,
+            5,
+            10,
+            5
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 5
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 10,
+          "reversed": 2,
+          "retained": 2,
+          "converted": 0,
+          "neither": 11,
+          "newly_original": 8,
+          "other_reversed": 2,
+          "retained_by_seed": [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 31,
+            "cumulative_only": 9,
+            "decay_only": 3,
+            "neither": 12
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 1,
+            "cumulative_only": 1,
+            "decay_only": 1,
+            "neither": 10
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "48": {
+      "facts": {
+        "B_both": 0.85,
+        "B_both_accepted": 0.72,
+        "B_changed": 0.08291666666666667,
+        "C_diff_between_methods": 0.020136718749999998
+      },
+      "cumulative": {
+        "fact_C_changed": 0.14103352864583335,
+        "explicit": {
+          "initial": 55,
+          "original": 58,
+          "reversed": 0,
+          "retained": 39,
+          "converted": 0,
+          "neither": 16,
+          "newly_original": 19,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            2,
+            11,
+            8,
+            10,
+            8
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 9
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 16,
+          "reversed": 1,
+          "retained": 4,
+          "converted": 0,
+          "neither": 9,
+          "newly_original": 12,
+          "other_reversed": 1,
+          "retained_by_seed": [
+            0,
+            2,
+            0,
+            2,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.15059082031249998,
+        "explicit": {
+          "initial": 55,
+          "original": 48,
+          "reversed": 0,
+          "retained": 34,
+          "converted": 0,
+          "neither": 21,
+          "newly_original": 14,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            3,
+            9,
+            8,
+            7,
+            7
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 5
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 15,
+          "reversed": 0,
+          "retained": 5,
+          "converted": 0,
+          "neither": 8,
+          "newly_original": 10,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            0,
+            2,
+            0,
+            3,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 32,
+            "cumulative_only": 7,
+            "decay_only": 2,
+            "neither": 14
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 4,
+            "cumulative_only": 0,
+            "decay_only": 1,
+            "neither": 8
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "64": {
+      "facts": {
+        "B_both": 0.8491666666666666,
+        "B_both_accepted": 0.7258333333333333,
+        "B_changed": 0.08125,
+        "C_diff_between_methods": 0.031072591145833335
+      },
+      "cumulative": {
+        "fact_C_changed": 0.1243017578125,
+        "explicit": {
+          "initial": 55,
+          "original": 69,
+          "reversed": 0,
+          "retained": 41,
+          "converted": 0,
+          "neither": 14,
+          "newly_original": 28,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            8,
+            9,
+            7,
+            11,
+            6
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 9
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 11,
+          "reversed": 0,
+          "retained": 3,
+          "converted": 0,
+          "neither": 10,
+          "newly_original": 8,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.1363623046875,
+        "explicit": {
+          "initial": 55,
+          "original": 59,
+          "reversed": 0,
+          "retained": 33,
+          "converted": 0,
+          "neither": 22,
+          "newly_original": 26,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            7,
+            6,
+            5,
+            10,
+            5
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 5
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 19,
+          "reversed": 2,
+          "retained": 6,
+          "converted": 0,
+          "neither": 7,
+          "newly_original": 13,
+          "other_reversed": 2,
+          "retained_by_seed": [
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 33,
+            "cumulative_only": 8,
+            "decay_only": 0,
+            "neither": 14
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 3,
+            "cumulative_only": 0,
+            "decay_only": 3,
+            "neither": 7
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    }
+  },
+  "flip": {
+    "0": {
+      "facts": {
+        "B_both": 0.87,
+        "B_both_accepted": 0.7491666666666666,
+        "B_changed": 0.0,
+        "C_diff_between_methods": 0.0
+      },
+      "cumulative": {
+        "fact_C_changed": 0.0,
+        "explicit": {
+          "initial": 55,
+          "original": 55,
+          "reversed": 0,
+          "retained": 55,
+          "converted": 0,
+          "neither": 0,
+          "newly_original": 0,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            9,
+            11,
+            14,
+            11,
+            10
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 55
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 13,
+          "converted": 0,
+          "neither": 0,
+          "newly_original": 0,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            2,
+            4,
+            2,
+            5,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 13
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.0,
+        "explicit": {
+          "initial": 55,
+          "original": 55,
+          "reversed": 0,
+          "retained": 55,
+          "converted": 0,
+          "neither": 0,
+          "newly_original": 0,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            9,
+            11,
+            14,
+            11,
+            10
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 55
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 13,
+          "converted": 0,
+          "neither": 0,
+          "newly_original": 0,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            2,
+            4,
+            2,
+            5,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 13
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 55,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 0
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 13,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 0
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "4": {
+      "facts": {
+        "B_both": 0.8483333333333334,
+        "B_both_accepted": 0.7375,
+        "B_changed": 0.08666666666666667,
+        "C_diff_between_methods": 0.003173828125
+      },
+      "cumulative": {
+        "fact_C_changed": 0.14262858072916668,
+        "explicit": {
+          "initial": 55,
+          "original": 32,
+          "reversed": 0,
+          "retained": 17,
+          "converted": 0,
+          "neither": 38,
+          "newly_original": 15,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            2,
+            3,
+            6,
+            3,
+            3
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 17
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 3,
+          "converted": 0,
+          "neither": 10,
+          "newly_original": 10,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            0,
+            0,
+            2,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 3
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.14445638020833335,
+        "explicit": {
+          "initial": 55,
+          "original": 32,
+          "reversed": 0,
+          "retained": 18,
+          "converted": 0,
+          "neither": 37,
+          "newly_original": 14,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            2,
+            3,
+            6,
+            4,
+            3
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 18
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 16,
+          "reversed": 0,
+          "retained": 3,
+          "converted": 0,
+          "neither": 10,
+          "newly_original": 13,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            0,
+            0,
+            2,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 3
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 17,
+            "cumulative_only": 0,
+            "decay_only": 1,
+            "neither": 37
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 3,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 10
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "8": {
+      "facts": {
+        "B_both": 0.8533333333333334,
+        "B_both_accepted": 0.7366666666666667,
+        "B_changed": 0.08208333333333333,
+        "C_diff_between_methods": 0.0061279296875
+      },
+      "cumulative": {
+        "fact_C_changed": 0.15256184895833333,
+        "explicit": {
+          "initial": 55,
+          "original": 35,
+          "reversed": 0,
+          "retained": 22,
+          "converted": 0,
+          "neither": 33,
+          "newly_original": 13,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            3,
+            2,
+            9,
+            2,
+            6
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 12
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 7,
+          "reversed": 0,
+          "retained": 1,
+          "converted": 0,
+          "neither": 12,
+          "newly_original": 6,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 1
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.155888671875,
+        "explicit": {
+          "initial": 55,
+          "original": 33,
+          "reversed": 0,
+          "retained": 19,
+          "converted": 0,
+          "neither": 36,
+          "newly_original": 14,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            3,
+            2,
+            8,
+            2,
+            4
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 12
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 9,
+          "reversed": 0,
+          "retained": 1,
+          "converted": 0,
+          "neither": 12,
+          "newly_original": 8,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 1
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 19,
+            "cumulative_only": 3,
+            "decay_only": 0,
+            "neither": 33
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 1,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 12
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "12": {
+      "facts": {
+        "B_both": 0.8533333333333334,
+        "B_both_accepted": 0.7325,
+        "B_changed": 0.08291666666666667,
+        "C_diff_between_methods": 0.009977213541666667
+      },
+      "cumulative": {
+        "fact_C_changed": 0.1537060546875,
+        "explicit": {
+          "initial": 55,
+          "original": 16,
+          "reversed": 0,
+          "retained": 9,
+          "converted": 0,
+          "neither": 46,
+          "newly_original": 7,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            4,
+            0,
+            2,
+            2,
+            1
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 5
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 10,
+          "reversed": 2,
+          "retained": 2,
+          "converted": 1,
+          "neither": 10,
+          "newly_original": 8,
+          "other_reversed": 1,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.15842122395833333,
+        "explicit": {
+          "initial": 55,
+          "original": 17,
+          "reversed": 0,
+          "retained": 10,
+          "converted": 0,
+          "neither": 45,
+          "newly_original": 7,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            4,
+            1,
+            2,
+            2,
+            1
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 5
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 11,
+          "reversed": 3,
+          "retained": 2,
+          "converted": 1,
+          "neither": 10,
+          "newly_original": 9,
+          "other_reversed": 2,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 8,
+            "cumulative_only": 1,
+            "decay_only": 2,
+            "neither": 44
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 2,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 11
+          },
+          "converted": {
+            "both": 1,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 12
+          }
+        }
+      }
+    },
+    "16": {
+      "facts": {
+        "B_both": 0.8433333333333334,
+        "B_both_accepted": 0.7408333333333333,
+        "B_changed": 0.09291666666666666,
+        "C_diff_between_methods": 0.012021484374999999
+      },
+      "cumulative": {
+        "fact_C_changed": 0.15451171875,
+        "explicit": {
+          "initial": 55,
+          "original": 19,
+          "reversed": 1,
+          "retained": 12,
+          "converted": 0,
+          "neither": 43,
+          "newly_original": 7,
+          "other_reversed": 1,
+          "retained_by_seed": [
+            3,
+            0,
+            2,
+            4,
+            3
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 3
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 2,
+          "converted": 0,
+          "neither": 11,
+          "newly_original": 11,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.15988606770833333,
+        "explicit": {
+          "initial": 55,
+          "original": 10,
+          "reversed": 3,
+          "retained": 6,
+          "converted": 0,
+          "neither": 49,
+          "newly_original": 4,
+          "other_reversed": 3,
+          "retained_by_seed": [
+            1,
+            0,
+            1,
+            2,
+            2
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 3
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 1,
+          "retained": 2,
+          "converted": 0,
+          "neither": 11,
+          "newly_original": 11,
+          "other_reversed": 1,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 5,
+            "cumulative_only": 7,
+            "decay_only": 1,
+            "neither": 42
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 2,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 11
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "24": {
+      "facts": {
+        "B_both": 0.8575,
+        "B_both_accepted": 0.7341666666666666,
+        "B_changed": 0.0825,
+        "C_diff_between_methods": 0.019091796875
+      },
+      "cumulative": {
+        "fact_C_changed": 0.15035156249999998,
+        "explicit": {
+          "initial": 55,
+          "original": 7,
+          "reversed": 3,
+          "retained": 3,
+          "converted": 0,
+          "neither": 52,
+          "newly_original": 4,
+          "other_reversed": 3,
+          "retained_by_seed": [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 1
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 0,
+          "reversed": 5,
+          "retained": 0,
+          "converted": 2,
+          "neither": 11,
+          "newly_original": 0,
+          "other_reversed": 3,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.15785807291666668,
+        "explicit": {
+          "initial": 55,
+          "original": 1,
+          "reversed": 7,
+          "retained": 0,
+          "converted": 4,
+          "neither": 51,
+          "newly_original": 1,
+          "other_reversed": 3,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            3,
+            0,
+            1
+          ],
+          "continuous_original": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 0,
+          "reversed": 11,
+          "retained": 0,
+          "converted": 2,
+          "neither": 11,
+          "newly_original": 0,
+          "other_reversed": 9,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 0,
+            "cumulative_only": 3,
+            "decay_only": 0,
+            "neither": 52
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 4,
+            "neither": 51
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          },
+          "converted": {
+            "both": 2,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 11
+          }
+        }
+      }
+    },
+    "32": {
+      "facts": {
+        "B_both": 0.8483333333333334,
+        "B_both_accepted": 0.7116666666666667,
+        "B_changed": 0.0875,
+        "C_diff_between_methods": 0.025027669270833337
+      },
+      "cumulative": {
+        "fact_C_changed": 0.1479833984375,
+        "explicit": {
+          "initial": 55,
+          "original": 0,
+          "reversed": 0,
+          "retained": 0,
+          "converted": 0,
+          "neither": 55,
+          "newly_original": 0,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 0,
+          "reversed": 8,
+          "retained": 0,
+          "converted": 0,
+          "neither": 13,
+          "newly_original": 0,
+          "other_reversed": 8,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.1579052734375,
+        "explicit": {
+          "initial": 55,
+          "original": 0,
+          "reversed": 6,
+          "retained": 0,
+          "converted": 1,
+          "neither": 54,
+          "newly_original": 0,
+          "other_reversed": 5,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 0,
+          "reversed": 2,
+          "retained": 0,
+          "converted": 0,
+          "neither": 13,
+          "newly_original": 0,
+          "other_reversed": 2,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 1,
+            "neither": 54
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "48": {
+      "facts": {
+        "B_both": 0.845,
+        "B_both_accepted": 0.7233333333333334,
+        "B_changed": 0.09166666666666666,
+        "C_diff_between_methods": 0.022605794270833333
+      },
+      "cumulative": {
+        "fact_C_changed": 0.16125162760416667,
+        "explicit": {
+          "initial": 55,
+          "original": 1,
+          "reversed": 7,
+          "retained": 0,
+          "converted": 5,
+          "neither": 50,
+          "newly_original": 1,
+          "other_reversed": 2,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            3,
+            1,
+            0,
+            1
+          ],
+          "continuous_original": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 0,
+          "reversed": 4,
+          "retained": 0,
+          "converted": 2,
+          "neither": 11,
+          "newly_original": 0,
+          "other_reversed": 2,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.17310384114583333,
+        "explicit": {
+          "initial": 55,
+          "original": 0,
+          "reversed": 13,
+          "retained": 0,
+          "converted": 12,
+          "neither": 43,
+          "newly_original": 0,
+          "other_reversed": 1,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            1,
+            4,
+            3,
+            0,
+            4
+          ],
+          "continuous_original": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 2,
+          "reversed": 7,
+          "retained": 0,
+          "converted": 4,
+          "neither": 9,
+          "newly_original": 2,
+          "other_reversed": 3,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            2,
+            1,
+            1,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          },
+          "converted": {
+            "both": 4,
+            "cumulative_only": 1,
+            "decay_only": 8,
+            "neither": 42
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          },
+          "converted": {
+            "both": 1,
+            "cumulative_only": 1,
+            "decay_only": 3,
+            "neither": 8
+          }
+        }
+      }
+    },
+    "64": {
+      "facts": {
+        "B_both": 0.8475,
+        "B_both_accepted": 0.7241666666666666,
+        "B_changed": 0.09291666666666666,
+        "C_diff_between_methods": 0.0354052734375
+      },
+      "cumulative": {
+        "fact_C_changed": 0.16205403645833333,
+        "explicit": {
+          "initial": 55,
+          "original": 0,
+          "reversed": 17,
+          "retained": 0,
+          "converted": 11,
+          "neither": 44,
+          "newly_original": 0,
+          "other_reversed": 6,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            2,
+            0,
+            3,
+            5,
+            1
+          ],
+          "continuous_original": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 0,
+          "reversed": 4,
+          "retained": 0,
+          "converted": 0,
+          "neither": 13,
+          "newly_original": 0,
+          "other_reversed": 4,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.1771337890625,
+        "explicit": {
+          "initial": 55,
+          "original": 0,
+          "reversed": 49,
+          "retained": 0,
+          "converted": 33,
+          "neither": 22,
+          "newly_original": 0,
+          "other_reversed": 16,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            6,
+            7,
+            5,
+            10,
+            5
+          ],
+          "continuous_original": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 0,
+          "reversed": 16,
+          "retained": 0,
+          "converted": 3,
+          "neither": 10,
+          "newly_original": 0,
+          "other_reversed": 13,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            1,
+            0,
+            0,
+            2,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          },
+          "converted": {
+            "both": 9,
+            "cumulative_only": 2,
+            "decay_only": 24,
+            "neither": 20
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 3,
+            "neither": 10
+          }
+        }
+      }
+    }
+  },
+  "pulse": {
+    "0": {
+      "facts": {
+        "B_both": 0.87,
+        "B_both_accepted": 0.7491666666666666,
+        "B_changed": 0.0,
+        "C_diff_between_methods": 0.0
+      },
+      "cumulative": {
+        "fact_C_changed": 0.0,
+        "explicit": {
+          "initial": 55,
+          "original": 55,
+          "reversed": 0,
+          "retained": 55,
+          "converted": 0,
+          "neither": 0,
+          "newly_original": 0,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            9,
+            11,
+            14,
+            11,
+            10
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 55
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 13,
+          "converted": 0,
+          "neither": 0,
+          "newly_original": 0,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            2,
+            4,
+            2,
+            5,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 13
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.0,
+        "explicit": {
+          "initial": 55,
+          "original": 55,
+          "reversed": 0,
+          "retained": 55,
+          "converted": 0,
+          "neither": 0,
+          "newly_original": 0,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            9,
+            11,
+            14,
+            11,
+            10
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 55
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 13,
+          "converted": 0,
+          "neither": 0,
+          "newly_original": 0,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            2,
+            4,
+            2,
+            5,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 13
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 55,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 0
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 13,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 0
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "4": {
+      "facts": {
+        "B_both": 0.8483333333333334,
+        "B_both_accepted": 0.7375,
+        "B_changed": 0.08666666666666667,
+        "C_diff_between_methods": 0.003173828125
+      },
+      "cumulative": {
+        "fact_C_changed": 0.14262858072916668,
+        "explicit": {
+          "initial": 55,
+          "original": 32,
+          "reversed": 0,
+          "retained": 17,
+          "converted": 0,
+          "neither": 38,
+          "newly_original": 15,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            2,
+            3,
+            6,
+            3,
+            3
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 17
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 3,
+          "converted": 0,
+          "neither": 10,
+          "newly_original": 10,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            0,
+            0,
+            2,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 3
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.14445638020833335,
+        "explicit": {
+          "initial": 55,
+          "original": 32,
+          "reversed": 0,
+          "retained": 18,
+          "converted": 0,
+          "neither": 37,
+          "newly_original": 14,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            2,
+            3,
+            6,
+            4,
+            3
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 18
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 16,
+          "reversed": 0,
+          "retained": 3,
+          "converted": 0,
+          "neither": 10,
+          "newly_original": 13,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            0,
+            0,
+            2,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 3
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 17,
+            "cumulative_only": 0,
+            "decay_only": 1,
+            "neither": 37
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 3,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 10
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "8": {
+      "facts": {
+        "B_both": 0.8533333333333334,
+        "B_both_accepted": 0.7366666666666667,
+        "B_changed": 0.08208333333333333,
+        "C_diff_between_methods": 0.0061279296875
+      },
+      "cumulative": {
+        "fact_C_changed": 0.15256184895833333,
+        "explicit": {
+          "initial": 55,
+          "original": 35,
+          "reversed": 0,
+          "retained": 22,
+          "converted": 0,
+          "neither": 33,
+          "newly_original": 13,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            3,
+            2,
+            9,
+            2,
+            6
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 12
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 7,
+          "reversed": 0,
+          "retained": 1,
+          "converted": 0,
+          "neither": 12,
+          "newly_original": 6,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 1
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.155888671875,
+        "explicit": {
+          "initial": 55,
+          "original": 33,
+          "reversed": 0,
+          "retained": 19,
+          "converted": 0,
+          "neither": 36,
+          "newly_original": 14,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            3,
+            2,
+            8,
+            2,
+            4
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 12
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 9,
+          "reversed": 0,
+          "retained": 1,
+          "converted": 0,
+          "neither": 12,
+          "newly_original": 8,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 1
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 19,
+            "cumulative_only": 3,
+            "decay_only": 0,
+            "neither": 33
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 1,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 12
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "12": {
+      "facts": {
+        "B_both": 0.8441666666666666,
+        "B_both_accepted": 0.7258333333333333,
+        "B_changed": 0.09166666666666666,
+        "C_diff_between_methods": 0.009694010416666666
+      },
+      "cumulative": {
+        "fact_C_changed": 0.15638509114583335,
+        "explicit": {
+          "initial": 55,
+          "original": 31,
+          "reversed": 0,
+          "retained": 22,
+          "converted": 0,
+          "neither": 33,
+          "newly_original": 9,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            3,
+            4,
+            9,
+            0,
+            6
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 11
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 8,
+          "reversed": 0,
+          "retained": 1,
+          "converted": 0,
+          "neither": 12,
+          "newly_original": 7,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 1
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.16080891927083335,
+        "explicit": {
+          "initial": 55,
+          "original": 35,
+          "reversed": 0,
+          "retained": 22,
+          "converted": 0,
+          "neither": 33,
+          "newly_original": 13,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            4,
+            4,
+            8,
+            0,
+            6
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 9
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 6,
+          "reversed": 0,
+          "retained": 1,
+          "converted": 0,
+          "neither": 12,
+          "newly_original": 5,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 1
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 19,
+            "cumulative_only": 3,
+            "decay_only": 3,
+            "neither": 30
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 1,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 12
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "16": {
+      "facts": {
+        "B_both": 0.8475,
+        "B_both_accepted": 0.7316666666666667,
+        "B_changed": 0.08666666666666667,
+        "C_diff_between_methods": 0.0116748046875
+      },
+      "cumulative": {
+        "fact_C_changed": 0.15854329427083333,
+        "explicit": {
+          "initial": 55,
+          "original": 27,
+          "reversed": 0,
+          "retained": 18,
+          "converted": 0,
+          "neither": 37,
+          "newly_original": 9,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            3,
+            1,
+            8,
+            0,
+            6
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 9
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 5,
+          "reversed": 5,
+          "retained": 0,
+          "converted": 0,
+          "neither": 13,
+          "newly_original": 5,
+          "other_reversed": 5,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.16399739583333334,
+        "explicit": {
+          "initial": 55,
+          "original": 28,
+          "reversed": 0,
+          "retained": 18,
+          "converted": 0,
+          "neither": 37,
+          "newly_original": 10,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            3,
+            2,
+            7,
+            0,
+            6
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 7
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 7,
+          "reversed": 7,
+          "retained": 1,
+          "converted": 0,
+          "neither": 12,
+          "newly_original": 6,
+          "other_reversed": 7,
+          "retained_by_seed": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 17,
+            "cumulative_only": 1,
+            "decay_only": 1,
+            "neither": 36
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 1,
+            "neither": 12
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "24": {
+      "facts": {
+        "B_both": 0.8566666666666667,
+        "B_both_accepted": 0.7241666666666666,
+        "B_changed": 0.08708333333333333,
+        "C_diff_between_methods": 0.015651041666666667
+      },
+      "cumulative": {
+        "fact_C_changed": 0.16164713541666667,
+        "explicit": {
+          "initial": 55,
+          "original": 29,
+          "reversed": 0,
+          "retained": 19,
+          "converted": 0,
+          "neither": 36,
+          "newly_original": 10,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            5,
+            2,
+            6,
+            2,
+            4
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 7
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 2,
+          "converted": 0,
+          "neither": 11,
+          "newly_original": 11,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.16716796875,
+        "explicit": {
+          "initial": 55,
+          "original": 34,
+          "reversed": 0,
+          "retained": 20,
+          "converted": 0,
+          "neither": 35,
+          "newly_original": 14,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            5,
+            3,
+            5,
+            2,
+            5
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 4
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 14,
+          "reversed": 0,
+          "retained": 2,
+          "converted": 0,
+          "neither": 11,
+          "newly_original": 12,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 17,
+            "cumulative_only": 2,
+            "decay_only": 3,
+            "neither": 33
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 2,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 11
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "32": {
+      "facts": {
+        "B_both": 0.8591666666666666,
+        "B_both_accepted": 0.7308333333333333,
+        "B_changed": 0.08,
+        "C_diff_between_methods": 0.01900390625
+      },
+      "cumulative": {
+        "fact_C_changed": 0.1417529296875,
+        "explicit": {
+          "initial": 55,
+          "original": 38,
+          "reversed": 0,
+          "retained": 19,
+          "converted": 0,
+          "neither": 36,
+          "newly_original": 19,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            3,
+            2,
+            7,
+            2,
+            5
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 7
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 9,
+          "reversed": 2,
+          "retained": 0,
+          "converted": 0,
+          "neither": 13,
+          "newly_original": 9,
+          "other_reversed": 2,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.14702962239583334,
+        "explicit": {
+          "initial": 55,
+          "original": 30,
+          "reversed": 0,
+          "retained": 18,
+          "converted": 0,
+          "neither": 37,
+          "newly_original": 12,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            3,
+            0,
+            7,
+            3,
+            5
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 4
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 6,
+          "reversed": 4,
+          "retained": 0,
+          "converted": 0,
+          "neither": 13,
+          "newly_original": 6,
+          "other_reversed": 4,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 17,
+            "cumulative_only": 2,
+            "decay_only": 1,
+            "neither": 35
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "48": {
+      "facts": {
+        "B_both": 0.8475,
+        "B_both_accepted": 0.7241666666666666,
+        "B_changed": 0.08208333333333333,
+        "C_diff_between_methods": 0.020929361979166665
+      },
+      "cumulative": {
+        "fact_C_changed": 0.14728841145833332,
+        "explicit": {
+          "initial": 55,
+          "original": 36,
+          "reversed": 0,
+          "retained": 23,
+          "converted": 0,
+          "neither": 32,
+          "newly_original": 13,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            4,
+            6,
+            7,
+            0,
+            6
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 6
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 7,
+          "reversed": 0,
+          "retained": 3,
+          "converted": 0,
+          "neither": 10,
+          "newly_original": 4,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            0,
+            0,
+            2,
+            1,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.1534765625,
+        "explicit": {
+          "initial": 55,
+          "original": 40,
+          "reversed": 0,
+          "retained": 23,
+          "converted": 0,
+          "neither": 32,
+          "newly_original": 17,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            4,
+            6,
+            7,
+            0,
+            6
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 4
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 8,
+          "reversed": 1,
+          "retained": 0,
+          "converted": 0,
+          "neither": 13,
+          "newly_original": 8,
+          "other_reversed": 1,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 20,
+            "cumulative_only": 3,
+            "decay_only": 3,
+            "neither": 29
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 0,
+            "cumulative_only": 3,
+            "decay_only": 0,
+            "neither": 10
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    },
+    "64": {
+      "facts": {
+        "B_both": 0.8566666666666667,
+        "B_both_accepted": 0.73,
+        "B_changed": 0.07708333333333334,
+        "C_diff_between_methods": 0.02798665364583333
+      },
+      "cumulative": {
+        "fact_C_changed": 0.13525065104166667,
+        "explicit": {
+          "initial": 55,
+          "original": 51,
+          "reversed": 0,
+          "retained": 24,
+          "converted": 0,
+          "neither": 31,
+          "newly_original": 27,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            5,
+            5,
+            7,
+            2,
+            5
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 6
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 6,
+          "reversed": 0,
+          "retained": 0,
+          "converted": 0,
+          "neither": 13,
+          "newly_original": 6,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "decay32": {
+        "fact_C_changed": 0.14337076822916667,
+        "explicit": {
+          "initial": 55,
+          "original": 47,
+          "reversed": 0,
+          "retained": 29,
+          "converted": 0,
+          "neither": 26,
+          "newly_original": 18,
+          "other_reversed": 0,
+          "retained_by_seed": [
+            4,
+            3,
+            7,
+            10,
+            5
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 4
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 14,
+          "reversed": 1,
+          "retained": 2,
+          "converted": 0,
+          "neither": 11,
+          "newly_original": 12,
+          "other_reversed": 1,
+          "retained_by_seed": [
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "converted_by_seed": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "continuous_original": 0
+        }
+      },
+      "paired": {
+        "explicit": {
+          "retained": {
+            "both": 20,
+            "cumulative_only": 4,
+            "decay_only": 9,
+            "neither": 22
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 55
+          }
+        },
+        "implicit": {
+          "retained": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 2,
+            "neither": 11
+          },
+          "converted": {
+            "both": 0,
+            "cumulative_only": 0,
+            "decay_only": 0,
+            "neither": 13
+          }
+        }
+      }
+    }
+  },
+  "recovery": {
+    "explicit": {
+      "cumulative": {
+        "missing_at8": 33,
+        "restored_at64": 5,
+        "still_original_at_both": 19,
+        "same_only_at64": 19,
+        "pulse_only_at64": 2
+      },
+      "decay32": {
+        "missing_at8": 36,
+        "restored_at64": 12,
+        "still_original_at_both": 17,
+        "same_only_at64": 6,
+        "pulse_only_at64": 2
+      }
+    },
+    "implicit": {
+      "cumulative": {
+        "missing_at8": 12,
+        "restored_at64": 0,
+        "still_original_at_both": 0,
+        "same_only_at64": 3,
+        "pulse_only_at64": 0
+      },
+      "decay32": {
+        "missing_at8": 12,
+        "restored_at64": 2,
+        "still_original_at_both": 0,
+        "same_only_at64": 4,
+        "pulse_only_at64": 0
+      }
+    }
+  }
+}

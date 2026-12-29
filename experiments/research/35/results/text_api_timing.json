@@ -1,0 +1,28 @@
+{
+  "system": "Darwin",
+  "cpu": "arm64",
+  "torch": "2.6.0",
+  "threads": 1,
+  "questions": 40,
+  "catalog": 60,
+  "turn": 161,
+  "split": true,
+  "cue": true,
+  "prepare_once_ms": 80.12575,
+  "prepared_bytes": 61440,
+  "begin_only": {
+    "n": 240,
+    "p50_ms": 1.4342920000000001,
+    "p95_ms": 2.1722288499999993
+  },
+  "prepared": {
+    "n": 240,
+    "p50_ms": 2.0111255,
+    "p95_ms": 2.7511815499999996
+  },
+  "reencode": {
+    "n": 40,
+    "p50_ms": 83.1341245,
+    "p95_ms": 136.86970415
+  }
+}

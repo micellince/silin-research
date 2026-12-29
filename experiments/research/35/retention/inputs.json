@@ -1,0 +1,24 @@
+{
+  "files": {
+    "35/network35.py": "18097483f52978d2696e9bea4bc51399c6792c58e9f0535612fbd81a26172f88",
+    "35/route35.py": "c55775dcd02f655c9c2d7717359927b0759d40b8f3e0f558ca58aacf922c4b8a",
+    "35/overlap35.py": "bd20db30e4f35050d33735dc466ddcf9db89ad941858444e09448320420b2115",
+    "35/corpus35.py": "3c3bc8f45b7747452423d882a9c733bee22ebf922026f96bd5a4d8f0498a5e21",
+    "35/run35.py": "28ab1b9e5039ca4028e21ee373ea925d7949b3eebdf28ab0ed46c5581b003419",
+    "35/frozen.npz": "70e003b6b6e73e747f45ffbe7cb7a7171b0628910f76e41b206981a8b97ab77b",
+    "35/probes.tsv": "3c922dbdafe1cb80a66d7ae558188268c7210c053e478fb58f237797b3c2849d",
+    "35/unknown.tsv": "6ab6abef6ce53e8b3c9c9be1f21b0b427f20bbb71855aed6b1a25de00a180b3a",
+    "35/delay/delay.py": "f984180de847c49c819d58d79dca951905c0bb8e3cceb4123a018ded0780c5e5",
+    "35/long/run.py": "ab6040fc82895d0fc277cc9d414674ee01bc6c6e606bdb6f28c3b0b3bf5fe918",
+    "35/retention/PLAN.md": "0d09a80446b6d40cbf7277afd239184a2d13d18ae43ce8c9dc4cbe5948e0dec1",
+    "35/retention/fit.py": "80c146e3096374dd3d79bdbeb9da8bebbf0aa6274c468b2ea247526b17dfc294",
+    "34/material.json": "d9d2d765f9625928bda382ba41075462f4db0203a4b15029ab118267e92adfa2",
+    "30/results/projection.pt": "399563acfecbe9446bcf775fcea4ae9b825738cbabaf2aa20c01443304c63971",
+    "28/results/encoded.npz": "8189cffca5a55bb36167854c31852fd57d38f1cfef0e146686cd7418c872efca",
+    "28/results/environment.json": "feff59462c1f2474590ab5a4dbaf3a1a4a99fe1e7767f44b20e645263f7c2b61",
+    "28/corpus.json": "9029c6b16ca03c5239b2b03e3c29bb21e13389c1d21ef94c8a317fd030326e86"
+  },
+  "python": "3.12.13",
+  "torch": "2.6.0",
+  "numpy": "1.26.4"
+}

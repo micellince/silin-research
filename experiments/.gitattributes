@@ -3,3 +3,8 @@ research/** text eol=lf
 
 # 保留第 22 轮冻结源码的行尾空行，以便核验原始 SHA-256。
 research/22/*.py whitespace=-blank-at-eof
+
+# 原始数组、模型和轨迹不经过 Git 换行转换。
+research/**/*.pt binary -eol
+research/**/*.npz binary -eol
+research/**/*.gz binary -eol

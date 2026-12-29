@@ -1,0 +1,37 @@
+{
+  "histories": 60,
+  "smallest": 32,
+  "largest": 33,
+  "always_smaller_margin_count": 1920,
+  "max_abs_error": 1.3957809053000148e-07,
+  "smaller": {
+    "explicit": [
+      960,
+      960
+    ],
+    "implicit": [
+      960,
+      960
+    ],
+    "old_exact": [
+      1,
+      2400
+    ],
+    "old_near": [
+      18,
+      2400
+    ],
+    "old_casual": [
+      629,
+      2400
+    ],
+    "unknown_near": [
+      266,
+      1200
+    ],
+    "unknown_far": [
+      525,
+      1200
+    ]
+  }
+}

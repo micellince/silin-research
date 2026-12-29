@@ -1,0 +1,141 @@
+<div id="s36duel">
+  <style>
+    #s36duel{display:grid;gap:12px;color:var(--foreground);font-variant-numeric:tabular-nums}
+    #s36duel h3{padding-right:84px}
+    #s36duel .pair36{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    #s36duel .unit36{display:grid;gap:6px}
+    #s36duel .board36{width:100%;height:auto;aspect-ratio:25 / 17;display:block;border-radius:9px;background:color-mix(in srgb,var(--foreground) 4%,var(--background))}
+    #s36duel .read36{display:flex;gap:6px;flex-wrap:wrap;justify-content:space-between;align-items:baseline}
+    #s36duel .pip36{display:inline-block;width:.78em;height:.78em;margin-right:5px;background:currentColor;vertical-align:baseline;border-radius:50%}
+    #s36duel .track36{height:5px;background:color-mix(in srgb,var(--foreground) 10%,transparent);border-radius:3px;overflow:hidden}
+    #s36duel .track36 span{height:100%;display:block}
+    #s36duel .leg36{font-size:var(--font-size-sm,12px);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+    #s36duel .time36{display:grid;gap:4px}
+    #s36duel .num36{font-size:1.14em;font-weight:500}
+    #s36duel .sr36{font-size:.91em}
+    @media(max-width:420px){#s36duel .pair36{gap:6px}#s36duel .read36{gap:2px;font-size:.9em}#s36duel .num36{font-size:1em}#s36duel h3{font-size:1em}}
+  </style>
+  <h3 id="s36title">第 16 代 · 只换出生种子</h3>
+  <div class="viz-controls">
+    <label class="form-label">家系与新地图<select id="s36case" class="form-select"></select></label>
+  </div>
+  <div class="pair36">
+    <div class="unit36">
+      <div class="read36"><span><i class="pip36" style="color:var(--viz-series-1)"></i><span id="s36l0">种子 A</span></span><span class="num36" id="s36e0"></span></div>
+      <div class="track36"><span id="s36bar0" style="background:var(--viz-series-1)"></span></div>
+      <canvas class="board36" id="s36a" role="img" aria-label="初始网络的位置和最近足迹"></canvas>
+      <div class="read36 sr36"><span id="s36m0"></span><span id="s36k0"></span></div>
+    </div>
+    <div class="unit36">
+      <div class="read36"><span><i class="pip36" style="color:var(--viz-series-2)"></i><span id="s36l1">种子 B</span></span><span class="num36" id="s36e1"></span></div>
+      <div class="track36"><span id="s36bar1" style="background:var(--viz-series-2)"></span></div>
+      <canvas class="board36" id="s36b" role="img" aria-label="第十六代的位置和最近足迹"></canvas>
+      <div class="read36 sr36"><span id="s36m1"></span><span id="s36k1"></span></div>
+    </div>
+  </div>
+  <div class="leg36">
+    <span><b style="color:var(--green)">●</b> 食物 +26</span><span>○ 空球</span><span><b style="color:var(--purple)">◆</b> 紫球 +50 / −26</span><span>全图视角</span>
+  </div>
+  <div class="time36">
+    <div class="read36"><label for="s36time" id="s36clock"></label><span id="s36fork" class="text-small"></span></div>
+    <input id="s36time" type="range" class="form-range" min="0" max="1000" step="1" value="0">
+  </div>
+  <div class="viz-controls">
+    <button type="button" id="s36play" class="btn btn-primary">播放</button>
+    <button type="button" id="s36first" class="btn">首次分开</button>
+    <button type="button" id="s36end" class="btn">看结局</button>
+    <button type="button" id="s36again" class="btn btn-ghost">回起点</button>
+  </div>
+  <div id="s36foot" class="text-small" aria-live="polite"></div>
+  <script type="application/json" id="s36data">__CASES__</script>
+  <script>
+  (()=>{
+    const root=document.getElementById('s36duel')
+    const get=id=>root.querySelector('#s36'+id)
+    const series=JSON.parse(get('data').textContent)
+    const positions=['东','南','西','北'],actions={'-':'出发',F:'前进',L:'左转',R:'右转',S:'停留',Z:'小睡',X:'恢复中'}
+    let pack,now=0,running=0,then=0
+    function item(value,label){const el=document.createElement('option');el.value=value;el.textContent=label;get('case').append(el)}
+    series.forEach((a,i)=>item(i,a.label))
+    const swatch=document.createElement('span')
+    swatch.hidden=true;root.append(swatch)
+    function col(key){swatch.style.color='var(--'+key+')';return getComputedStyle(swatch).color}
+    const paint=(id,who)=>{
+      const frames=pack.frames[who],f=frames[now],canvas=get(id)
+      const dpr=Math.min(3,window.devicePixelRatio||1),width=canvas.getBoundingClientRect().width
+      if(!width)return
+      if(canvas.width!==Math.round(width*dpr)){canvas.width=Math.round(width*dpr);canvas.height=Math.round(width*dpr*17/25)}
+      const c=canvas.getContext('2d'),tone=col('viz-series-'+(who+1))
+      c.setTransform(canvas.width/25,0,0,canvas.height/17,0,0)
+      c.clearRect(0,0,25,17)
+      const point=p=>[p%25+.5,Math.floor(p/25)+.5]
+      function disc(x,y,r){c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill()}
+      c.fillStyle=col('foreground');c.globalAlpha=.22
+      for(const p of pack.walls)c.fillRect(p%25,Math.floor(p/25),1,1)
+      c.globalAlpha=1
+      const empty=new Set()
+      for(let i=Math.max(1,now-89);i<=now;i++)if(frames[i][5])empty.add(frames[i][0])
+      for(const [p,k] of pack.items){
+        if((k===3&&now<60)||empty.has(p))continue
+        const [x,y]=point(p)
+        if(k===pack.good){c.fillStyle=col('green');disc(x,y,.29)}
+        else if(k===3){c.fillStyle=col('purple');c.beginPath();c.moveTo(x,y-.36);c.lineTo(x+.34,y);c.lineTo(x,y+.36);c.lineTo(x-.34,y);c.fill()}
+        else{c.strokeStyle=col('muted-foreground');c.lineWidth=.105;c.beginPath();c.arc(x,y,.225,0,2*Math.PI);c.stroke()}
+      }
+      c.strokeStyle=tone;c.lineWidth=.19;c.lineCap='round'
+      for(let i=Math.max(now-55,1);i<=now;i++){
+        c.globalAlpha=.12+.73*(1-(now-i)/56);c.beginPath();c.moveTo(...point(frames[i-1][0]));c.lineTo(...point(frames[i][0]));c.stroke()
+      }
+      c.globalAlpha=1
+      const [x,y]=point(f[0]);c.translate(x,y);c.rotate(f[1]*Math.PI/2)
+      c.fillStyle=col('background');disc(0,0,.60)
+      c.fillStyle=tone;disc(0,0,.47)
+      c.beginPath();c.moveTo(.48,-.24);c.lineTo(.9,0);c.lineTo(.48,.24);c.fill()
+      get('e'+who).textContent='体力 '+f[2].toFixed(1)
+      get('bar'+who).style.width=f[2]+'%'
+      get('m'+who).textContent=f[5]?(f[5]===3?'紫球':f[6]?'食物':'空球')+' '+(f[6]>0?'+':'')+f[6]:actions[f[4]]+' · '+positions[f[1]]
+      get('k'+who).textContent=now===1000?(pack.pass[who]?'达到 26':'未达 26'):'睡压 '+Math.round(f[3])
+      canvas.setAttribute('aria-label',get('l'+who).textContent+'，第 '+now+' 拍，第 '+(f[0]%25+1)+' 列第 '+(Math.floor(f[0]/25)+1)+' 行，'+get('m'+who).textContent)
+    }
+    function draw(){
+      get('title').textContent=pack.twin?'第 16 代 · 只换出生种子':'祖先与第 16 代 · 同场复测'
+      get('l0').textContent=pack.twin?'种子 A':'初始网络'
+      get('l1').textContent=pack.twin?'种子 B':'第 16 代'
+      paint('a',0);paint('b',1)
+      get('clock').textContent='第 '+now+' / 1,000 拍'
+      get('time').value=String(now)
+      get('fork').textContent=pack.first<0?'行动始终一致':'首次不同动作 · 第 '+pack.first+' 拍'
+      get('first').disabled=pack.first<0
+      get('foot').textContent='起始体力同为 72 · 空白记忆 · 权重冻结 · 紫球胜率 '+pack.odds+'%'
+    }
+    function remember(){
+      if(window.openai&&window.openai.setWidgetState)window.openai.setWidgetState({modelContent:{family:pack.id,twin:!!pack.twin,map:pack.map,tick:now},privateContent:null}).catch(()=>{})
+    }
+    function pause(){if(running)cancelAnimationFrame(running);running=0;get('play').textContent='播放'}
+    function jump(t){pause();now=Math.min(1000,Math.max(0,t));draw();remember()}
+    function move(ts){
+      if(!then)then=ts
+      if(ts-then>32){now=Math.min(1000,now+Math.min(6,Math.floor((ts-then)/20)));then=ts;draw()}
+      if(now>=1000){pause();remember()}else running=requestAnimationFrame(move)
+    }
+    function restore(s){
+      pause()
+      const data=s?.modelContent||s||{}, i=series.findIndex(a=>a.map===data.map&&a.id===data.family&&!!a.twin===!!data.twin)
+      get('case').value=String(Math.max(i,0));pack=series[Math.max(i,0)]
+      now=i>=0&&Number.isInteger(data.tick)&&data.tick>=0&&data.tick<=1000?data.tick:pack.open;draw()
+    }
+    get('time').oninput=()=>{pause();now=get('time').valueAsNumber;draw()}
+    get('time').onchange=remember
+    get('case').onchange=()=>{pack=series[Number(get('case').value)];jump(pack.open)}
+    get('play').onclick=()=>{if(running){pause();remember();return}if(now>=1000)now=0;then=0;get('play').textContent='暂停';running=requestAnimationFrame(move)}
+    get('first').onclick=()=>jump(pack.first)
+    get('end').onclick=()=>jump(1000)
+    get('again').onclick=()=>jump(0)
+    /*EXPAND*/
+    restore(window.openai?.widgetState)
+    window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState)restore(e.detail.globals.widgetState)})
+    new ResizeObserver(draw).observe(root)
+    matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw)
+  })()
+  </script>
+</div>

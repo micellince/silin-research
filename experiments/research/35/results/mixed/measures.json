@@ -1,0 +1,6650 @@
+{
+  "delta_pair": {
+    "reset_base": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.19437255859375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.19363525390625
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_cue_near": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.2000146484375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.19970458984375
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_cue_casual": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.21110595703125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.211025390625
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_q_near": {
+      "stable": {
+        "four": 0.97,
+        "eight": 0.94,
+        "gated": 0.965,
+        "flip": 0.0,
+        "single": 0.9775,
+        "B": 0.0,
+        "A": 0.19434814453125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.193173828125
+      },
+      "balanced": 0.485,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_q_casual": {
+      "stable": {
+        "four": 0.825,
+        "eight": 0.71,
+        "gated": 0.775,
+        "flip": 0.0,
+        "single": 0.8475,
+        "B": 0.0,
+        "A": 0.1953076171875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.44,
+        "B": 0.0,
+        "A": 0.1951904296875
+      },
+      "balanced": 0.4125,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_after": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.1376953125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.13761474609375
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_cold": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_end": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.16571044921875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.16535400390625
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_base": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.19437255859375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.19363525390625
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_cue_near": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.2000146484375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.19970458984375
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_cue_casual": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.21110595703125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.211025390625
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_q_near": {
+      "stable": {
+        "four": 0.97,
+        "eight": 0.94,
+        "gated": 0.965,
+        "flip": 0.0,
+        "single": 0.9775,
+        "B": 0.0,
+        "A": 0.19434814453125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.193173828125
+      },
+      "balanced": 0.485,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_q_casual": {
+      "stable": {
+        "four": 0.825,
+        "eight": 0.71,
+        "gated": 0.775,
+        "flip": 0.0,
+        "single": 0.8475,
+        "B": 0.0,
+        "A": 0.1953076171875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.44,
+        "B": 0.0,
+        "A": 0.1951904296875
+      },
+      "balanced": 0.4125,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_after": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.1376953125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.13761474609375
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_cold": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_end": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.11967529296875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.1200341796875
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_base": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.194306640625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.1935595703125
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_cue_near": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.1999853515625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.19981689453125
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_cue_casual": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.2110009765625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.211142578125
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_q_near": {
+      "stable": {
+        "four": 0.965,
+        "eight": 0.93,
+        "gated": 0.965,
+        "flip": 0.0,
+        "single": 0.9775,
+        "B": 0.0,
+        "A": 0.19429931640625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.19318115234375
+      },
+      "balanced": 0.4825,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_q_casual": {
+      "stable": {
+        "four": 0.825,
+        "eight": 0.72,
+        "gated": 0.76,
+        "flip": 0.0,
+        "single": 0.8525,
+        "B": 0.0,
+        "A": 0.19502197265625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.43625,
+        "B": 0.0,
+        "A": 0.1956201171875
+      },
+      "balanced": 0.4125,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_after": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.1377587890625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.13756591796875
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_cold": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_end": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.0,
+        "A": 0.16283935546875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.161669921875
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    }
+  },
+  "delta_dual": {
+    "reset_base": {
+      "stable": {
+        "four": 0.98,
+        "eight": 0.96,
+        "gated": 0.975,
+        "flip": 0.005,
+        "single": 0.9925,
+        "B": 0.018037109375,
+        "A": 0.2225341796875
+      },
+      "switch": {
+        "four": 0.005,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.05,
+        "single": 0.5175,
+        "B": 0.039345703125,
+        "A": 0.23891845703125
+      },
+      "balanced": 0.4925,
+      "floor": 0.005,
+      "both_pairs": 0.0
+    },
+    "reset_cue_near": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.98,
+        "flip": 0.0,
+        "single": 0.995,
+        "B": 0.016455078125,
+        "A": 0.22668212890625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.03,
+        "single": 0.51,
+        "B": 0.02716796875,
+        "A": 0.2373876953125
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.018505859375,
+        "A": 0.23995849609375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.025,
+        "single": 0.5,
+        "B": 0.03080078125,
+        "A": 0.2516162109375
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_q_near": {
+      "stable": {
+        "four": 0.96,
+        "eight": 0.92,
+        "gated": 0.95,
+        "flip": 0.015,
+        "single": 0.9725,
+        "B": 0.057900390625,
+        "A": 0.25676025390625
+      },
+      "switch": {
+        "four": 0.02,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.04,
+        "single": 0.5175,
+        "B": 0.070126953125,
+        "A": 0.26172607421875
+      },
+      "balanced": 0.49,
+      "floor": 0.02,
+      "both_pairs": 0.0
+    },
+    "reset_q_casual": {
+      "stable": {
+        "four": 0.815,
+        "eight": 0.71,
+        "gated": 0.69,
+        "flip": 0.06,
+        "single": 0.85625,
+        "B": 0.127333984375,
+        "A": 0.293779296875
+      },
+      "switch": {
+        "four": 0.03,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.095,
+        "single": 0.4575,
+        "B": 0.1370703125,
+        "A": 0.2981640625
+      },
+      "balanced": 0.4225,
+      "floor": 0.03,
+      "both_pairs": 0.0
+    },
+    "reset_after": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.005,
+        "single": 0.9975,
+        "B": 0.009072265625,
+        "A": 0.1599755859375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.015,
+        "single": 0.505,
+        "B": 0.01720703125,
+        "A": 0.17170654296875
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.99,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_end": {
+      "stable": {
+        "four": 0.985,
+        "eight": 0.97,
+        "gated": 0.975,
+        "flip": 0.0025,
+        "single": 0.99375,
+        "B": 0.014375,
+        "A": 0.18739990234375
+      },
+      "switch": {
+        "four": 0.005,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0325,
+        "single": 0.50875,
+        "B": 0.030068359375,
+        "A": 0.20027099609375
+      },
+      "balanced": 0.495,
+      "floor": 0.005,
+      "both_pairs": 0.0
+    },
+    "continuous_base": {
+      "stable": {
+        "four": 0.985,
+        "eight": 0.97,
+        "gated": 0.98,
+        "flip": 0.0075,
+        "single": 0.99625,
+        "B": 0.029423828125,
+        "A": 0.230146484375
+      },
+      "switch": {
+        "four": 0.005,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0275,
+        "single": 0.50625,
+        "B": 0.049716796875,
+        "A": 0.243271484375
+      },
+      "balanced": 0.495,
+      "floor": 0.005,
+      "both_pairs": 0.0
+    },
+    "continuous_cue_near": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.98,
+        "flip": 0.005,
+        "single": 0.9975,
+        "B": 0.028125,
+        "A": 0.23743896484375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0275,
+        "single": 0.50375,
+        "B": 0.0437890625,
+        "A": 0.2486572265625
+      },
+      "balanced": 0.495,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.99,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0290234375,
+        "A": 0.250478515625
+      },
+      "switch": {
+        "four": 0.005,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0375,
+        "single": 0.49875,
+        "B": 0.0448046875,
+        "A": 0.2618310546875
+      },
+      "balanced": 0.5025,
+      "floor": 0.005,
+      "both_pairs": 0.0
+    },
+    "continuous_q_near": {
+      "stable": {
+        "four": 0.97,
+        "eight": 0.94,
+        "gated": 0.95,
+        "flip": 0.01,
+        "single": 0.9775,
+        "B": 0.08453125,
+        "A": 0.26265380859375
+      },
+      "switch": {
+        "four": 0.015,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.04,
+        "single": 0.51,
+        "B": 0.09357421875,
+        "A": 0.264814453125
+      },
+      "balanced": 0.4925,
+      "floor": 0.015,
+      "both_pairs": 0.0
+    },
+    "continuous_q_casual": {
+      "stable": {
+        "four": 0.8,
+        "eight": 0.68,
+        "gated": 0.69,
+        "flip": 0.0625,
+        "single": 0.8575,
+        "B": 0.182099609375,
+        "A": 0.3022900390625
+      },
+      "switch": {
+        "four": 0.015,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0975,
+        "single": 0.445,
+        "B": 0.18541015625,
+        "A": 0.3039794921875
+      },
+      "balanced": 0.40750000000000003,
+      "floor": 0.015,
+      "both_pairs": 0.0
+    },
+    "continuous_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.99,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.020087890625,
+        "A": 0.17440673828125
+      },
+      "switch": {
+        "four": 0.005,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0225,
+        "single": 0.49875,
+        "B": 0.0305859375,
+        "A": 0.1839990234375
+      },
+      "balanced": 0.5025,
+      "floor": 0.005,
+      "both_pairs": 0.0
+    },
+    "continuous_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.995,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_end": {
+      "stable": {
+        "four": 0.98,
+        "eight": 0.96,
+        "gated": 0.965,
+        "flip": 0.005,
+        "single": 0.9925,
+        "B": 0.021240234375,
+        "A": 0.14226806640625
+      },
+      "switch": {
+        "four": 0.005,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.02,
+        "single": 0.505,
+        "B": 0.033837890625,
+        "A": 0.15037841796875
+      },
+      "balanced": 0.4925,
+      "floor": 0.005,
+      "both_pairs": 0.0
+    },
+    "interrupted_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.99,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0190234375,
+        "A": 0.2258837890625
+      },
+      "switch": {
+        "four": 0.01,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.025,
+        "single": 0.51,
+        "B": 0.02810546875,
+        "A": 0.23494384765625
+      },
+      "balanced": 0.505,
+      "floor": 0.01,
+      "both_pairs": 0.0
+    },
+    "interrupted_cue_near": {
+      "stable": {
+        "four": 0.995,
+        "eight": 0.99,
+        "gated": 0.985,
+        "flip": 0.0025,
+        "single": 0.99875,
+        "B": 0.01984375,
+        "A": 0.2314013671875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.03,
+        "single": 0.505,
+        "B": 0.02875,
+        "A": 0.240625
+      },
+      "balanced": 0.4975,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.995,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.021748046875,
+        "A": 0.24525146484375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.01,
+        "single": 0.5,
+        "B": 0.03130859375,
+        "A": 0.2526953125
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_q_near": {
+      "stable": {
+        "four": 0.97,
+        "eight": 0.94,
+        "gated": 0.96,
+        "flip": 0.005,
+        "single": 0.9775,
+        "B": 0.058896484375,
+        "A": 0.2585107421875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.02,
+        "single": 0.5,
+        "B": 0.063017578125,
+        "A": 0.25936279296875
+      },
+      "balanced": 0.485,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_q_casual": {
+      "stable": {
+        "four": 0.805,
+        "eight": 0.66,
+        "gated": 0.685,
+        "flip": 0.06,
+        "single": 0.85375,
+        "B": 0.141748046875,
+        "A": 0.30148681640625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0825,
+        "single": 0.4375,
+        "B": 0.145029296875,
+        "A": 0.3025830078125
+      },
+      "balanced": 0.4025,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_after": {
+      "stable": {
+        "four": 0.98,
+        "eight": 0.96,
+        "gated": 0.965,
+        "flip": 0.0025,
+        "single": 0.99125,
+        "B": 0.009208984375,
+        "A": 0.159013671875
+      },
+      "switch": {
+        "four": 0.005,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0225,
+        "single": 0.50375,
+        "B": 0.01501953125,
+        "A": 0.16693115234375
+      },
+      "balanced": 0.4925,
+      "floor": 0.005,
+      "both_pairs": 0.0
+    },
+    "interrupted_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.995,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.98,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.015234375,
+        "A": 0.18636474609375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0075,
+        "single": 0.50125,
+        "B": 0.022666015625,
+        "A": 0.19447509765625
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    }
+  },
+  "delta_half": {
+    "reset_base": {
+      "stable": {
+        "four": 0.97,
+        "eight": 0.94,
+        "gated": 0.96,
+        "flip": 0.01,
+        "single": 0.9875,
+        "B": 0.039873046875,
+        "A": 0.2417431640625
+      },
+      "switch": {
+        "four": 0.05,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.08,
+        "single": 0.535,
+        "B": 0.08587890625,
+        "A": 0.2667529296875
+      },
+      "balanced": 0.51,
+      "floor": 0.05,
+      "both_pairs": 0.0
+    },
+    "reset_cue_near": {
+      "stable": {
+        "four": 0.98,
+        "eight": 0.96,
+        "gated": 0.975,
+        "flip": 0.0075,
+        "single": 0.99375,
+        "B": 0.040791015625,
+        "A": 0.248525390625
+      },
+      "switch": {
+        "four": 0.02,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0425,
+        "single": 0.51375,
+        "B": 0.063193359375,
+        "A": 0.26281494140625
+      },
+      "balanced": 0.5,
+      "floor": 0.02,
+      "both_pairs": 0.0
+    },
+    "reset_cue_casual": {
+      "stable": {
+        "four": 0.995,
+        "eight": 0.99,
+        "gated": 0.985,
+        "flip": 0.0,
+        "single": 0.9975,
+        "B": 0.053193359375,
+        "A": 0.26870849609375
+      },
+      "switch": {
+        "four": 0.005,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.045,
+        "single": 0.5025,
+        "B": 0.075341796875,
+        "A": 0.2804541015625
+      },
+      "balanced": 0.5,
+      "floor": 0.005,
+      "both_pairs": 0.0
+    },
+    "reset_q_near": {
+      "stable": {
+        "four": 0.95,
+        "eight": 0.9,
+        "gated": 0.92,
+        "flip": 0.015,
+        "single": 0.965,
+        "B": 0.090224609375,
+        "A": 0.27326904296875
+      },
+      "switch": {
+        "four": 0.04,
+        "eight": 0.0,
+        "gated": 0.005,
+        "flip": 0.06,
+        "single": 0.525,
+        "B": 0.116728515625,
+        "A": 0.28424560546875
+      },
+      "balanced": 0.495,
+      "floor": 0.04,
+      "both_pairs": 0.0
+    },
+    "reset_q_casual": {
+      "stable": {
+        "four": 0.755,
+        "eight": 0.62,
+        "gated": 0.655,
+        "flip": 0.0975,
+        "single": 0.82,
+        "B": 0.163623046875,
+        "A": 0.30876220703125
+      },
+      "switch": {
+        "four": 0.03,
+        "eight": 0.0,
+        "gated": 0.01,
+        "flip": 0.16,
+        "single": 0.4725,
+        "B": 0.182626953125,
+        "A": 0.3163916015625
+      },
+      "balanced": 0.3925,
+      "floor": 0.03,
+      "both_pairs": 0.0
+    },
+    "reset_after": {
+      "stable": {
+        "four": 0.995,
+        "eight": 0.99,
+        "gated": 0.985,
+        "flip": 0.0025,
+        "single": 0.99625,
+        "B": 0.026630859375,
+        "A": 0.18443603515625
+      },
+      "switch": {
+        "four": 0.015,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.04,
+        "single": 0.5175,
+        "B": 0.04392578125,
+        "A": 0.1987060546875
+      },
+      "balanced": 0.505,
+      "floor": 0.015,
+      "both_pairs": 0.0
+    },
+    "reset_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.995,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_end": {
+      "stable": {
+        "four": 0.97,
+        "eight": 0.94,
+        "gated": 0.955,
+        "flip": 0.0125,
+        "single": 0.99125,
+        "B": 0.032607421875,
+        "A": 0.20393798828125
+      },
+      "switch": {
+        "four": 0.025,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.05,
+        "single": 0.525,
+        "B": 0.06755859375,
+        "A": 0.222080078125
+      },
+      "balanced": 0.4975,
+      "floor": 0.025,
+      "both_pairs": 0.0
+    },
+    "continuous_base": {
+      "stable": {
+        "four": 0.985,
+        "eight": 0.97,
+        "gated": 0.96,
+        "flip": 0.005,
+        "single": 0.995,
+        "B": 0.065029296875,
+        "A": 0.2516650390625
+      },
+      "switch": {
+        "four": 0.04,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0675,
+        "single": 0.53125,
+        "B": 0.09802734375,
+        "A": 0.265166015625
+      },
+      "balanced": 0.5125,
+      "floor": 0.04,
+      "both_pairs": 0.0
+    },
+    "continuous_cue_near": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.97,
+        "flip": 0.005,
+        "single": 0.995,
+        "B": 0.064501953125,
+        "A": 0.2613037109375
+      },
+      "switch": {
+        "four": 0.015,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0425,
+        "single": 0.51125,
+        "B": 0.091025390625,
+        "A": 0.2746337890625
+      },
+      "balanced": 0.5025,
+      "floor": 0.015,
+      "both_pairs": 0.0
+    },
+    "continuous_cue_casual": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.0075,
+        "single": 0.99625,
+        "B": 0.081416015625,
+        "A": 0.2820654296875
+      },
+      "switch": {
+        "four": 0.005,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0225,
+        "single": 0.50625,
+        "B": 0.10734375,
+        "A": 0.29420654296875
+      },
+      "balanced": 0.4975,
+      "floor": 0.005,
+      "both_pairs": 0.0
+    },
+    "continuous_q_near": {
+      "stable": {
+        "four": 0.95,
+        "eight": 0.9,
+        "gated": 0.925,
+        "flip": 0.0225,
+        "single": 0.96875,
+        "B": 0.138271484375,
+        "A": 0.2788330078125
+      },
+      "switch": {
+        "four": 0.03,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.05,
+        "single": 0.5175,
+        "B": 0.151669921875,
+        "A": 0.28231201171875
+      },
+      "balanced": 0.49,
+      "floor": 0.03,
+      "both_pairs": 0.0
+    },
+    "continuous_q_casual": {
+      "stable": {
+        "four": 0.755,
+        "eight": 0.63,
+        "gated": 0.645,
+        "flip": 0.1125,
+        "single": 0.825,
+        "B": 0.239521484375,
+        "A": 0.3183056640625
+      },
+      "switch": {
+        "four": 0.03,
+        "eight": 0.0,
+        "gated": 0.005,
+        "flip": 0.1525,
+        "single": 0.44875,
+        "B": 0.247734375,
+        "A": 0.31975830078125
+      },
+      "balanced": 0.3925,
+      "floor": 0.03,
+      "both_pairs": 0.0
+    },
+    "continuous_after": {
+      "stable": {
+        "four": 0.995,
+        "eight": 0.99,
+        "gated": 0.985,
+        "flip": 0.0025,
+        "single": 0.99875,
+        "B": 0.05166015625,
+        "A": 0.19897705078125
+      },
+      "switch": {
+        "four": 0.01,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.045,
+        "single": 0.51,
+        "B": 0.069306640625,
+        "A": 0.2099951171875
+      },
+      "balanced": 0.5025,
+      "floor": 0.01,
+      "both_pairs": 0.0
+    },
+    "continuous_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.995,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_end": {
+      "stable": {
+        "four": 0.965,
+        "eight": 0.93,
+        "gated": 0.96,
+        "flip": 0.01,
+        "single": 0.985,
+        "B": 0.042529296875,
+        "A": 0.1542919921875
+      },
+      "switch": {
+        "four": 0.015,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.05,
+        "single": 0.52,
+        "B": 0.0622265625,
+        "A": 0.16225341796875
+      },
+      "balanced": 0.49,
+      "floor": 0.015,
+      "both_pairs": 0.0
+    },
+    "interrupted_base": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.985,
+        "flip": 0.005,
+        "single": 0.9975,
+        "B": 0.05650390625,
+        "A": 0.25742431640625
+      },
+      "switch": {
+        "four": 0.015,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0375,
+        "single": 0.50375,
+        "B": 0.077548828125,
+        "A": 0.2687548828125
+      },
+      "balanced": 0.5025,
+      "floor": 0.015,
+      "both_pairs": 0.0
+    },
+    "interrupted_cue_near": {
+      "stable": {
+        "four": 0.995,
+        "eight": 0.99,
+        "gated": 0.985,
+        "flip": 0.0025,
+        "single": 0.99625,
+        "B": 0.059970703125,
+        "A": 0.26276123046875
+      },
+      "switch": {
+        "four": 0.01,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.04,
+        "single": 0.5075,
+        "B": 0.078349609375,
+        "A": 0.2723974609375
+      },
+      "balanced": 0.5025,
+      "floor": 0.01,
+      "both_pairs": 0.0
+    },
+    "interrupted_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.99,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.06984375,
+        "A": 0.2785986328125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.01,
+        "single": 0.5025,
+        "B": 0.08662109375,
+        "A": 0.28652099609375
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_q_near": {
+      "stable": {
+        "four": 0.96,
+        "eight": 0.92,
+        "gated": 0.94,
+        "flip": 0.005,
+        "single": 0.965,
+        "B": 0.119189453125,
+        "A": 0.28802001953125
+      },
+      "switch": {
+        "four": 0.01,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.03,
+        "single": 0.505,
+        "B": 0.12896484375,
+        "A": 0.292080078125
+      },
+      "balanced": 0.485,
+      "floor": 0.01,
+      "both_pairs": 0.0
+    },
+    "interrupted_q_casual": {
+      "stable": {
+        "four": 0.715,
+        "eight": 0.55,
+        "gated": 0.56,
+        "flip": 0.135,
+        "single": 0.80625,
+        "B": 0.229833984375,
+        "A": 0.3370947265625
+      },
+      "switch": {
+        "four": 0.01,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.21,
+        "single": 0.42625,
+        "B": 0.234423828125,
+        "A": 0.33881591796875
+      },
+      "balanced": 0.3625,
+      "floor": 0.01,
+      "both_pairs": 0.0
+    },
+    "interrupted_after": {
+      "stable": {
+        "four": 0.98,
+        "eight": 0.96,
+        "gated": 0.95,
+        "flip": 0.0,
+        "single": 0.99,
+        "B": 0.020126953125,
+        "A": 0.17389892578125
+      },
+      "switch": {
+        "four": 0.005,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0325,
+        "single": 0.50875,
+        "B": 0.032724609375,
+        "A": 0.18488525390625
+      },
+      "balanced": 0.4925,
+      "floor": 0.005,
+      "both_pairs": 0.0
+    },
+    "interrupted_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.995,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_end": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.975,
+        "flip": 0.005,
+        "single": 0.995,
+        "B": 0.041416015625,
+        "A": 0.20982177734375
+      },
+      "switch": {
+        "four": 0.005,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0325,
+        "single": 0.50375,
+        "B": 0.05671875,
+        "A": 0.217822265625
+      },
+      "balanced": 0.4975,
+      "floor": 0.005,
+      "both_pairs": 0.0
+    }
+  },
+  "delta_all": {
+    "reset_base": {
+      "stable": {
+        "four": 0.88,
+        "eight": 0.76,
+        "gated": 0.84,
+        "flip": 0.08,
+        "single": 0.94,
+        "B": 0.145185546875,
+        "A": 0.2957666015625
+      },
+      "switch": {
+        "four": 0.185,
+        "eight": 0.05,
+        "gated": 0.125,
+        "flip": 0.23,
+        "single": 0.6075,
+        "B": 0.204755859375,
+        "A": 0.31935546875
+      },
+      "balanced": 0.5325,
+      "floor": 0.185,
+      "both_pairs": 0.04
+    },
+    "reset_cue_near": {
+      "stable": {
+        "four": 0.885,
+        "eight": 0.77,
+        "gated": 0.85,
+        "flip": 0.0575,
+        "single": 0.93375,
+        "B": 0.16673828125,
+        "A": 0.30895751953125
+      },
+      "switch": {
+        "four": 0.07,
+        "eight": 0.01,
+        "gated": 0.03,
+        "flip": 0.1175,
+        "single": 0.55625,
+        "B": 0.1925,
+        "A": 0.319111328125
+      },
+      "balanced": 0.47750000000000004,
+      "floor": 0.07,
+      "both_pairs": 0.0
+    },
+    "reset_cue_casual": {
+      "stable": {
+        "four": 0.76,
+        "eight": 0.56,
+        "gated": 0.635,
+        "flip": 0.16,
+        "single": 0.88,
+        "B": 0.3868359375,
+        "A": 0.41111328125
+      },
+      "switch": {
+        "four": 0.13,
+        "eight": 0.01,
+        "gated": 0.06,
+        "flip": 0.315,
+        "single": 0.555,
+        "B": 0.40146484375,
+        "A": 0.41719482421875
+      },
+      "balanced": 0.445,
+      "floor": 0.13,
+      "both_pairs": 0.01
+    },
+    "reset_q_near": {
+      "stable": {
+        "four": 0.82,
+        "eight": 0.65,
+        "gated": 0.77,
+        "flip": 0.1,
+        "single": 0.8875,
+        "B": 0.188974609375,
+        "A": 0.31445068359375
+      },
+      "switch": {
+        "four": 0.18,
+        "eight": 0.04,
+        "gated": 0.085,
+        "flip": 0.245,
+        "single": 0.5975,
+        "B": 0.222080078125,
+        "A": 0.32768798828125
+      },
+      "balanced": 0.5,
+      "floor": 0.18,
+      "both_pairs": 0.02
+    },
+    "reset_q_casual": {
+      "stable": {
+        "four": 0.65,
+        "eight": 0.46,
+        "gated": 0.54,
+        "flip": 0.1775,
+        "single": 0.75125,
+        "B": 0.224248046875,
+        "A": 0.3325732421875
+      },
+      "switch": {
+        "four": 0.13,
+        "eight": 0.04,
+        "gated": 0.055,
+        "flip": 0.3125,
+        "single": 0.515,
+        "B": 0.253955078125,
+        "A": 0.34464111328125
+      },
+      "balanced": 0.39,
+      "floor": 0.13,
+      "both_pairs": 0.01
+    },
+    "reset_after": {
+      "stable": {
+        "four": 0.875,
+        "eight": 0.75,
+        "gated": 0.79,
+        "flip": 0.065,
+        "single": 0.92625,
+        "B": 0.18392578125,
+        "A": 0.271533203125
+      },
+      "switch": {
+        "four": 0.2,
+        "eight": 0.04,
+        "gated": 0.075,
+        "flip": 0.25,
+        "single": 0.59625,
+        "B": 0.218369140625,
+        "A": 0.28530517578125
+      },
+      "balanced": 0.5375,
+      "floor": 0.2,
+      "both_pairs": 0.04
+    },
+    "reset_cold": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_end": {
+      "stable": {
+        "four": 0.885,
+        "eight": 0.77,
+        "gated": 0.845,
+        "flip": 0.0625,
+        "single": 0.93875,
+        "B": 0.1151953125,
+        "A": 0.24521240234375
+      },
+      "switch": {
+        "four": 0.12,
+        "eight": 0.05,
+        "gated": 0.045,
+        "flip": 0.1575,
+        "single": 0.57375,
+        "B": 0.162666015625,
+        "A": 0.26073974609375
+      },
+      "balanced": 0.5025,
+      "floor": 0.12,
+      "both_pairs": 0.04
+    },
+    "continuous_base": {
+      "stable": {
+        "four": 0.925,
+        "eight": 0.85,
+        "gated": 0.855,
+        "flip": 0.0425,
+        "single": 0.95625,
+        "B": 0.178935546875,
+        "A": 0.29168701171875
+      },
+      "switch": {
+        "four": 0.05,
+        "eight": 0.0,
+        "gated": 0.025,
+        "flip": 0.1025,
+        "single": 0.54375,
+        "B": 0.207158203125,
+        "A": 0.303037109375
+      },
+      "balanced": 0.48750000000000004,
+      "floor": 0.05,
+      "both_pairs": 0.0
+    },
+    "continuous_cue_near": {
+      "stable": {
+        "four": 0.925,
+        "eight": 0.85,
+        "gated": 0.86,
+        "flip": 0.035,
+        "single": 0.96,
+        "B": 0.2140234375,
+        "A": 0.32114990234375
+      },
+      "switch": {
+        "four": 0.04,
+        "eight": 0.0,
+        "gated": 0.01,
+        "flip": 0.0825,
+        "single": 0.52625,
+        "B": 0.2296875,
+        "A": 0.32843505859375
+      },
+      "balanced": 0.48250000000000004,
+      "floor": 0.04,
+      "both_pairs": 0.0
+    },
+    "continuous_cue_casual": {
+      "stable": {
+        "four": 0.745,
+        "eight": 0.56,
+        "gated": 0.485,
+        "flip": 0.155,
+        "single": 0.8875,
+        "B": 0.414794921875,
+        "A": 0.41793212890625
+      },
+      "switch": {
+        "four": 0.065,
+        "eight": 0.01,
+        "gated": 0.01,
+        "flip": 0.27,
+        "single": 0.53625,
+        "B": 0.42310546875,
+        "A": 0.4205126953125
+      },
+      "balanced": 0.405,
+      "floor": 0.065,
+      "both_pairs": 0.01
+    },
+    "continuous_q_near": {
+      "stable": {
+        "four": 0.845,
+        "eight": 0.69,
+        "gated": 0.77,
+        "flip": 0.0925,
+        "single": 0.91625,
+        "B": 0.23146484375,
+        "A": 0.308173828125
+      },
+      "switch": {
+        "four": 0.055,
+        "eight": 0.01,
+        "gated": 0.015,
+        "flip": 0.1025,
+        "single": 0.54375,
+        "B": 0.24453125,
+        "A": 0.31476806640625
+      },
+      "balanced": 0.45,
+      "floor": 0.055,
+      "both_pairs": 0.01
+    },
+    "continuous_q_casual": {
+      "stable": {
+        "four": 0.645,
+        "eight": 0.47,
+        "gated": 0.53,
+        "flip": 0.1925,
+        "single": 0.75875,
+        "B": 0.290556640625,
+        "A": 0.3364453125
+      },
+      "switch": {
+        "four": 0.045,
+        "eight": 0.0,
+        "gated": 0.01,
+        "flip": 0.24,
+        "single": 0.46625,
+        "B": 0.304208984375,
+        "A": 0.3417431640625
+      },
+      "balanced": 0.34500000000000003,
+      "floor": 0.045,
+      "both_pairs": 0.0
+    },
+    "continuous_after": {
+      "stable": {
+        "four": 0.88,
+        "eight": 0.76,
+        "gated": 0.835,
+        "flip": 0.0575,
+        "single": 0.94125,
+        "B": 0.20900390625,
+        "A": 0.26847412109375
+      },
+      "switch": {
+        "four": 0.04,
+        "eight": 0.0,
+        "gated": 0.005,
+        "flip": 0.0975,
+        "single": 0.53375,
+        "B": 0.22326171875,
+        "A": 0.275283203125
+      },
+      "balanced": 0.46,
+      "floor": 0.04,
+      "both_pairs": 0.0
+    },
+    "continuous_cold": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_end": {
+      "stable": {
+        "four": 0.94,
+        "eight": 0.88,
+        "gated": 0.88,
+        "flip": 0.02,
+        "single": 0.96,
+        "B": 0.088203125,
+        "A": 0.17131103515625
+      },
+      "switch": {
+        "four": 0.02,
+        "eight": 0.0,
+        "gated": 0.015,
+        "flip": 0.05,
+        "single": 0.525,
+        "B": 0.112548828125,
+        "A": 0.17827880859375
+      },
+      "balanced": 0.48,
+      "floor": 0.02,
+      "both_pairs": 0.0
+    },
+    "interrupted_base": {
+      "stable": {
+        "four": 0.84,
+        "eight": 0.68,
+        "gated": 0.755,
+        "flip": 0.0925,
+        "single": 0.91625,
+        "B": 0.3134375,
+        "A": 0.36782958984375
+      },
+      "switch": {
+        "four": 0.165,
+        "eight": 0.02,
+        "gated": 0.065,
+        "flip": 0.225,
+        "single": 0.58875,
+        "B": 0.334599609375,
+        "A": 0.377802734375
+      },
+      "balanced": 0.5025,
+      "floor": 0.165,
+      "both_pairs": 0.01
+    },
+    "interrupted_cue_near": {
+      "stable": {
+        "four": 0.84,
+        "eight": 0.69,
+        "gated": 0.73,
+        "flip": 0.075,
+        "single": 0.9075,
+        "B": 0.337880859375,
+        "A": 0.38072021484375
+      },
+      "switch": {
+        "four": 0.01,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.1075,
+        "single": 0.49875,
+        "B": 0.3437109375,
+        "A": 0.383212890625
+      },
+      "balanced": 0.425,
+      "floor": 0.01,
+      "both_pairs": 0.0
+    },
+    "interrupted_cue_casual": {
+      "stable": {
+        "four": 0.395,
+        "eight": 0.2,
+        "gated": 0.225,
+        "flip": 0.515,
+        "single": 0.60625,
+        "B": 0.47810546875,
+        "A": 0.455859375
+      },
+      "switch": {
+        "four": 0.045,
+        "eight": 0.0,
+        "gated": 0.015,
+        "flip": 0.5925,
+        "single": 0.36125,
+        "B": 0.47826171875,
+        "A": 0.45551025390625
+      },
+      "balanced": 0.22,
+      "floor": 0.045,
+      "both_pairs": 0.0
+    },
+    "interrupted_q_near": {
+      "stable": {
+        "four": 0.645,
+        "eight": 0.36,
+        "gated": 0.47,
+        "flip": 0.2075,
+        "single": 0.8025,
+        "B": 0.3437890625,
+        "A": 0.3824755859375
+      },
+      "switch": {
+        "four": 0.085,
+        "eight": 0.01,
+        "gated": 0.025,
+        "flip": 0.3275,
+        "single": 0.525,
+        "B": 0.352392578125,
+        "A": 0.38546630859375
+      },
+      "balanced": 0.365,
+      "floor": 0.085,
+      "both_pairs": 0.01
+    },
+    "interrupted_q_casual": {
+      "stable": {
+        "four": 0.255,
+        "eight": 0.06,
+        "gated": 0.115,
+        "flip": 0.565,
+        "single": 0.45625,
+        "B": 0.378603515625,
+        "A": 0.40004638671875
+      },
+      "switch": {
+        "four": 0.045,
+        "eight": 0.02,
+        "gated": 0.0,
+        "flip": 0.6025,
+        "single": 0.31375,
+        "B": 0.38140625,
+        "A": 0.40361572265625
+      },
+      "balanced": 0.15,
+      "floor": 0.045,
+      "both_pairs": 0.0
+    },
+    "interrupted_after": {
+      "stable": {
+        "four": 0.935,
+        "eight": 0.87,
+        "gated": 0.885,
+        "flip": 0.0125,
+        "single": 0.94875,
+        "B": 0.055537109375,
+        "A": 0.205517578125
+      },
+      "switch": {
+        "four": 0.015,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0325,
+        "single": 0.51625,
+        "B": 0.082119140625,
+        "A": 0.21965087890625
+      },
+      "balanced": 0.47500000000000003,
+      "floor": 0.015,
+      "both_pairs": 0.0
+    },
+    "interrupted_cold": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_end": {
+      "stable": {
+        "four": 0.905,
+        "eight": 0.81,
+        "gated": 0.825,
+        "flip": 0.0375,
+        "single": 0.93875,
+        "B": 0.183701171875,
+        "A": 0.2671875
+      },
+      "switch": {
+        "four": 0.025,
+        "eight": 0.0,
+        "gated": 0.005,
+        "flip": 0.055,
+        "single": 0.5225,
+        "B": 0.199091796875,
+        "A": 0.2726123046875
+      },
+      "balanced": 0.465,
+      "floor": 0.025,
+      "both_pairs": 0.0
+    }
+  },
+  "rls_pair": {
+    "reset_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.19397216796875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.1925537109375
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.19969970703125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.1999169921875
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.2112255859375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.2105810546875
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.1938427734375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.192744140625
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_q_casual": {
+      "stable": {
+        "four": 0.875,
+        "eight": 0.78,
+        "gated": 0.84,
+        "flip": 0.0,
+        "single": 0.9,
+        "B": 0.0,
+        "A": 0.19562744140625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.405,
+        "B": 0.0,
+        "A": 0.1942333984375
+      },
+      "balanced": 0.4375,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.137890625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.1377685546875
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.16572509765625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.16467529296875
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.19397216796875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.1925537109375
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.19969970703125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.1999169921875
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.2112255859375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.2105810546875
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.1938427734375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.192744140625
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_q_casual": {
+      "stable": {
+        "four": 0.875,
+        "eight": 0.78,
+        "gated": 0.84,
+        "flip": 0.0,
+        "single": 0.9,
+        "B": 0.0,
+        "A": 0.19562744140625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.405,
+        "B": 0.0,
+        "A": 0.1942333984375
+      },
+      "balanced": 0.4375,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.137890625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.1377685546875
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.1195849609375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.119453125
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.19397216796875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.1925537109375
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.19969970703125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.1999169921875
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.2112255859375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.2105810546875
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.193701171875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.19225341796875
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_q_casual": {
+      "stable": {
+        "four": 0.885,
+        "eight": 0.8,
+        "gated": 0.835,
+        "flip": 0.0,
+        "single": 0.9075,
+        "B": 0.0,
+        "A": 0.19556884765625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.40375,
+        "B": 0.0,
+        "A": 0.1945068359375
+      },
+      "balanced": 0.4425,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.137890625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.1377685546875
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.1628857421875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.16163330078125
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    }
+  },
+  "rls_dual": {
+    "reset_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.19397216796875
+      },
+      "switch": {
+        "four": 0.205,
+        "eight": 0.13,
+        "gated": 0.045,
+        "flip": 0.265,
+        "single": 0.6325,
+        "B": 0.013349609375,
+        "A": 0.21395751953125
+      },
+      "balanced": 0.6025,
+      "floor": 0.205,
+      "both_pairs": 0.13
+    },
+    "reset_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.001337890625,
+        "A": 0.2035107421875
+      },
+      "switch": {
+        "four": 0.1,
+        "eight": 0.01,
+        "gated": 0.0,
+        "flip": 0.26,
+        "single": 0.625,
+        "B": 0.01966796875,
+        "A": 0.23013427734375
+      },
+      "balanced": 0.55,
+      "floor": 0.1,
+      "both_pairs": 0.01
+    },
+    "reset_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.005810546875,
+        "A": 0.22506103515625
+      },
+      "switch": {
+        "four": 0.14,
+        "eight": 0.03,
+        "gated": 0.005,
+        "flip": 0.345,
+        "single": 0.64,
+        "B": 0.044228515625,
+        "A": 0.2606103515625
+      },
+      "balanced": 0.5700000000000001,
+      "floor": 0.14,
+      "both_pairs": 0.03
+    },
+    "reset_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0703125,
+        "A": 0.26303466796875
+      },
+      "switch": {
+        "four": 0.835,
+        "eight": 0.74,
+        "gated": 0.565,
+        "flip": 0.89,
+        "single": 0.9375,
+        "B": 0.17154296875,
+        "A": 0.30535888671875
+      },
+      "balanced": 0.9175,
+      "floor": 0.835,
+      "both_pairs": 0.74
+    },
+    "reset_q_casual": {
+      "stable": {
+        "four": 0.87,
+        "eight": 0.8,
+        "gated": 0.81,
+        "flip": 0.0825,
+        "single": 0.90375,
+        "B": 0.22267578125,
+        "A": 0.33039794921875
+      },
+      "switch": {
+        "four": 0.585,
+        "eight": 0.37,
+        "gated": 0.34,
+        "flip": 0.8075,
+        "single": 0.76625,
+        "B": 0.278720703125,
+        "A": 0.35334228515625
+      },
+      "balanced": 0.7275,
+      "floor": 0.585,
+      "both_pairs": 0.29
+    },
+    "reset_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.001923828125,
+        "A": 0.14503173828125
+      },
+      "switch": {
+        "four": 0.12,
+        "eight": 0.02,
+        "gated": 0.0,
+        "flip": 0.355,
+        "single": 0.665,
+        "B": 0.025224609375,
+        "A": 0.180810546875
+      },
+      "balanced": 0.56,
+      "floor": 0.12,
+      "both_pairs": 0.02
+    },
+    "reset_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.000107421875,
+        "A": 0.16619873046875
+      },
+      "switch": {
+        "four": 0.085,
+        "eight": 0.03,
+        "gated": 0.0,
+        "flip": 0.235,
+        "single": 0.6175,
+        "B": 0.014072265625,
+        "A": 0.18464599609375
+      },
+      "balanced": 0.5425,
+      "floor": 0.085,
+      "both_pairs": 0.03
+    },
+    "continuous_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0058203125,
+        "A": 0.2076123046875
+      },
+      "switch": {
+        "four": 0.29,
+        "eight": 0.1,
+        "gated": 0.02,
+        "flip": 0.4825,
+        "single": 0.72375,
+        "B": 0.05005859375,
+        "A": 0.24615478515625
+      },
+      "balanced": 0.645,
+      "floor": 0.29,
+      "both_pairs": 0.1
+    },
+    "continuous_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.026640625,
+        "A": 0.2368603515625
+      },
+      "switch": {
+        "four": 0.12,
+        "eight": 0.01,
+        "gated": 0.0,
+        "flip": 0.375,
+        "single": 0.61,
+        "B": 0.084150390625,
+        "A": 0.273095703125
+      },
+      "balanced": 0.56,
+      "floor": 0.12,
+      "both_pairs": 0.01
+    },
+    "continuous_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.04125,
+        "A": 0.25895263671875
+      },
+      "switch": {
+        "four": 0.09,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.33,
+        "single": 0.6025,
+        "B": 0.107041015625,
+        "A": 0.29200927734375
+      },
+      "balanced": 0.545,
+      "floor": 0.09,
+      "both_pairs": 0.0
+    },
+    "continuous_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.092578125,
+        "A": 0.27151611328125
+      },
+      "switch": {
+        "four": 0.51,
+        "eight": 0.26,
+        "gated": 0.2,
+        "flip": 0.66,
+        "single": 0.79,
+        "B": 0.16556640625,
+        "A": 0.30189453125
+      },
+      "balanced": 0.755,
+      "floor": 0.51,
+      "both_pairs": 0.26
+    },
+    "continuous_q_casual": {
+      "stable": {
+        "four": 0.855,
+        "eight": 0.78,
+        "gated": 0.775,
+        "flip": 0.0575,
+        "single": 0.9025,
+        "B": 0.23931640625,
+        "A": 0.33348876953125
+      },
+      "switch": {
+        "four": 0.315,
+        "eight": 0.1,
+        "gated": 0.135,
+        "flip": 0.615,
+        "single": 0.62375,
+        "B": 0.275625,
+        "A": 0.34878662109375
+      },
+      "balanced": 0.585,
+      "floor": 0.315,
+      "both_pairs": 0.05
+    },
+    "continuous_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.017490234375,
+        "A": 0.17177978515625
+      },
+      "switch": {
+        "four": 0.095,
+        "eight": 0.02,
+        "gated": 0.0,
+        "flip": 0.31,
+        "single": 0.5925,
+        "B": 0.059072265625,
+        "A": 0.20774658203125
+      },
+      "balanced": 0.5475,
+      "floor": 0.095,
+      "both_pairs": 0.02
+    },
+    "continuous_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.003828125,
+        "A": 0.12649169921875
+      },
+      "switch": {
+        "four": 0.1,
+        "eight": 0.02,
+        "gated": 0.0,
+        "flip": 0.31,
+        "single": 0.6375,
+        "B": 0.02890625,
+        "A": 0.14763671875
+      },
+      "balanced": 0.55,
+      "floor": 0.1,
+      "both_pairs": 0.02
+    },
+    "interrupted_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.00177734375,
+        "A": 0.19980224609375
+      },
+      "switch": {
+        "four": 0.195,
+        "eight": 0.06,
+        "gated": 0.005,
+        "flip": 0.4075,
+        "single": 0.69625,
+        "B": 0.030390625,
+        "A": 0.236162109375
+      },
+      "balanced": 0.5975,
+      "floor": 0.195,
+      "both_pairs": 0.06
+    },
+    "interrupted_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0022265625,
+        "A": 0.2064697265625
+      },
+      "switch": {
+        "four": 0.07,
+        "eight": 0.01,
+        "gated": 0.0,
+        "flip": 0.2575,
+        "single": 0.58125,
+        "B": 0.0275390625,
+        "A": 0.2400732421875
+      },
+      "balanced": 0.535,
+      "floor": 0.07,
+      "both_pairs": 0.01
+    },
+    "interrupted_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.00525390625,
+        "A": 0.224794921875
+      },
+      "switch": {
+        "four": 0.035,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.2575,
+        "single": 0.57125,
+        "B": 0.037705078125,
+        "A": 0.2581982421875
+      },
+      "balanced": 0.5175,
+      "floor": 0.035,
+      "both_pairs": 0.0
+    },
+    "interrupted_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0650390625,
+        "A": 0.26078369140625
+      },
+      "switch": {
+        "four": 0.505,
+        "eight": 0.27,
+        "gated": 0.09,
+        "flip": 0.6675,
+        "single": 0.80125,
+        "B": 0.118603515625,
+        "A": 0.2868359375
+      },
+      "balanced": 0.7525,
+      "floor": 0.505,
+      "both_pairs": 0.27
+    },
+    "interrupted_q_casual": {
+      "stable": {
+        "four": 0.865,
+        "eight": 0.78,
+        "gated": 0.795,
+        "flip": 0.0575,
+        "single": 0.9025,
+        "B": 0.191787109375,
+        "A": 0.32046142578125
+      },
+      "switch": {
+        "four": 0.3,
+        "eight": 0.08,
+        "gated": 0.095,
+        "flip": 0.58,
+        "single": 0.58,
+        "B": 0.218076171875,
+        "A": 0.32997314453125
+      },
+      "balanced": 0.5825,
+      "floor": 0.3,
+      "both_pairs": 0.06
+    },
+    "interrupted_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.137890625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.1377685546875
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.000693359375,
+        "A": 0.1653369140625
+      },
+      "switch": {
+        "four": 0.115,
+        "eight": 0.02,
+        "gated": 0.0,
+        "flip": 0.2425,
+        "single": 0.61875,
+        "B": 0.01583984375,
+        "A": 0.18767822265625
+      },
+      "balanced": 0.5575,
+      "floor": 0.115,
+      "both_pairs": 0.02
+    }
+  },
+  "rls_linear": {
+    "reset_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0001171875,
+        "A": 0.19444091796875
+      },
+      "switch": {
+        "four": 0.085,
+        "eight": 0.03,
+        "gated": 0.005,
+        "flip": 0.1275,
+        "single": 0.56375,
+        "B": 0.005927734375,
+        "A": 0.20351318359375
+      },
+      "balanced": 0.5425,
+      "floor": 0.085,
+      "both_pairs": 0.03
+    },
+    "reset_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.002646484375,
+        "A": 0.20582763671875
+      },
+      "switch": {
+        "four": 0.045,
+        "eight": 0.01,
+        "gated": 0.0,
+        "flip": 0.1325,
+        "single": 0.55875,
+        "B": 0.007529296875,
+        "A": 0.216201171875
+      },
+      "balanced": 0.5225,
+      "floor": 0.045,
+      "both_pairs": 0.01
+    },
+    "reset_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.006181640625,
+        "A": 0.2252490234375
+      },
+      "switch": {
+        "four": 0.075,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.2325,
+        "single": 0.58375,
+        "B": 0.019443359375,
+        "A": 0.2424169921875
+      },
+      "balanced": 0.5375,
+      "floor": 0.075,
+      "both_pairs": 0.0
+    },
+    "reset_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.05439453125,
+        "A": 0.2537646484375
+      },
+      "switch": {
+        "four": 0.745,
+        "eight": 0.61,
+        "gated": 0.4,
+        "flip": 0.8325,
+        "single": 0.90125,
+        "B": 0.12060546875,
+        "A": 0.28454833984375
+      },
+      "balanced": 0.8725,
+      "floor": 0.745,
+      "both_pairs": 0.61
+    },
+    "reset_q_casual": {
+      "stable": {
+        "four": 0.91,
+        "eight": 0.85,
+        "gated": 0.86,
+        "flip": 0.035,
+        "single": 0.94625,
+        "B": 0.1205078125,
+        "A": 0.29030517578125
+      },
+      "switch": {
+        "four": 0.53,
+        "eight": 0.33,
+        "gated": 0.21,
+        "flip": 0.7175,
+        "single": 0.72625,
+        "B": 0.1632421875,
+        "A": 0.3070263671875
+      },
+      "balanced": 0.72,
+      "floor": 0.53,
+      "both_pairs": 0.25
+    },
+    "reset_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.002431640625,
+        "A": 0.14560302734375
+      },
+      "switch": {
+        "four": 0.08,
+        "eight": 0.02,
+        "gated": 0.0,
+        "flip": 0.1775,
+        "single": 0.58375,
+        "B": 0.01033203125,
+        "A": 0.16253662109375
+      },
+      "balanced": 0.54,
+      "floor": 0.08,
+      "both_pairs": 0.02
+    },
+    "reset_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.000634765625,
+        "A": 0.16746337890625
+      },
+      "switch": {
+        "four": 0.045,
+        "eight": 0.01,
+        "gated": 0.0,
+        "flip": 0.1175,
+        "single": 0.55875,
+        "B": 0.0053515625,
+        "A": 0.17498779296875
+      },
+      "balanced": 0.5225,
+      "floor": 0.045,
+      "both_pairs": 0.01
+    },
+    "continuous_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.008173828125,
+        "A": 0.2111767578125
+      },
+      "switch": {
+        "four": 0.155,
+        "eight": 0.06,
+        "gated": 0.0,
+        "flip": 0.36,
+        "single": 0.6625,
+        "B": 0.029599609375,
+        "A": 0.23259521484375
+      },
+      "balanced": 0.5775,
+      "floor": 0.155,
+      "both_pairs": 0.06
+    },
+    "continuous_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.024091796875,
+        "A": 0.234755859375
+      },
+      "switch": {
+        "four": 0.095,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.32,
+        "single": 0.5875,
+        "B": 0.0525,
+        "A": 0.25641845703125
+      },
+      "balanced": 0.5475,
+      "floor": 0.095,
+      "both_pairs": 0.0
+    },
+    "continuous_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.033134765625,
+        "A": 0.25435546875
+      },
+      "switch": {
+        "four": 0.07,
+        "eight": 0.01,
+        "gated": 0.0,
+        "flip": 0.3075,
+        "single": 0.59375,
+        "B": 0.06953125,
+        "A": 0.2739501953125
+      },
+      "balanced": 0.535,
+      "floor": 0.07,
+      "both_pairs": 0.01
+    },
+    "continuous_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.071953125,
+        "A": 0.26224609375
+      },
+      "switch": {
+        "four": 0.47,
+        "eight": 0.2,
+        "gated": 0.1,
+        "flip": 0.6125,
+        "single": 0.77375,
+        "B": 0.116357421875,
+        "A": 0.28224609375
+      },
+      "balanced": 0.735,
+      "floor": 0.47,
+      "both_pairs": 0.2
+    },
+    "continuous_q_casual": {
+      "stable": {
+        "four": 0.91,
+        "eight": 0.86,
+        "gated": 0.865,
+        "flip": 0.03,
+        "single": 0.95125,
+        "B": 0.137021484375,
+        "A": 0.29376708984375
+      },
+      "switch": {
+        "four": 0.25,
+        "eight": 0.05,
+        "gated": 0.045,
+        "flip": 0.535,
+        "single": 0.58875,
+        "B": 0.165361328125,
+        "A": 0.30435791015625
+      },
+      "balanced": 0.5800000000000001,
+      "floor": 0.25,
+      "both_pairs": 0.04
+    },
+    "continuous_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.015322265625,
+        "A": 0.1696484375
+      },
+      "switch": {
+        "four": 0.085,
+        "eight": 0.01,
+        "gated": 0.0,
+        "flip": 0.275,
+        "single": 0.575,
+        "B": 0.03810546875,
+        "A": 0.1915673828125
+      },
+      "balanced": 0.5425,
+      "floor": 0.085,
+      "both_pairs": 0.01
+    },
+    "continuous_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.005244140625,
+        "A": 0.1280859375
+      },
+      "switch": {
+        "four": 0.07,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.245,
+        "single": 0.6,
+        "B": 0.016591796875,
+        "A": 0.13951171875
+      },
+      "balanced": 0.535,
+      "floor": 0.07,
+      "both_pairs": 0.0
+    },
+    "interrupted_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.003447265625,
+        "A": 0.20306884765625
+      },
+      "switch": {
+        "four": 0.105,
+        "eight": 0.05,
+        "gated": 0.0,
+        "flip": 0.21,
+        "single": 0.5975,
+        "B": 0.013505859375,
+        "A": 0.2191748046875
+      },
+      "balanced": 0.5525,
+      "floor": 0.105,
+      "both_pairs": 0.05
+    },
+    "interrupted_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.00365234375,
+        "A": 0.20952392578125
+      },
+      "switch": {
+        "four": 0.04,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.14,
+        "single": 0.5425,
+        "B": 0.011484375,
+        "A": 0.2232421875
+      },
+      "balanced": 0.52,
+      "floor": 0.04,
+      "both_pairs": 0.0
+    },
+    "interrupted_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.004970703125,
+        "A": 0.22438232421875
+      },
+      "switch": {
+        "four": 0.035,
+        "eight": 0.01,
+        "gated": 0.0,
+        "flip": 0.155,
+        "single": 0.545,
+        "B": 0.015791015625,
+        "A": 0.239130859375
+      },
+      "balanced": 0.5175,
+      "floor": 0.035,
+      "both_pairs": 0.01
+    },
+    "interrupted_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.04798828125,
+        "A": 0.2504736328125
+      },
+      "switch": {
+        "four": 0.295,
+        "eight": 0.13,
+        "gated": 0.02,
+        "flip": 0.505,
+        "single": 0.7275,
+        "B": 0.07400390625,
+        "A": 0.26463623046875
+      },
+      "balanced": 0.6475,
+      "floor": 0.295,
+      "both_pairs": 0.13
+    },
+    "interrupted_q_casual": {
+      "stable": {
+        "four": 0.915,
+        "eight": 0.85,
+        "gated": 0.86,
+        "flip": 0.03,
+        "single": 0.94625,
+        "B": 0.090791015625,
+        "A": 0.27739013671875
+      },
+      "switch": {
+        "four": 0.215,
+        "eight": 0.03,
+        "gated": 0.01,
+        "flip": 0.4275,
+        "single": 0.56625,
+        "B": 0.106923828125,
+        "A": 0.28543701171875
+      },
+      "balanced": 0.5650000000000001,
+      "floor": 0.215,
+      "both_pairs": 0.03
+    },
+    "interrupted_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 2.9296875e-05,
+        "A": 0.1380322265625
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 9.765625e-06,
+        "A": 0.1377978515625
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.001953125,
+        "A": 0.1679736328125
+      },
+      "switch": {
+        "four": 0.04,
+        "eight": 0.01,
+        "gated": 0.0,
+        "flip": 0.145,
+        "single": 0.5675,
+        "B": 0.0070703125,
+        "A": 0.17696044921875
+      },
+      "balanced": 0.52,
+      "floor": 0.04,
+      "both_pairs": 0.01
+    }
+  },
+  "rls_half": {
+    "reset_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 1.953125e-05,
+        "A": 0.194052734375
+      },
+      "switch": {
+        "four": 0.765,
+        "eight": 0.71,
+        "gated": 0.635,
+        "flip": 0.7925,
+        "single": 0.89625,
+        "B": 0.126962890625,
+        "A": 0.306552734375
+      },
+      "balanced": 0.8825000000000001,
+      "floor": 0.765,
+      "both_pairs": 0.71
+    },
+    "reset_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0140234375,
+        "A": 0.22650634765625
+      },
+      "switch": {
+        "four": 0.525,
+        "eight": 0.38,
+        "gated": 0.11,
+        "flip": 0.7025,
+        "single": 0.84875,
+        "B": 0.103212890625,
+        "A": 0.28304931640625
+      },
+      "balanced": 0.7625,
+      "floor": 0.525,
+      "both_pairs": 0.38
+    },
+    "reset_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0483984375,
+        "A": 0.2666796875
+      },
+      "switch": {
+        "four": 0.51,
+        "eight": 0.27,
+        "gated": 0.145,
+        "flip": 0.6325,
+        "single": 0.81375,
+        "B": 0.155634765625,
+        "A": 0.31418701171875
+      },
+      "balanced": 0.755,
+      "floor": 0.51,
+      "both_pairs": 0.27
+    },
+    "reset_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.09283203125,
+        "A": 0.2727587890625
+      },
+      "switch": {
+        "four": 0.955,
+        "eight": 0.92,
+        "gated": 0.835,
+        "flip": 0.97,
+        "single": 0.985,
+        "B": 0.253828125,
+        "A": 0.3408984375
+      },
+      "balanced": 0.9775,
+      "floor": 0.955,
+      "both_pairs": 0.92
+    },
+    "reset_q_casual": {
+      "stable": {
+        "four": 0.855,
+        "eight": 0.78,
+        "gated": 0.8,
+        "flip": 0.09,
+        "single": 0.9075,
+        "B": 0.254580078125,
+        "A": 0.34342529296875
+      },
+      "switch": {
+        "four": 0.715,
+        "eight": 0.57,
+        "gated": 0.53,
+        "flip": 0.88,
+        "single": 0.8275,
+        "B": 0.332001953125,
+        "A": 0.37750244140625
+      },
+      "balanced": 0.7849999999999999,
+      "floor": 0.715,
+      "both_pairs": 0.41
+    },
+    "reset_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0227734375,
+        "A": 0.1812451171875
+      },
+      "switch": {
+        "four": 0.635,
+        "eight": 0.42,
+        "gated": 0.18,
+        "flip": 0.755,
+        "single": 0.8775,
+        "B": 0.117236328125,
+        "A": 0.24130126953125
+      },
+      "balanced": 0.8175,
+      "floor": 0.635,
+      "both_pairs": 0.42
+    },
+    "reset_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.001171875,
+        "A": 0.168857421875
+      },
+      "switch": {
+        "four": 0.63,
+        "eight": 0.48,
+        "gated": 0.185,
+        "flip": 0.755,
+        "single": 0.8775,
+        "B": 0.10181640625,
+        "A": 0.2401025390625
+      },
+      "balanced": 0.815,
+      "floor": 0.63,
+      "both_pairs": 0.48
+    },
+    "continuous_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.018720703125,
+        "A": 0.22529296875
+      },
+      "switch": {
+        "four": 0.64,
+        "eight": 0.43,
+        "gated": 0.3,
+        "flip": 0.7625,
+        "single": 0.87875,
+        "B": 0.132705078125,
+        "A": 0.28826171875
+      },
+      "balanced": 0.8200000000000001,
+      "floor": 0.64,
+      "both_pairs": 0.43
+    },
+    "continuous_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.063818359375,
+        "A": 0.2644287109375
+      },
+      "switch": {
+        "four": 0.235,
+        "eight": 0.06,
+        "gated": 0.04,
+        "flip": 0.4725,
+        "single": 0.68875,
+        "B": 0.155947265625,
+        "A": 0.30317626953125
+      },
+      "balanced": 0.6174999999999999,
+      "floor": 0.235,
+      "both_pairs": 0.06
+    },
+    "continuous_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.106455078125,
+        "A": 0.294033203125
+      },
+      "switch": {
+        "four": 0.155,
+        "eight": 0.01,
+        "gated": 0.03,
+        "flip": 0.3725,
+        "single": 0.63625,
+        "B": 0.190869140625,
+        "A": 0.32728515625
+      },
+      "balanced": 0.5775,
+      "floor": 0.155,
+      "both_pairs": 0.01
+    },
+    "continuous_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.131748046875,
+        "A": 0.28781982421875
+      },
+      "switch": {
+        "four": 0.645,
+        "eight": 0.44,
+        "gated": 0.415,
+        "flip": 0.755,
+        "single": 0.8525,
+        "B": 0.2205859375,
+        "A": 0.32077392578125
+      },
+      "balanced": 0.8225,
+      "floor": 0.645,
+      "both_pairs": 0.44
+    },
+    "continuous_q_casual": {
+      "stable": {
+        "four": 0.87,
+        "eight": 0.81,
+        "gated": 0.775,
+        "flip": 0.0925,
+        "single": 0.915,
+        "B": 0.27541015625,
+        "A": 0.3475244140625
+      },
+      "switch": {
+        "four": 0.425,
+        "eight": 0.2,
+        "gated": 0.205,
+        "flip": 0.7025,
+        "single": 0.71125,
+        "B": 0.316923828125,
+        "A": 0.3632421875
+      },
+      "balanced": 0.6475,
+      "floor": 0.425,
+      "both_pairs": 0.13
+    },
+    "continuous_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0544921875,
+        "A": 0.20408935546875
+      },
+      "switch": {
+        "four": 0.195,
+        "eight": 0.02,
+        "gated": 0.035,
+        "flip": 0.455,
+        "single": 0.64,
+        "B": 0.122587890625,
+        "A": 0.23972412109375
+      },
+      "balanced": 0.5975,
+      "floor": 0.195,
+      "both_pairs": 0.02
+    },
+    "continuous_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.011171875,
+        "A": 0.13699462890625
+      },
+      "switch": {
+        "four": 0.38,
+        "eight": 0.14,
+        "gated": 0.03,
+        "flip": 0.5675,
+        "single": 0.78375,
+        "B": 0.072255859375,
+        "A": 0.1695458984375
+      },
+      "balanced": 0.69,
+      "floor": 0.38,
+      "both_pairs": 0.14
+    },
+    "interrupted_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.041787109375,
+        "A": 0.24882080078125
+      },
+      "switch": {
+        "four": 0.835,
+        "eight": 0.71,
+        "gated": 0.46,
+        "flip": 0.9,
+        "single": 0.95,
+        "B": 0.1723046875,
+        "A": 0.30899658203125
+      },
+      "balanced": 0.9175,
+      "floor": 0.835,
+      "both_pairs": 0.71
+    },
+    "interrupted_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.046044921875,
+        "A": 0.2552490234375
+      },
+      "switch": {
+        "four": 0.35,
+        "eight": 0.15,
+        "gated": 0.055,
+        "flip": 0.5525,
+        "single": 0.74375,
+        "B": 0.133466796875,
+        "A": 0.29587646484375
+      },
+      "balanced": 0.675,
+      "floor": 0.35,
+      "both_pairs": 0.15
+    },
+    "interrupted_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.060205078125,
+        "A": 0.2740283203125
+      },
+      "switch": {
+        "four": 0.19,
+        "eight": 0.05,
+        "gated": 0.01,
+        "flip": 0.4025,
+        "single": 0.66125,
+        "B": 0.137666015625,
+        "A": 0.30912353515625
+      },
+      "balanced": 0.595,
+      "floor": 0.19,
+      "both_pairs": 0.05
+    },
+    "interrupted_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.1396484375,
+        "A": 0.29553955078125
+      },
+      "switch": {
+        "four": 0.77,
+        "eight": 0.58,
+        "gated": 0.405,
+        "flip": 0.8275,
+        "single": 0.90625,
+        "B": 0.2211328125,
+        "A": 0.32898681640625
+      },
+      "balanced": 0.885,
+      "floor": 0.77,
+      "both_pairs": 0.58
+    },
+    "interrupted_q_casual": {
+      "stable": {
+        "four": 0.805,
+        "eight": 0.7,
+        "gated": 0.695,
+        "flip": 0.105,
+        "single": 0.8725,
+        "B": 0.288994140625,
+        "A": 0.3611279296875
+      },
+      "switch": {
+        "four": 0.34,
+        "eight": 0.13,
+        "gated": 0.155,
+        "flip": 0.6725,
+        "single": 0.61375,
+        "B": 0.323232421875,
+        "A": 0.37577392578125
+      },
+      "balanced": 0.5725,
+      "floor": 0.34,
+      "both_pairs": 0.08
+    },
+    "interrupted_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 9.765625e-06,
+        "A": 0.13794921875
+      },
+      "switch": {
+        "four": 0.03,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0625,
+        "single": 0.53125,
+        "B": 0.00189453125,
+        "A": 0.1427294921875
+      },
+      "balanced": 0.515,
+      "floor": 0.03,
+      "both_pairs": 0.0
+    },
+    "interrupted_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.021435546875,
+        "A": 0.19606201171875
+      },
+      "switch": {
+        "four": 0.69,
+        "eight": 0.5,
+        "gated": 0.165,
+        "flip": 0.8175,
+        "single": 0.90875,
+        "B": 0.122880859375,
+        "A": 0.24574462890625
+      },
+      "balanced": 0.845,
+      "floor": 0.69,
+      "both_pairs": 0.5
+    }
+  },
+  "rls_all": {
+    "reset_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.00171875,
+        "A": 0.1981787109375
+      },
+      "switch": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.985,
+        "flip": 1.0,
+        "single": 1.0,
+        "B": 0.393974609375,
+        "A": 0.42829345703125
+      },
+      "balanced": 1.0,
+      "floor": 1.0,
+      "both_pairs": 1.0
+    },
+    "reset_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.135244140625,
+        "A": 0.29914306640625
+      },
+      "switch": {
+        "four": 0.92,
+        "eight": 0.85,
+        "gated": 0.785,
+        "flip": 0.9525,
+        "single": 0.97625,
+        "B": 0.294853515625,
+        "A": 0.36050048828125
+      },
+      "balanced": 0.96,
+      "floor": 0.92,
+      "both_pairs": 0.85
+    },
+    "reset_cue_casual": {
+      "stable": {
+        "four": 0.875,
+        "eight": 0.8,
+        "gated": 0.77,
+        "flip": 0.095,
+        "single": 0.95,
+        "B": 0.409326171875,
+        "A": 0.42019775390625
+      },
+      "switch": {
+        "four": 0.565,
+        "eight": 0.37,
+        "gated": 0.35,
+        "flip": 0.7875,
+        "single": 0.81625,
+        "B": 0.463251953125,
+        "A": 0.44870849609375
+      },
+      "balanced": 0.72,
+      "floor": 0.565,
+      "both_pairs": 0.33
+    },
+    "reset_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.119189453125,
+        "A": 0.2854150390625
+      },
+      "switch": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.94,
+        "flip": 0.9925,
+        "single": 0.99625,
+        "B": 0.336728515625,
+        "A": 0.38077392578125
+      },
+      "balanced": 0.995,
+      "floor": 0.99,
+      "both_pairs": 0.98
+    },
+    "reset_q_casual": {
+      "stable": {
+        "four": 0.85,
+        "eight": 0.79,
+        "gated": 0.8,
+        "flip": 0.105,
+        "single": 0.9,
+        "B": 0.2522265625,
+        "A": 0.34242431640625
+      },
+      "switch": {
+        "four": 0.81,
+        "eight": 0.72,
+        "gated": 0.665,
+        "flip": 0.9225,
+        "single": 0.87625,
+        "B": 0.36326171875,
+        "A": 0.39341064453125
+      },
+      "balanced": 0.8300000000000001,
+      "floor": 0.81,
+      "both_pairs": 0.55
+    },
+    "reset_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.995,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.16701171875,
+        "A": 0.264609375
+      },
+      "switch": {
+        "four": 0.89,
+        "eight": 0.81,
+        "gated": 0.725,
+        "flip": 0.93,
+        "single": 0.965,
+        "B": 0.314423828125,
+        "A": 0.3308056640625
+      },
+      "balanced": 0.9450000000000001,
+      "floor": 0.89,
+      "both_pairs": 0.81
+    },
+    "reset_cold": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.019306640625,
+        "A": 0.194833984375
+      },
+      "switch": {
+        "four": 0.985,
+        "eight": 0.98,
+        "gated": 0.89,
+        "flip": 0.9925,
+        "single": 0.99625,
+        "B": 0.28978515625,
+        "A": 0.3209326171875
+      },
+      "balanced": 0.9924999999999999,
+      "floor": 0.985,
+      "both_pairs": 0.98
+    },
+    "continuous_base": {
+      "stable": {
+        "four": 0.99,
+        "eight": 0.98,
+        "gated": 0.99,
+        "flip": 0.005,
+        "single": 0.9975,
+        "B": 0.10353515625,
+        "A": 0.27502197265625
+      },
+      "switch": {
+        "four": 0.865,
+        "eight": 0.77,
+        "gated": 0.76,
+        "flip": 0.905,
+        "single": 0.94,
+        "B": 0.27962890625,
+        "A": 0.35031982421875
+      },
+      "balanced": 0.9275,
+      "floor": 0.865,
+      "both_pairs": 0.76
+    },
+    "continuous_cue_near": {
+      "stable": {
+        "four": 0.995,
+        "eight": 0.99,
+        "gated": 0.99,
+        "flip": 0.0025,
+        "single": 0.99875,
+        "B": 0.23306640625,
+        "A": 0.33439453125
+      },
+      "switch": {
+        "four": 0.435,
+        "eight": 0.14,
+        "gated": 0.22,
+        "flip": 0.63,
+        "single": 0.7725,
+        "B": 0.3068359375,
+        "A": 0.36335693359375
+      },
+      "balanced": 0.715,
+      "floor": 0.435,
+      "both_pairs": 0.14
+    },
+    "continuous_cue_casual": {
+      "stable": {
+        "four": 0.815,
+        "eight": 0.68,
+        "gated": 0.575,
+        "flip": 0.13,
+        "single": 0.93,
+        "B": 0.438759765625,
+        "A": 0.43295654296875
+      },
+      "switch": {
+        "four": 0.175,
+        "eight": 0.02,
+        "gated": 0.065,
+        "flip": 0.5525,
+        "single": 0.66375,
+        "B": 0.458447265625,
+        "A": 0.4434130859375
+      },
+      "balanced": 0.495,
+      "floor": 0.175,
+      "both_pairs": 0.01
+    },
+    "continuous_q_near": {
+      "stable": {
+        "four": 0.98,
+        "eight": 0.96,
+        "gated": 0.965,
+        "flip": 0.015,
+        "single": 0.9925,
+        "B": 0.20390625,
+        "A": 0.3134521484375
+      },
+      "switch": {
+        "four": 0.79,
+        "eight": 0.63,
+        "gated": 0.625,
+        "flip": 0.8575,
+        "single": 0.90875,
+        "B": 0.30029296875,
+        "A": 0.3532421875
+      },
+      "balanced": 0.885,
+      "floor": 0.79,
+      "both_pairs": 0.62
+    },
+    "continuous_q_casual": {
+      "stable": {
+        "four": 0.785,
+        "eight": 0.69,
+        "gated": 0.715,
+        "flip": 0.15,
+        "single": 0.8675,
+        "B": 0.30890625,
+        "A": 0.3586962890625
+      },
+      "switch": {
+        "four": 0.55,
+        "eight": 0.37,
+        "gated": 0.325,
+        "flip": 0.805,
+        "single": 0.76,
+        "B": 0.355751953125,
+        "A": 0.3799560546875
+      },
+      "balanced": 0.6675,
+      "floor": 0.55,
+      "both_pairs": 0.22
+    },
+    "continuous_after": {
+      "stable": {
+        "four": 0.985,
+        "eight": 0.97,
+        "gated": 0.96,
+        "flip": 0.0075,
+        "single": 0.99625,
+        "B": 0.20970703125,
+        "A": 0.2796142578125
+      },
+      "switch": {
+        "four": 0.34,
+        "eight": 0.07,
+        "gated": 0.15,
+        "flip": 0.57,
+        "single": 0.69875,
+        "B": 0.267421875,
+        "A": 0.30352783203125
+      },
+      "balanced": 0.6625,
+      "floor": 0.34,
+      "both_pairs": 0.07
+    },
+    "continuous_cold": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0417578125,
+        "A": 0.1578857421875
+      },
+      "switch": {
+        "four": 0.615,
+        "eight": 0.44,
+        "gated": 0.265,
+        "flip": 0.73,
+        "single": 0.86,
+        "B": 0.146962890625,
+        "A": 0.19468994140625
+      },
+      "balanced": 0.8075,
+      "floor": 0.615,
+      "both_pairs": 0.44
+    },
+    "interrupted_base": {
+      "stable": {
+        "four": 0.98,
+        "eight": 0.96,
+        "gated": 0.965,
+        "flip": 0.01,
+        "single": 0.995,
+        "B": 0.326435546875,
+        "A": 0.3744091796875
+      },
+      "switch": {
+        "four": 0.995,
+        "eight": 0.99,
+        "gated": 0.965,
+        "flip": 0.995,
+        "single": 0.9975,
+        "B": 0.458388671875,
+        "A": 0.43874267578125
+      },
+      "balanced": 0.9875,
+      "floor": 0.98,
+      "both_pairs": 0.95
+    },
+    "interrupted_cue_near": {
+      "stable": {
+        "four": 0.965,
+        "eight": 0.93,
+        "gated": 0.885,
+        "flip": 0.025,
+        "single": 0.985,
+        "B": 0.36994140625,
+        "A": 0.39531005859375
+      },
+      "switch": {
+        "four": 0.615,
+        "eight": 0.4,
+        "gated": 0.37,
+        "flip": 0.8,
+        "single": 0.85875,
+        "B": 0.415712890625,
+        "A": 0.4184619140625
+      },
+      "balanced": 0.79,
+      "floor": 0.615,
+      "both_pairs": 0.39
+    },
+    "interrupted_cue_casual": {
+      "stable": {
+        "four": 0.38,
+        "eight": 0.19,
+        "gated": 0.22,
+        "flip": 0.5125,
+        "single": 0.64375,
+        "B": 0.48603515625,
+        "A": 0.46169677734375
+      },
+      "switch": {
+        "four": 0.14,
+        "eight": 0.04,
+        "gated": 0.025,
+        "flip": 0.805,
+        "single": 0.46875,
+        "B": 0.505947265625,
+        "A": 0.47157470703125
+      },
+      "balanced": 0.26,
+      "floor": 0.14,
+      "both_pairs": 0.0
+    },
+    "interrupted_q_near": {
+      "stable": {
+        "four": 0.845,
+        "eight": 0.72,
+        "gated": 0.675,
+        "flip": 0.1,
+        "single": 0.9175,
+        "B": 0.37732421875,
+        "A": 0.3977294921875
+      },
+      "switch": {
+        "four": 0.835,
+        "eight": 0.73,
+        "gated": 0.655,
+        "flip": 0.96,
+        "single": 0.9325,
+        "B": 0.45017578125,
+        "A": 0.43354248046875
+      },
+      "balanced": 0.84,
+      "floor": 0.835,
+      "both_pairs": 0.52
+    },
+    "interrupted_q_casual": {
+      "stable": {
+        "four": 0.305,
+        "eight": 0.14,
+        "gated": 0.145,
+        "flip": 0.545,
+        "single": 0.50625,
+        "B": 0.4284375,
+        "A": 0.42524169921875
+      },
+      "switch": {
+        "four": 0.28,
+        "eight": 0.09,
+        "gated": 0.12,
+        "flip": 0.9,
+        "single": 0.5075,
+        "B": 0.461767578125,
+        "A": 0.44213134765625
+      },
+      "balanced": 0.2925,
+      "floor": 0.28,
+      "both_pairs": 0.01
+    },
+    "interrupted_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0002734375,
+        "A": 0.13885986328125
+      },
+      "switch": {
+        "four": 0.715,
+        "eight": 0.7,
+        "gated": 0.49,
+        "flip": 0.745,
+        "single": 0.8725,
+        "B": 0.090576171875,
+        "A": 0.23181884765625
+      },
+      "balanced": 0.8574999999999999,
+      "floor": 0.715,
+      "both_pairs": 0.7
+    },
+    "interrupted_cold": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.18998046875,
+        "A": 0.270634765625
+      },
+      "switch": {
+        "four": 0.875,
+        "eight": 0.78,
+        "gated": 0.69,
+        "flip": 0.935,
+        "single": 0.9675,
+        "B": 0.326171875,
+        "A": 0.31970458984375
+      },
+      "balanced": 0.9375,
+      "floor": 0.875,
+      "both_pairs": 0.78
+    }
+  },
+  "fine_dual": {
+    "reset_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 9.765625e-06,
+        "A": 0.193994140625
+      },
+      "switch": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 1.0,
+        "single": 1.0,
+        "B": 0.51638671875,
+        "A": 0.468251953125
+      },
+      "balanced": 1.0,
+      "floor": 1.0,
+      "both_pairs": 1.0
+    },
+    "reset_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.2042578125,
+        "A": 0.328837890625
+      },
+      "switch": {
+        "four": 0.57,
+        "eight": 0.37,
+        "gated": 0.44,
+        "flip": 0.6175,
+        "single": 0.79625,
+        "B": 0.33390625,
+        "A": 0.37827392578125
+      },
+      "balanced": 0.7849999999999999,
+      "floor": 0.57,
+      "both_pairs": 0.37
+    },
+    "reset_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.228583984375,
+        "A": 0.34587158203125
+      },
+      "switch": {
+        "four": 0.4,
+        "eight": 0.2,
+        "gated": 0.285,
+        "flip": 0.4775,
+        "single": 0.70875,
+        "B": 0.31630859375,
+        "A": 0.37947509765625
+      },
+      "balanced": 0.7,
+      "floor": 0.4,
+      "both_pairs": 0.2
+    },
+    "reset_q_near": {
+      "stable": {
+        "four": 0.995,
+        "eight": 0.99,
+        "gated": 0.995,
+        "flip": 0.005,
+        "single": 0.9975,
+        "B": 0.27267578125,
+        "A": 0.35459228515625
+      },
+      "switch": {
+        "four": 0.935,
+        "eight": 0.87,
+        "gated": 0.91,
+        "flip": 0.9525,
+        "single": 0.96375,
+        "B": 0.4721484375,
+        "A": 0.44511962890625
+      },
+      "balanced": 0.9650000000000001,
+      "floor": 0.935,
+      "both_pairs": 0.86
+    },
+    "reset_q_casual": {
+      "stable": {
+        "four": 0.47,
+        "eight": 0.34,
+        "gated": 0.32,
+        "flip": 0.48,
+        "single": 0.6075,
+        "B": 0.56052734375,
+        "A": 0.49296142578125
+      },
+      "switch": {
+        "four": 0.44,
+        "eight": 0.2,
+        "gated": 0.315,
+        "flip": 0.92,
+        "single": 0.64625,
+        "B": 0.614765625,
+        "A": 0.52208740234375
+      },
+      "balanced": 0.45499999999999996,
+      "floor": 0.44,
+      "both_pairs": 0.11
+    },
+    "reset_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.13740234375,
+        "A": 0.250859375
+      },
+      "switch": {
+        "four": 0.545,
+        "eight": 0.3,
+        "gated": 0.31,
+        "flip": 0.6125,
+        "single": 0.80375,
+        "B": 0.230908203125,
+        "A": 0.29114013671875
+      },
+      "balanced": 0.7725,
+      "floor": 0.545,
+      "both_pairs": 0.3
+    },
+    "reset_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.09248046875,
+        "A": 0.23912353515625
+      },
+      "switch": {
+        "four": 0.95,
+        "eight": 0.9,
+        "gated": 0.865,
+        "flip": 0.97,
+        "single": 0.985,
+        "B": 0.375166015625,
+        "A": 0.34894775390625
+      },
+      "balanced": 0.975,
+      "floor": 0.95,
+      "both_pairs": 0.9
+    },
+    "continuous_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.157529296875,
+        "A": 0.29980224609375
+      },
+      "switch": {
+        "four": 0.58,
+        "eight": 0.38,
+        "gated": 0.39,
+        "flip": 0.725,
+        "single": 0.855,
+        "B": 0.3047265625,
+        "A": 0.3581689453125
+      },
+      "balanced": 0.79,
+      "floor": 0.58,
+      "both_pairs": 0.38
+    },
+    "continuous_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.24619140625,
+        "A": 0.3431201171875
+      },
+      "switch": {
+        "four": 0.125,
+        "eight": 0.01,
+        "gated": 0.055,
+        "flip": 0.3725,
+        "single": 0.62875,
+        "B": 0.320078125,
+        "A": 0.37135009765625
+      },
+      "balanced": 0.5625,
+      "floor": 0.125,
+      "both_pairs": 0.01
+    },
+    "continuous_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.266416015625,
+        "A": 0.35735107421875
+      },
+      "switch": {
+        "four": 0.1,
+        "eight": 0.0,
+        "gated": 0.01,
+        "flip": 0.3125,
+        "single": 0.58625,
+        "B": 0.31416015625,
+        "A": 0.3768408203125
+      },
+      "balanced": 0.55,
+      "floor": 0.1,
+      "both_pairs": 0.0
+    },
+    "continuous_q_near": {
+      "stable": {
+        "four": 0.995,
+        "eight": 0.99,
+        "gated": 0.985,
+        "flip": 0.005,
+        "single": 0.9975,
+        "B": 0.304453125,
+        "A": 0.3621240234375
+      },
+      "switch": {
+        "four": 0.4,
+        "eight": 0.15,
+        "gated": 0.255,
+        "flip": 0.6275,
+        "single": 0.7625,
+        "B": 0.38625,
+        "A": 0.396689453125
+      },
+      "balanced": 0.6975,
+      "floor": 0.4,
+      "both_pairs": 0.15
+    },
+    "continuous_q_casual": {
+      "stable": {
+        "four": 0.455,
+        "eight": 0.3,
+        "gated": 0.255,
+        "flip": 0.3775,
+        "single": 0.66875,
+        "B": 0.44783203125,
+        "A": 0.43586669921875
+      },
+      "switch": {
+        "four": 0.15,
+        "eight": 0.0,
+        "gated": 0.045,
+        "flip": 0.7925,
+        "single": 0.48125,
+        "B": 0.483134765625,
+        "A": 0.45215576171875
+      },
+      "balanced": 0.3025,
+      "floor": 0.15,
+      "both_pairs": 0.0
+    },
+    "continuous_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.1585546875,
+        "A": 0.259375
+      },
+      "switch": {
+        "four": 0.075,
+        "eight": 0.0,
+        "gated": 0.02,
+        "flip": 0.2875,
+        "single": 0.59625,
+        "B": 0.2034375,
+        "A": 0.28021240234375
+      },
+      "balanced": 0.5375,
+      "floor": 0.075,
+      "both_pairs": 0.0
+    },
+    "continuous_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.11810546875,
+        "A": 0.18684814453125
+      },
+      "switch": {
+        "four": 0.395,
+        "eight": 0.15,
+        "gated": 0.215,
+        "flip": 0.61,
+        "single": 0.795,
+        "B": 0.259375,
+        "A": 0.2278515625
+      },
+      "balanced": 0.6975,
+      "floor": 0.395,
+      "both_pairs": 0.15
+    },
+    "interrupted_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.183212890625,
+        "A": 0.31611572265625
+      },
+      "switch": {
+        "four": 0.75,
+        "eight": 0.59,
+        "gated": 0.655,
+        "flip": 0.795,
+        "single": 0.8975,
+        "B": 0.358427734375,
+        "A": 0.3857568359375
+      },
+      "balanced": 0.875,
+      "floor": 0.75,
+      "both_pairs": 0.59
+    },
+    "interrupted_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.21193359375,
+        "A": 0.32995361328125
+      },
+      "switch": {
+        "four": 0.44,
+        "eight": 0.19,
+        "gated": 0.265,
+        "flip": 0.54,
+        "single": 0.725,
+        "B": 0.312763671875,
+        "A": 0.36827880859375
+      },
+      "balanced": 0.72,
+      "floor": 0.44,
+      "both_pairs": 0.19
+    },
+    "interrupted_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.19669921875,
+        "A": 0.33177001953125
+      },
+      "switch": {
+        "four": 0.2,
+        "eight": 0.02,
+        "gated": 0.09,
+        "flip": 0.2975,
+        "single": 0.60375,
+        "B": 0.273701171875,
+        "A": 0.361591796875
+      },
+      "balanced": 0.6,
+      "floor": 0.2,
+      "both_pairs": 0.02
+    },
+    "interrupted_q_near": {
+      "stable": {
+        "four": 0.995,
+        "eight": 0.99,
+        "gated": 0.975,
+        "flip": 0.005,
+        "single": 0.99625,
+        "B": 0.359228515625,
+        "A": 0.38875244140625
+      },
+      "switch": {
+        "four": 0.555,
+        "eight": 0.28,
+        "gated": 0.465,
+        "flip": 0.7025,
+        "single": 0.7825,
+        "B": 0.44134765625,
+        "A": 0.42760009765625
+      },
+      "balanced": 0.775,
+      "floor": 0.555,
+      "both_pairs": 0.27
+    },
+    "interrupted_q_casual": {
+      "stable": {
+        "four": 0.35,
+        "eight": 0.15,
+        "gated": 0.22,
+        "flip": 0.58,
+        "single": 0.5275,
+        "B": 0.54830078125,
+        "A": 0.487724609375
+      },
+      "switch": {
+        "four": 0.24,
+        "eight": 0.06,
+        "gated": 0.145,
+        "flip": 0.845,
+        "single": 0.4775,
+        "B": 0.577294921875,
+        "A": 0.5044384765625
+      },
+      "balanced": 0.295,
+      "floor": 0.24,
+      "both_pairs": 0.01
+    },
+    "interrupted_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.000126953125,
+        "A": 0.13872314453125
+      },
+      "switch": {
+        "four": 0.965,
+        "eight": 0.93,
+        "gated": 0.9,
+        "flip": 0.9675,
+        "single": 0.98375,
+        "B": 0.27298828125,
+        "A": 0.3501708984375
+      },
+      "balanced": 0.9824999999999999,
+      "floor": 0.965,
+      "both_pairs": 0.93
+    },
+    "interrupted_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.160791015625,
+        "A": 0.26346435546875
+      },
+      "switch": {
+        "four": 0.66,
+        "eight": 0.45,
+        "gated": 0.48,
+        "flip": 0.76,
+        "single": 0.88,
+        "B": 0.32162109375,
+        "A": 0.3223046875
+      },
+      "balanced": 0.8300000000000001,
+      "floor": 0.66,
+      "both_pairs": 0.45
+    }
+  },
+  "fine_half": {
+    "reset_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.19397216796875
+      },
+      "switch": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 1.0,
+        "single": 1.0,
+        "B": 0.5366796875,
+        "A": 0.4734814453125
+      },
+      "balanced": 1.0,
+      "floor": 1.0,
+      "both_pairs": 1.0
+    },
+    "reset_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.18470703125,
+        "A": 0.3204833984375
+      },
+      "switch": {
+        "four": 0.75,
+        "eight": 0.59,
+        "gated": 0.67,
+        "flip": 0.7875,
+        "single": 0.89375,
+        "B": 0.349658203125,
+        "A": 0.385693359375
+      },
+      "balanced": 0.875,
+      "floor": 0.75,
+      "both_pairs": 0.59
+    },
+    "reset_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.249560546875,
+        "A": 0.351943359375
+      },
+      "switch": {
+        "four": 0.55,
+        "eight": 0.32,
+        "gated": 0.405,
+        "flip": 0.595,
+        "single": 0.79,
+        "B": 0.353388671875,
+        "A": 0.39487548828125
+      },
+      "balanced": 0.775,
+      "floor": 0.55,
+      "both_pairs": 0.32
+    },
+    "reset_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.243505859375,
+        "A": 0.34104248046875
+      },
+      "switch": {
+        "four": 0.975,
+        "eight": 0.95,
+        "gated": 0.97,
+        "flip": 0.985,
+        "single": 0.98875,
+        "B": 0.49626953125,
+        "A": 0.45821044921875
+      },
+      "balanced": 0.9875,
+      "floor": 0.975,
+      "both_pairs": 0.95
+    },
+    "reset_q_casual": {
+      "stable": {
+        "four": 0.6,
+        "eight": 0.46,
+        "gated": 0.485,
+        "flip": 0.34,
+        "single": 0.73375,
+        "B": 0.51333984375,
+        "A": 0.46544921875
+      },
+      "switch": {
+        "four": 0.665,
+        "eight": 0.46,
+        "gated": 0.53,
+        "flip": 0.9725,
+        "single": 0.80625,
+        "B": 0.59482421875,
+        "A": 0.51171875
+      },
+      "balanced": 0.6325000000000001,
+      "floor": 0.6,
+      "both_pairs": 0.27
+    },
+    "reset_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.137353515625,
+        "A": 0.2516357421875
+      },
+      "switch": {
+        "four": 0.685,
+        "eight": 0.49,
+        "gated": 0.485,
+        "flip": 0.72,
+        "single": 0.86,
+        "B": 0.2853125,
+        "A": 0.3164794921875
+      },
+      "balanced": 0.8425,
+      "floor": 0.685,
+      "both_pairs": 0.49
+    },
+    "reset_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.06240234375,
+        "A": 0.22482177734375
+      },
+      "switch": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.985,
+        "flip": 1.0,
+        "single": 1.0,
+        "B": 0.4349609375,
+        "A": 0.377275390625
+      },
+      "balanced": 1.0,
+      "floor": 1.0,
+      "both_pairs": 1.0
+    },
+    "continuous_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.13646484375,
+        "A": 0.2918505859375
+      },
+      "switch": {
+        "four": 0.78,
+        "eight": 0.64,
+        "gated": 0.64,
+        "flip": 0.8425,
+        "single": 0.91875,
+        "B": 0.3373828125,
+        "A": 0.37227783203125
+      },
+      "balanced": 0.89,
+      "floor": 0.78,
+      "both_pairs": 0.64
+    },
+    "continuous_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.24419921875,
+        "A": 0.34248779296875
+      },
+      "switch": {
+        "four": 0.245,
+        "eight": 0.07,
+        "gated": 0.115,
+        "flip": 0.4775,
+        "single": 0.68875,
+        "B": 0.32666015625,
+        "A": 0.374541015625
+      },
+      "balanced": 0.6225,
+      "floor": 0.245,
+      "both_pairs": 0.07
+    },
+    "continuous_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.282001953125,
+        "A": 0.365537109375
+      },
+      "switch": {
+        "four": 0.15,
+        "eight": 0.02,
+        "gated": 0.06,
+        "flip": 0.355,
+        "single": 0.625,
+        "B": 0.33232421875,
+        "A": 0.38667724609375
+      },
+      "balanced": 0.575,
+      "floor": 0.15,
+      "both_pairs": 0.02
+    },
+    "continuous_q_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 0.995,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.298154296875,
+        "A": 0.3527783203125
+      },
+      "switch": {
+        "four": 0.62,
+        "eight": 0.39,
+        "gated": 0.48,
+        "flip": 0.7475,
+        "single": 0.84125,
+        "B": 0.39505859375,
+        "A": 0.3977734375
+      },
+      "balanced": 0.81,
+      "floor": 0.62,
+      "both_pairs": 0.39
+    },
+    "continuous_q_casual": {
+      "stable": {
+        "four": 0.61,
+        "eight": 0.46,
+        "gated": 0.425,
+        "flip": 0.2575,
+        "single": 0.795,
+        "B": 0.44341796875,
+        "A": 0.42861572265625
+      },
+      "switch": {
+        "four": 0.28,
+        "eight": 0.08,
+        "gated": 0.105,
+        "flip": 0.765,
+        "single": 0.62375,
+        "B": 0.478271484375,
+        "A": 0.44666015625
+      },
+      "balanced": 0.445,
+      "floor": 0.28,
+      "both_pairs": 0.03
+    },
+    "continuous_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.161044921875,
+        "A": 0.25875244140625
+      },
+      "switch": {
+        "four": 0.18,
+        "eight": 0.0,
+        "gated": 0.075,
+        "flip": 0.41,
+        "single": 0.63,
+        "B": 0.232177734375,
+        "A": 0.28922119140625
+      },
+      "balanced": 0.59,
+      "floor": 0.18,
+      "both_pairs": 0.0
+    },
+    "continuous_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.091728515625,
+        "A": 0.1786962890625
+      },
+      "switch": {
+        "four": 0.55,
+        "eight": 0.32,
+        "gated": 0.395,
+        "flip": 0.71,
+        "single": 0.8525,
+        "B": 0.270009765625,
+        "A": 0.23174560546875
+      },
+      "balanced": 0.775,
+      "floor": 0.55,
+      "both_pairs": 0.32
+    },
+    "interrupted_base": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.267578125,
+        "A": 0.349541015625
+      },
+      "switch": {
+        "four": 0.85,
+        "eight": 0.73,
+        "gated": 0.835,
+        "flip": 0.8725,
+        "single": 0.935,
+        "B": 0.467783203125,
+        "A": 0.443828125
+      },
+      "balanced": 0.925,
+      "floor": 0.85,
+      "both_pairs": 0.73
+    },
+    "interrupted_cue_near": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.306025390625,
+        "A": 0.36716552734375
+      },
+      "switch": {
+        "four": 0.56,
+        "eight": 0.29,
+        "gated": 0.385,
+        "flip": 0.615,
+        "single": 0.76625,
+        "B": 0.388369140625,
+        "A": 0.40348876953125
+      },
+      "balanced": 0.78,
+      "floor": 0.56,
+      "both_pairs": 0.29
+    },
+    "interrupted_cue_casual": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.28833984375,
+        "A": 0.369375
+      },
+      "switch": {
+        "four": 0.31,
+        "eight": 0.1,
+        "gated": 0.19,
+        "flip": 0.415,
+        "single": 0.65375,
+        "B": 0.35921875,
+        "A": 0.40045654296875
+      },
+      "balanced": 0.655,
+      "floor": 0.31,
+      "both_pairs": 0.1
+    },
+    "interrupted_q_near": {
+      "stable": {
+        "four": 0.95,
+        "eight": 0.92,
+        "gated": 0.91,
+        "flip": 0.0325,
+        "single": 0.98375,
+        "B": 0.431181640625,
+        "A": 0.42384033203125
+      },
+      "switch": {
+        "four": 0.7,
+        "eight": 0.48,
+        "gated": 0.56,
+        "flip": 0.82,
+        "single": 0.85625,
+        "B": 0.5212890625,
+        "A": 0.4691162109375
+      },
+      "balanced": 0.825,
+      "floor": 0.7,
+      "both_pairs": 0.43
+    },
+    "interrupted_q_casual": {
+      "stable": {
+        "four": 0.14,
+        "eight": 0.05,
+        "gated": 0.09,
+        "flip": 0.755,
+        "single": 0.36125,
+        "B": 0.57349609375,
+        "A": 0.50181884765625
+      },
+      "switch": {
+        "four": 0.19,
+        "eight": 0.02,
+        "gated": 0.14,
+        "flip": 0.8975,
+        "single": 0.4675,
+        "B": 0.606484375,
+        "A": 0.52011474609375
+      },
+      "balanced": 0.165,
+      "floor": 0.14,
+      "both_pairs": 0.0
+    },
+    "interrupted_after": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.137890625
+      },
+      "switch": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 1.0,
+        "single": 1.0,
+        "B": 0.50662109375,
+        "A": 0.434814453125
+      },
+      "balanced": 1.0,
+      "floor": 1.0,
+      "both_pairs": 1.0
+    },
+    "interrupted_cold": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.5,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.5,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_end": {
+      "stable": {
+        "four": 1.0,
+        "eight": 1.0,
+        "gated": 1.0,
+        "flip": 0.0,
+        "single": 1.0,
+        "B": 0.21892578125,
+        "A": 0.2836669921875
+      },
+      "switch": {
+        "four": 0.805,
+        "eight": 0.65,
+        "gated": 0.715,
+        "flip": 0.8725,
+        "single": 0.93625,
+        "B": 0.406552734375,
+        "A": 0.35853271484375
+      },
+      "balanced": 0.9025000000000001,
+      "floor": 0.805,
+      "both_pairs": 0.65
+    }
+  },
+  "fixed_zero": {
+    "reset_base": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.25396484375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.25396484375
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_cue_near": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.27126953125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.27126953125
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_cue_casual": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.27857421875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.27857421875
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_q_near": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.2551611328125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.2551611328125
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_q_casual": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.2555908203125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.2555908203125
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_after": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.18326171875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.18326171875
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_cold": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "reset_end": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.23350341796875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.23350341796875
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_base": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.25396484375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.25396484375
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_cue_near": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.27126953125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.27126953125
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_cue_casual": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.27857421875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.27857421875
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_q_near": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.2551611328125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.2551611328125
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_q_casual": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.2555908203125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.2555908203125
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_after": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.18326171875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.18326171875
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_cold": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "continuous_end": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.17643798828125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.1771240234375
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_base": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.25396484375
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.25396484375
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_cue_near": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.27126953125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.27126953125
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_cue_casual": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.27857421875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.27857421875
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_q_near": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.2551611328125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.2551611328125
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_q_casual": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.2555908203125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.2555908203125
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_after": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.18326171875
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.18326171875
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_cold": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.0
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    },
+    "interrupted_end": {
+      "stable": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.23325439453125
+      },
+      "switch": {
+        "four": 0.0,
+        "eight": 0.0,
+        "gated": 0.0,
+        "flip": 0.0,
+        "single": 0.0,
+        "B": 0.0,
+        "A": 0.23325439453125
+      },
+      "balanced": 0.0,
+      "floor": 0.0,
+      "both_pairs": 0.0
+    }
+  }
+}

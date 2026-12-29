@@ -1,0 +1,557 @@
+{
+  "chains": 32,
+  "pairedMaps": 128,
+  "trainSteps": 384,
+  "switchAfter": 128,
+  "trainingFrames": 12288,
+  "occupiedFrames": 6154,
+  "mirrorMatches": 12800,
+  "records": [
+    {
+      "g": 0,
+      "name": "visible",
+      "normal": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      }
+    },
+    {
+      "g": 0,
+      "name": "masked",
+      "normal": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      }
+    },
+    {
+      "g": 0,
+      "name": "permuted",
+      "normal": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      }
+    },
+    {
+      "g": 8,
+      "name": "visible",
+      "normal": {
+        "n": 8192,
+        "right": 6802,
+        "pairs": 2706,
+        "ordered": 3968,
+        "accuracy": 0.830322265625,
+        "both": 0.66064453125,
+        "order": 0.96875,
+        "brier": 0.1345753055804611,
+        "gap": 0.3969774536936343
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 1390,
+        "pairs": 0,
+        "ordered": 116,
+        "accuracy": 0.169677734375,
+        "both": 0,
+        "order": 0.0283203125,
+        "brier": 0.5315527592740943,
+        "gap": -0.3969774536936343
+      }
+    },
+    {
+      "g": 8,
+      "name": "masked",
+      "normal": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      }
+    },
+    {
+      "g": 8,
+      "name": "permuted",
+      "normal": {
+        "n": 8192,
+        "right": 4518,
+        "pairs": 875,
+        "ordered": 2432,
+        "accuracy": 0.551513671875,
+        "both": 0.213623046875,
+        "order": 0.59375,
+        "brier": 0.27807316458072456,
+        "gap": 0.04896862854041985
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 3674,
+        "pairs": 453,
+        "ordered": 1664,
+        "accuracy": 0.448486328125,
+        "both": 0.110595703125,
+        "order": 0.40625,
+        "brier": 0.3270417931211442,
+        "gap": -0.04896862854041985
+      }
+    },
+    {
+      "g": 32,
+      "name": "visible",
+      "normal": {
+        "n": 8192,
+        "right": 7994,
+        "pairs": 3898,
+        "ordered": 4096,
+        "accuracy": 0.975830078125,
+        "both": 0.95166015625,
+        "order": 1,
+        "brier": 0.06450982703996866,
+        "gap": 0.6119526508356078
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 198,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.024169921875,
+        "both": 0,
+        "order": 0,
+        "brier": 0.6764624778755767,
+        "gap": -0.6119526508356078
+      }
+    },
+    {
+      "g": 32,
+      "name": "masked",
+      "normal": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      }
+    },
+    {
+      "g": 32,
+      "name": "permuted",
+      "normal": {
+        "n": 8192,
+        "right": 4115,
+        "pairs": 751,
+        "ordered": 2304,
+        "accuracy": 0.5023193359375,
+        "both": 0.183349609375,
+        "order": 0.5625,
+        "brier": 0.26712793622644265,
+        "gap": 0.004044897726368518
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 4077,
+        "pairs": 732,
+        "ordered": 1792,
+        "accuracy": 0.4976806640625,
+        "both": 0.1787109375,
+        "order": 0.4375,
+        "brier": 0.2711728339528108,
+        "gap": -0.004044897726368518
+      }
+    },
+    {
+      "g": 128,
+      "name": "visible",
+      "normal": {
+        "n": 8192,
+        "right": 8174,
+        "pairs": 4078,
+        "ordered": 4096,
+        "accuracy": 0.997802734375,
+        "both": 0.99560546875,
+        "order": 1,
+        "brier": 0.05474137607953456,
+        "gap": 0.6627349027103582
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 18,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.002197265625,
+        "both": 0,
+        "order": 0,
+        "brier": 0.7174762787898912,
+        "gap": -0.6627349027103582
+      }
+    },
+    {
+      "g": 128,
+      "name": "masked",
+      "normal": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      }
+    },
+    {
+      "g": 128,
+      "name": "permuted",
+      "normal": {
+        "n": 8192,
+        "right": 3785,
+        "pairs": 652,
+        "ordered": 1920,
+        "accuracy": 0.4620361328125,
+        "both": 0.1591796875,
+        "order": 0.46875,
+        "brier": 0.2599099978160327,
+        "gap": -0.012323277793793387
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 4407,
+        "pairs": 963,
+        "ordered": 2176,
+        "accuracy": 0.5379638671875,
+        "both": 0.235107421875,
+        "order": 0.53125,
+        "brier": 0.24758672002223986,
+        "gap": 0.012323277793793387
+      }
+    },
+    {
+      "g": 160,
+      "name": "visible",
+      "normal": {
+        "n": 8192,
+        "right": 8085,
+        "pairs": 3989,
+        "ordered": 4096,
+        "accuracy": 0.9869384765625,
+        "both": 0.973876953125,
+        "order": 1,
+        "brier": 0.09242904528962259,
+        "gap": 0.44884743327385046
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 107,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.0130615234375,
+        "both": 0,
+        "order": 0,
+        "brier": 0.5412764785634716,
+        "gap": -0.44884743327385046
+      }
+    },
+    {
+      "g": 160,
+      "name": "masked",
+      "normal": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      }
+    },
+    {
+      "g": 160,
+      "name": "permuted",
+      "normal": {
+        "n": 8192,
+        "right": 3864,
+        "pairs": 812,
+        "ordered": 1792,
+        "accuracy": 0.4716796875,
+        "both": 0.1982421875,
+        "order": 0.4375,
+        "brier": 0.2564996589100687,
+        "gap": -0.006976921547325146
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 4328,
+        "pairs": 1044,
+        "ordered": 2304,
+        "accuracy": 0.5283203125,
+        "both": 0.2548828125,
+        "order": 0.5625,
+        "brier": 0.24952273736274402,
+        "gap": 0.006976921547325146
+      }
+    },
+    {
+      "g": 256,
+      "name": "visible",
+      "normal": {
+        "n": 8192,
+        "right": 4558,
+        "pairs": 589,
+        "ordered": 2560,
+        "accuracy": 0.556396484375,
+        "both": 0.143798828125,
+        "order": 0.625,
+        "brier": 0.24683079106479766,
+        "gap": 0.008339310326293627
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 3634,
+        "pairs": 127,
+        "ordered": 1536,
+        "accuracy": 0.443603515625,
+        "both": 0.031005859375,
+        "order": 0.375,
+        "brier": 0.25517010139109053,
+        "gap": -0.008339310326293627
+      }
+    },
+    {
+      "g": 256,
+      "name": "masked",
+      "normal": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      }
+    },
+    {
+      "g": 256,
+      "name": "permuted",
+      "normal": {
+        "n": 8192,
+        "right": 3763,
+        "pairs": 828,
+        "ordered": 1664,
+        "accuracy": 0.4593505859375,
+        "both": 0.2021484375,
+        "order": 0.40625,
+        "brier": 0.2516856619477144,
+        "gap": -0.00033367058892687547
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 4429,
+        "pairs": 1161,
+        "ordered": 2432,
+        "accuracy": 0.5406494140625,
+        "both": 0.283447265625,
+        "order": 0.59375,
+        "brier": 0.25135199135878794,
+        "gap": 0.00033367058892687547
+      }
+    },
+    {
+      "g": 384,
+      "name": "visible",
+      "normal": {
+        "n": 8192,
+        "right": 249,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.0303955078125,
+        "both": 0,
+        "order": 0,
+        "brier": 0.3927476220943031,
+        "gap": -0.24500315679061707
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 7943,
+        "pairs": 3847,
+        "ordered": 4096,
+        "accuracy": 0.9696044921875,
+        "both": 0.939208984375,
+        "order": 1,
+        "brier": 0.14774446530368565,
+        "gap": 0.24500315679061707
+      }
+    },
+    {
+      "g": 384,
+      "name": "masked",
+      "normal": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 4096,
+        "pairs": 0,
+        "ordered": 0,
+        "accuracy": 0.5,
+        "both": 0,
+        "order": 0,
+        "brier": 0.25,
+        "gap": 0
+      }
+    },
+    {
+      "g": 384,
+      "name": "permuted",
+      "normal": {
+        "n": 8192,
+        "right": 4427,
+        "pairs": 1002,
+        "ordered": 2432,
+        "accuracy": 0.5404052734375,
+        "both": 0.24462890625,
+        "order": 0.59375,
+        "brier": 0.2472802816833188,
+        "gap": 0.007729008758082099
+      },
+      "reversed": {
+        "n": 8192,
+        "right": 3765,
+        "pairs": 671,
+        "ordered": 1664,
+        "accuracy": 0.4595947265625,
+        "both": 0.163818359375,
+        "order": 0.40625,
+        "brier": 0.2550092904414008,
+        "gap": -0.007729008758082099
+      }
+    }
+  ]
+}

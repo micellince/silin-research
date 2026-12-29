@@ -1,0 +1,376 @@
+{
+  "all_routes_smaller": true,
+  "previous_trit_change": 0.17838541666666666,
+  "B": {
+    "explicit": {
+      "total": 480,
+      "endpoint_tie": 0,
+      "opposite": {
+        "n": 321,
+        "both_long": 286,
+        "both_short": 1,
+        "split": 34,
+        "any_tie": 0,
+        "directed_long": 606,
+        "directed_short": 36,
+        "directed_tied": 0
+      },
+      "strong_opposite": {
+        "n": 233,
+        "both_long": 231,
+        "both_short": 0,
+        "split": 2,
+        "any_tie": 0,
+        "directed_long": 464,
+        "directed_short": 2,
+        "directed_tied": 0
+      },
+      "same": {
+        "n": 159,
+        "any_reversal": 33,
+        "any_tie": 0,
+        "both_unchanged": 126
+      },
+      "absolute_means": {
+        "short": 0.0099638365667414,
+        "long": 0.1438303910586175,
+        "interaction": 0.028824703171978584,
+        "original_difference": 0.14430467414801137
+      },
+      "fraction_trits_changed": {
+        "short": 0.06443277994791667,
+        "long": 0.281689453125
+      },
+      "by_seed": [
+        {
+          "n": 60,
+          "both_long": 57,
+          "both_short": 0,
+          "split": 3,
+          "any_tie": 0,
+          "directed_long": 117,
+          "directed_short": 3,
+          "directed_tied": 0
+        },
+        {
+          "n": 66,
+          "both_long": 57,
+          "both_short": 0,
+          "split": 9,
+          "any_tie": 0,
+          "directed_long": 123,
+          "directed_short": 9,
+          "directed_tied": 0
+        },
+        {
+          "n": 66,
+          "both_long": 58,
+          "both_short": 1,
+          "split": 7,
+          "any_tie": 0,
+          "directed_long": 123,
+          "directed_short": 9,
+          "directed_tied": 0
+        },
+        {
+          "n": 72,
+          "both_long": 67,
+          "both_short": 0,
+          "split": 5,
+          "any_tie": 0,
+          "directed_long": 139,
+          "directed_short": 5,
+          "directed_tied": 0
+        },
+        {
+          "n": 57,
+          "both_long": 47,
+          "both_short": 0,
+          "split": 10,
+          "any_tie": 0,
+          "directed_long": 104,
+          "directed_short": 10,
+          "directed_tied": 0
+        }
+      ]
+    },
+    "implicit": {
+      "total": 480,
+      "endpoint_tie": 0,
+      "opposite": {
+        "n": 296,
+        "both_long": 270,
+        "both_short": 2,
+        "split": 24,
+        "any_tie": 0,
+        "directed_long": 564,
+        "directed_short": 28,
+        "directed_tied": 0
+      },
+      "strong_opposite": {
+        "n": 209,
+        "both_long": 203,
+        "both_short": 1,
+        "split": 5,
+        "any_tie": 0,
+        "directed_long": 411,
+        "directed_short": 7,
+        "directed_tied": 0
+      },
+      "same": {
+        "n": 184,
+        "any_reversal": 45,
+        "any_tie": 0,
+        "both_unchanged": 139
+      },
+      "absolute_means": {
+        "short": 0.0117095860401349,
+        "long": 0.12438944505779871,
+        "interaction": 0.029649798968256407,
+        "original_difference": 0.12190567705973895
+      },
+      "fraction_trits_changed": {
+        "short": 0.07071533203125,
+        "long": 0.2783406575520833
+      },
+      "by_seed": [
+        {
+          "n": 52,
+          "both_long": 50,
+          "both_short": 0,
+          "split": 2,
+          "any_tie": 0,
+          "directed_long": 102,
+          "directed_short": 2,
+          "directed_tied": 0
+        },
+        {
+          "n": 55,
+          "both_long": 47,
+          "both_short": 0,
+          "split": 8,
+          "any_tie": 0,
+          "directed_long": 102,
+          "directed_short": 8,
+          "directed_tied": 0
+        },
+        {
+          "n": 64,
+          "both_long": 60,
+          "both_short": 0,
+          "split": 4,
+          "any_tie": 0,
+          "directed_long": 124,
+          "directed_short": 4,
+          "directed_tied": 0
+        },
+        {
+          "n": 66,
+          "both_long": 61,
+          "both_short": 1,
+          "split": 4,
+          "any_tie": 0,
+          "directed_long": 126,
+          "directed_short": 6,
+          "directed_tied": 0
+        },
+        {
+          "n": 59,
+          "both_long": 52,
+          "both_short": 1,
+          "split": 6,
+          "any_tie": 0,
+          "directed_long": 110,
+          "directed_short": 8,
+          "directed_tied": 0
+        }
+      ]
+    }
+  },
+  "C": {
+    "explicit": {
+      "total": 480,
+      "endpoint_tie": 0,
+      "opposite": {
+        "n": 349,
+        "both_long": 330,
+        "both_short": 0,
+        "split": 19,
+        "any_tie": 0,
+        "directed_long": 679,
+        "directed_short": 19,
+        "directed_tied": 0
+      },
+      "strong_opposite": {
+        "n": 305,
+        "both_long": 295,
+        "both_short": 0,
+        "split": 10,
+        "any_tie": 0,
+        "directed_long": 600,
+        "directed_short": 10,
+        "directed_tied": 0
+      },
+      "same": {
+        "n": 131,
+        "any_reversal": 33,
+        "any_tie": 0,
+        "both_unchanged": 98
+      },
+      "absolute_means": {
+        "short": 0.010571233729837804,
+        "long": 0.20272804777547837,
+        "interaction": 0.03466972174549423,
+        "original_difference": 0.2022846861824233
+      },
+      "fraction_trits_changed": {
+        "short": 0.06337890625,
+        "long": 0.37097574869791666
+      },
+      "by_seed": [
+        {
+          "n": 68,
+          "both_long": 63,
+          "both_short": 0,
+          "split": 5,
+          "any_tie": 0,
+          "directed_long": 131,
+          "directed_short": 5,
+          "directed_tied": 0
+        },
+        {
+          "n": 73,
+          "both_long": 67,
+          "both_short": 0,
+          "split": 6,
+          "any_tie": 0,
+          "directed_long": 140,
+          "directed_short": 6,
+          "directed_tied": 0
+        },
+        {
+          "n": 80,
+          "both_long": 77,
+          "both_short": 0,
+          "split": 3,
+          "any_tie": 0,
+          "directed_long": 157,
+          "directed_short": 3,
+          "directed_tied": 0
+        },
+        {
+          "n": 64,
+          "both_long": 61,
+          "both_short": 0,
+          "split": 3,
+          "any_tie": 0,
+          "directed_long": 125,
+          "directed_short": 3,
+          "directed_tied": 0
+        },
+        {
+          "n": 64,
+          "both_long": 62,
+          "both_short": 0,
+          "split": 2,
+          "any_tie": 0,
+          "directed_long": 126,
+          "directed_short": 2,
+          "directed_tied": 0
+        }
+      ]
+    },
+    "implicit": {
+      "total": 480,
+      "endpoint_tie": 0,
+      "opposite": {
+        "n": 347,
+        "both_long": 327,
+        "both_short": 0,
+        "split": 20,
+        "any_tie": 0,
+        "directed_long": 674,
+        "directed_short": 20,
+        "directed_tied": 0
+      },
+      "strong_opposite": {
+        "n": 291,
+        "both_long": 289,
+        "both_short": 0,
+        "split": 2,
+        "any_tie": 0,
+        "directed_long": 580,
+        "directed_short": 2,
+        "directed_tied": 0
+      },
+      "same": {
+        "n": 133,
+        "any_reversal": 32,
+        "any_tie": 0,
+        "both_unchanged": 101
+      },
+      "absolute_means": {
+        "short": 0.011629327077478695,
+        "long": 0.1831802197255272,
+        "interaction": 0.0312037999119111,
+        "original_difference": 0.17983790508452077
+      },
+      "fraction_trits_changed": {
+        "short": 0.063330078125,
+        "long": 0.35161946614583334
+      },
+      "by_seed": [
+        {
+          "n": 61,
+          "both_long": 60,
+          "both_short": 0,
+          "split": 1,
+          "any_tie": 0,
+          "directed_long": 121,
+          "directed_short": 1,
+          "directed_tied": 0
+        },
+        {
+          "n": 74,
+          "both_long": 67,
+          "both_short": 0,
+          "split": 7,
+          "any_tie": 0,
+          "directed_long": 141,
+          "directed_short": 7,
+          "directed_tied": 0
+        },
+        {
+          "n": 79,
+          "both_long": 74,
+          "both_short": 0,
+          "split": 5,
+          "any_tie": 0,
+          "directed_long": 153,
+          "directed_short": 5,
+          "directed_tied": 0
+        },
+        {
+          "n": 71,
+          "both_long": 67,
+          "both_short": 0,
+          "split": 4,
+          "any_tie": 0,
+          "directed_long": 138,
+          "directed_short": 4,
+          "directed_tied": 0
+        },
+        {
+          "n": 62,
+          "both_long": 59,
+          "both_short": 0,
+          "split": 3,
+          "any_tie": 0,
+          "directed_long": 121,
+          "directed_short": 3,
+          "directed_tied": 0
+        }
+      ]
+    }
+  }
+}

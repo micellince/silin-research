@@ -1,0 +1,16 @@
+{
+  "main": {
+    "n": 639,
+    "blocked": 115,
+    "different": 470,
+    "same": 54,
+    "sleepingInWay": 32
+  },
+  "holdout": {
+    "n": 300,
+    "blocked": 68,
+    "different": 211,
+    "same": 21,
+    "sleepingInWay": 15
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "incoming_fact": {
+    "probes": 3600,
+    "cells": 3686400,
+    "changed_by_answer": 1345195,
+    "known": {
+      "errors": 1345195,
+      "error_rate": 0.3649074978298611,
+      "gain": 0.0,
+      "recovered": 0,
+      "recovery": 0.0,
+      "damaged": 0,
+      "damage": 0.0,
+      "content_cos": 0.0
+    },
+    "last": {
+      "errors": 1363030,
+      "error_rate": 0.3697455512152778,
+      "gain": -0.004838053385416667,
+      "recovered": 380511,
+      "recovery": 0.28286679626373873,
+      "damaged": 398346,
+      "damage": 0.17014571556100383,
+      "content_cos": 0.10711461479299053
+    },
+    "mean": {
+      "errors": 1366804,
+      "error_rate": 0.3707693142361111,
+      "gain": -0.00586181640625,
+      "recovered": 458852,
+      "recovery": 0.3411044495407729,
+      "damaged": 480461,
+      "damage": 0.20521953438507093,
+      "content_cos": 0.13735276086420414
+    },
+    "predict": {
+      "errors": 1310617,
+      "error_rate": 0.35552761501736113,
+      "gain": 0.0093798828125,
+      "recovered": 507539,
+      "recovery": 0.37729771520114186,
+      "damaged": 472961,
+      "damage": 0.20201605583449547,
+      "content_cos": 0.20350728167454993
+    },
+    "per_seed_gain": [
+      0.009861924913194445,
+      0.013749186197916667,
+      0.007066514756944444,
+      0.007356770833333333,
+      0.00886501736111111
+    ]
+  },
+  "incoming_habit": {
+    "probes": 1920,
+    "cells": 1966080,
+    "changed_by_answer": 721632,
+    "known": {
+      "errors": 721632,
+      "error_rate": 0.367041015625,
+      "gain": 0.0,
+      "recovered": 0,
+      "recovery": 0.0,
+      "damaged": 0,
+      "damage": 0.0,
+      "content_cos": 0.0
+    },
+    "last": {
+      "errors": 728040,
+      "error_rate": 0.37030029296875,
+      "gain": -0.00325927734375,
+      "recovered": 212034,
+      "recovery": 0.29382566183317815,
+      "damaged": 218442,
+      "damage": 0.17553324847643292,
+      "content_cos": 0.11594381387289719
+    },
+    "mean": {
+      "errors": 636653,
+      "error_rate": 0.3238184611002604,
+      "gain": 0.04322255452473958,
+      "recovered": 316971,
+      "recovery": 0.43924188506052947,
+      "damaged": 231992,
+      "damage": 0.1864216102239708,
+      "content_cos": 0.3526246488387449
+    },
+    "predict": {
+      "errors": 628402,
+      "error_rate": 0.31962178548177084,
+      "gain": 0.047419230143229164,
+      "recovered": 344360,
+      "recovery": 0.4771961332091703,
+      "damaged": 251130,
+      "damage": 0.20180031628481063,
+      "content_cos": 0.3725850811457544
+    },
+    "per_seed_gain": [
+      0.05031585693359375,
+      0.035430908203125,
+      0.045071919759114586,
+      0.054840087890625,
+      0.0514373779296875
+    ]
+  },
+  "exact": {
+    "probes": 2400,
+    "cells": 2457600,
+    "changed_by_answer": 889273,
+    "known": {
+      "errors": 889273,
+      "error_rate": 0.36184611002604167,
+      "gain": 0.0,
+      "recovered": 0,
+      "recovery": 0.0,
+      "damaged": 0,
+      "damage": 0.0,
+      "content_cos": 0.0,
+      "swap_error": 0.36184529622395833,
+      "closer": 1166,
+      "same_distance": 43
+    },
+    "last": {
+      "errors": 919440,
+      "error_rate": 0.37412109375,
+      "gain": -0.012274983723958334,
+      "recovered": 246025,
+      "recovery": 0.27665857391374754,
+      "damaged": 276192,
+      "damage": 0.17610613092805263,
+      "content_cos": 0.053567515893597095,
+      "swap_error": 0.37416666666666665,
+      "closer": 1182,
+      "same_distance": 32
+    },
+    "mean": {
+      "errors": 867500,
+      "error_rate": 0.3529866536458333,
+      "gain": 0.008859456380208333,
+      "recovered": 341630,
+      "recovery": 0.38416774151469796,
+      "damaged": 319857,
+      "damage": 0.20394790117112058,
+      "content_cos": 0.19259502323303798,
+      "swap_error": 0.352962646484375,
+      "closer": 1184,
+      "same_distance": 41
+    },
+    "predict": {
+      "errors": 241888,
+      "error_rate": 0.09842447916666666,
+      "gain": 0.263421630859375,
+      "recovered": 762677,
+      "recovery": 0.8576410168755826,
+      "damaged": 115292,
+      "damage": 0.07351273044460753,
+      "content_cos": 0.9388152376925334,
+      "swap_error": 0.3010127766927083,
+      "closer": 2400,
+      "same_distance": 0
+    },
+    "per_seed_gain": [
+      0.26611328125,
+      0.2714111328125,
+      0.26452229817708334,
+      0.255438232421875,
+      0.2596232096354167
+    ]
+  },
+  "near": {
+    "probes": 2400,
+    "cells": 2457600,
+    "changed_by_answer": 890996,
+    "known": {
+      "errors": 890996,
+      "error_rate": 0.36254720052083333,
+      "gain": 0.0,
+      "recovered": 0,
+      "recovery": 0.0,
+      "damaged": 0,
+      "damage": 0.0,
+      "content_cos": 0.0,
+      "swap_error": 0.36252522786458335,
+      "closer": 1171,
+      "same_distance": 62
+    },
+    "last": {
+      "errors": 921044,
+      "error_rate": 0.3747737630208333,
+      "gain": -0.0122265625,
+      "recovered": 247226,
+      "recovery": 0.27747150380024155,
+      "damaged": 277274,
+      "damage": 0.17699048387467414,
+      "content_cos": 0.053567515893597095,
+      "swap_error": 0.37467366536458335,
+      "closer": 1174,
+      "same_distance": 40
+    },
+    "mean": {
+      "errors": 868039,
+      "error_rate": 0.35320597330729164,
+      "gain": 0.009341227213541666,
+      "recovered": 342932,
+      "recovery": 0.3848861274349155,
+      "damaged": 319975,
+      "damage": 0.2042475316033918,
+      "content_cos": 0.19259502323303798,
+      "swap_error": 0.35323689778645834,
+      "closer": 1186,
+      "same_distance": 32
+    },
+    "predict": {
+      "errors": 425947,
+      "error_rate": 0.17331827799479166,
+      "gain": 0.18922892252604168,
+      "recovered": 658378,
+      "recovery": 0.7389236315314547,
+      "damaged": 193329,
+      "damage": 0.12340642561872688,
+      "content_cos": 0.8141915892697802,
+      "swap_error": 0.2936905924479167,
+      "closer": 2388,
+      "same_distance": 0
+    },
+    "per_seed_gain": [
+      0.189947509765625,
+      0.1994384765625,
+      0.18983357747395832,
+      0.182330322265625,
+      0.1845947265625
+    ]
+  },
+  "casual": {
+    "probes": 2400,
+    "cells": 2457600,
+    "changed_by_answer": 893476,
+    "known": {
+      "errors": 893476,
+      "error_rate": 0.3635563151041667,
+      "gain": 0.0,
+      "recovered": 0,
+      "recovery": 0.0,
+      "damaged": 0,
+      "damage": 0.0,
+      "content_cos": 0.0,
+      "swap_error": 0.3635994466145833,
+      "closer": 1182,
+      "same_distance": 54
+    },
+    "last": {
+      "errors": 920716,
+      "error_rate": 0.37464029947916666,
+      "gain": -0.011083984375,
+      "recovered": 249250,
+      "recovery": 0.2789666426406529,
+      "damaged": 276490,
+      "damage": 0.17676987246535442,
+      "content_cos": 0.053567515893597095,
+      "swap_error": 0.374617919921875,
+      "closer": 1191,
+      "same_distance": 31
+    },
+    "mean": {
+      "errors": 869738,
+      "error_rate": 0.3538972981770833,
+      "gain": 0.009659016927083333,
+      "recovered": 343570,
+      "recovery": 0.3845318732680005,
+      "damaged": 319832,
+      "damage": 0.204479951717383,
+      "content_cos": 0.19259502323303798,
+      "swap_error": 0.3538688151041667,
+      "closer": 1185,
+      "same_distance": 31
+    },
+    "predict": {
+      "errors": 641868,
+      "error_rate": 0.2611767578125,
+      "gain": 0.10237955729166667,
+      "recovered": 520333,
+      "recovery": 0.5823693081851108,
+      "damaged": 268725,
+      "damage": 0.17180543230587855,
+      "content_cos": 0.569985093414031,
+      "swap_error": 0.327799072265625,
+      "closer": 2275,
+      "same_distance": 5
+    },
+    "per_seed_gain": [
+      0.10282796223958333,
+      0.10687255859375,
+      0.10712687174479167,
+      0.09400227864583334,
+      0.101068115234375
+    ]
+  },
+  "near_unknown": {
+    "probes": 1200,
+    "changed_from_known": {
+      "known": 0.0,
+      "last": 0.2920613606770833,
+      "mean": 0.33671875,
+      "predict": 0.3526204427083333
+    }
+  },
+  "far_unknown": {
+    "probes": 1200,
+    "changed_from_known": {
+      "known": 0.0,
+      "last": 0.29386555989583335,
+      "mean": 0.33824462890625,
+      "predict": 0.35502278645833335
+    }
+  }
+}

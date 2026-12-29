@@ -1,0 +1,294 @@
+<div id="silin-39-branches">
+  <style>
+    #silin-39-branches{display:grid;gap:12px;color:var(--foreground);container-type:inline-size}
+    #silin-39-branches .d39-sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    #silin-39-branches .d39-lane{display:grid;gap:5px;min-width:0;align-content:start}
+    #silin-39-branches .d39-lane header,#silin-39-branches .d39-index{display:flex;flex-wrap:wrap;gap:5px 12px;justify-content:space-between;align-items:baseline}
+    #silin-39-branches .d39-key{display:flex;gap:4px 13px;flex-wrap:wrap;align-items:center}
+    #silin-39-branches .d39-key span{display:inline-flex;align-items:center;gap:5px}
+    #silin-39-branches .d39-key i{width:9px;height:9px;border-radius:50%;display:inline-block}
+    #silin-39-branches .d39-lane canvas{display:block;box-sizing:border-box;width:100%;height:auto;aspect-ratio:1.55;border-radius:8px}
+    #silin-39-branches .d39-lane strong{font-weight:500}
+    #silin-39-branches .d39-k{font-weight:500;color:var(--viz-series-1)}
+    #silin-39-branches .d39-plot{position:relative}
+    #silin-39-branches .d39-which{max-width:min(100%,435px)}
+    #silin-39-branches .d39-field{display:grid;gap:6px}
+    #silin-39-branches .d39-plot .d39-key{padding-top:9px}
+    #silin-39-branches .d39-facts{font-variant-numeric:tabular-nums;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    #silin-39-branches .d39-th{display:flex;flex-wrap:wrap;gap:3px 9px;justify-content:space-between}
+    #silin-39-branches .d39-more{padding-top:8px;border-top:1px solid var(--border)}
+    #silin-39-branches .d39-more summary{font-weight:500}
+    #silin-39-branches .d39-more[open] summary{margin-bottom:8px}
+    #silin-39-branches .d39-which h3{margin-bottom:6px}
+    #silin-39-branches .d39-probe{display:none}
+    @container (max-width:510px){
+      #silin-39-branches .d39-sides,#silin-39-branches .d39-facts{grid-template-columns:minmax(0,1fr);gap:12px}
+      #silin-39-branches .d39-lane canvas{aspect-ratio:2.14}
+    }
+  </style>
+  <div class="d39-which">
+    <h3>同一个亲代，两段经历</h3>
+    <label class="form-label">
+      <span class="sr-only">选择地图和分叉事件</span>
+      <select id="d39-pick" class="form-select"></select>
+    </label>
+  </div>
+  <div class="d39-field">
+    <label class="d39-index tabular-nums" for="d39-range">
+      <span id="d39-time"></span><span class="text-small" id="d39-phase"></span>
+    </label>
+    <input type="range" id="d39-range" class="form-range" min="0" max="1" value="0" step="1">
+    <div class="viz-controls">
+      <button class="btn btn-primary" id="d39-play" type="button">播放</button>
+      <button class="btn" id="d39-earlier" type="button" aria-label="上一拍">−1</button>
+      <button class="btn" id="d39-later" type="button" aria-label="下一拍">+1</button>
+      <button class="btn" id="d39-birth" type="button">出生</button>
+      <button class="btn" id="d39-fork" type="button">改选</button>
+      <button class="btn" id="d39-hit" type="button">下次触球</button>
+    </div>
+  </div>
+  <div class="d39-plot">
+    <div class="d39-sides">
+      <div class="d39-lane">
+        <header><strong id="d39-condition0"></strong><span class="text-small tabular-nums" id="d39-e0"></span></header>
+        <canvas id="d39-map0" role="img" aria-label="实验分支"></canvas>
+        <div class="d39-index"><span class="d39-k" id="d39-next0"></span><span class="text-small" id="d39-eye0"></span></div>
+        <div class="text-small tabular-nums" id="d39-got0"></div>
+      </div>
+      <div class="d39-lane">
+        <header><strong id="d39-condition1"></strong><span class="text-small tabular-nums" id="d39-e1"></span></header>
+        <canvas id="d39-map1" role="img" aria-label="对照分支"></canvas>
+        <div class="d39-index"><span class="d39-k" id="d39-next1"></span><span class="text-small" id="d39-eye1"></span></div>
+        <div class="text-small tabular-nums" id="d39-got1"></div>
+      </div>
+    </div>
+    <div class="d39-key text-small">
+      <span><i style="background:var(--viz-series-1)"></i>亲代</span>
+      <span><i style="background:var(--viz-series-2)"></i>幼崽</span>
+      <span><i style="background:var(--purple);border-radius:2px;transform:rotate(45deg)"></i>紫球</span>
+      <span><i style="background:var(--green);border-radius:2px"></i>稳定球</span>
+      <span><i style="background:var(--muted-foreground)"></i>无效球</span>
+      <span>蓝圈为目标格</span>
+    </div>
+  </div>
+  <details class="d39-more" id="d39-more">
+    <summary class="cursor-interaction" id="d39-hint">分叉时的评分</summary>
+    <div class="d39-facts text-small">
+      <div id="d39-why0"></div><div id="d39-why1"></div>
+    </div>
+  </details>
+  <div class="sr-only" aria-live="polite" id="d39-say"></div>
+  <div class="d39-probe" aria-hidden="true"></div>
+  <script>
+  (()=>{
+    const root=document.getElementById('silin-39-branches')
+    const by=id=>root.querySelector('#d39-'+id)
+    const list=__SILIN_SCENES__
+    const picker=by('pick'),slider=by('range'),play=by('play')
+    const labels={P:'去紫球',G:'去稳定球',B:'去无效球',S:'停留',F:'前进',L:'左转',R:'右转',Z:'小睡',X:'恢复'}
+    const moves={S:'停留',F:'前进',L:'左转',R:'右转',Z:'小睡',X:'恢复'}
+    const food={P:'紫球',G:'稳定球',B:'无效球'}
+    const dir=[[1,0],[0,1],[-1,0],[0,-1]]
+    const at=p=>[p%31,Math.floor(p/31)], cap=(v,l,h)=>Math.min(h,Math.max(l,v))
+    const plus=n=>n>0?'+'+n:n<0?'−'+Math.abs(n):'0'
+    const probe=root.querySelector('.d39-probe')
+    function palette(){
+      const v={}
+      for(const k of ['foreground','background','muted-foreground','border','viz-series-1','viz-series-2','purple','green']){
+        probe.style.color='var(--'+k+')'
+        v[k]=getComputedStyle(probe).color
+      }
+      return v
+    }
+    let scene=list[0],n=0,clock=null,ink=palette()
+    list.forEach(({id,name},i)=>picker.add(new Option(id+'  ·  '+name,String(i))))
+    const label=(b,i)=>scene.mode==='past'?(i?'始终看不见幼崽':'仅前 45 拍可见'):(i?'只遮住改选这帧':'全程正常视觉')
+    function planned(p,d,s){
+      const a=[p]
+      for(const k of s){
+        if(k==='F'){p+=dir[d][0]+dir[d][1]*31;a.push(p)}
+        if(k==='L'||k==='R')d=(d+(k==='L'?3:1))%4
+      }
+      return a
+    }
+    function camera(w,h){
+      const ps=scene.branches.flatMap(b=>{
+        const [p,c]=b.frames[n-scene.begin]
+        const q=[p[0]]
+        if(c&&Math.abs(p[0]%31-c[0]%31)<=7&&Math.abs(Math.floor(p[0]/31)-Math.floor(c[0]/31))<=6)q.push(c[0])
+        const z=b.decisions.find(i=>i[0]===n)
+        if(z)q.push(...planned(p[0],p[1],z[2]))
+        return q.map(at)
+      })
+      const u=ps.map(q=>q[0]),v=ps.map(q=>q[1])
+      const dx=Math.max(...u)-Math.min(...u),dy=Math.max(...v)-Math.min(...v)
+      const k=Math.min(w/Math.min(31,Math.max(17,dx+8)),h/Math.min(21,Math.max(11,dy+7)))
+      const offset=(x,size,view)=>view>=size?(size-view)/2:cap((Math.max(...x)+Math.min(...x)+1-view)/2,0,size-view)
+      return [k,offset(u,31,w/k),offset(v,21,h/k)]
+    }
+    function paint(b,i){
+      const canvas=by('map'+i),bound=canvas.getBoundingClientRect(),w=bound.width,h=bound.height
+      if(w<1||h<1)return
+      const ratio=Math.min(3,window.devicePixelRatio||1)
+      canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio)
+      const g=canvas.getContext('2d')
+      g.setTransform(ratio,0,0,ratio,0,0)
+      const [k,ox,oy]=camera(w,h)
+      const xy=p=>[(p%31-ox+.5)*k,(Math.floor(p/31)-oy+.5)*k]
+      const [parent,child,visible,items]=b.frames[n-scene.begin]
+      const blue=ink['viz-series-1'],amber=ink['viz-series-2'],bg=ink.background,fg=ink.foreground
+      const move=(p)=>{g.save();g.translate(...xy(p))}
+      function disc(r,fill,alpha=1){
+        g.globalAlpha=alpha;g.fillStyle=fill;g.beginPath();g.arc(0,0,r,0,Math.PI*2);g.fill();g.globalAlpha=1
+      }
+      g.fillStyle=bg;g.fillRect(0,0,w,h)
+      g.fillStyle=fg;g.globalAlpha=.046;g.fillRect(0,0,w,h);g.globalAlpha=1
+      g.beginPath();g.rect(-ox*k,-oy*k,31*k,21*k);g.clip()
+      move(parent[0]);disc(5*k,blue,.065);g.restore()
+      g.fillStyle=ink['muted-foreground'];g.globalAlpha=.32
+      for(const cell of scene.wall){
+        const [x,y]=xy(cell);g.beginPath();g.roundRect(x-k*.465,y-k*.465,k*.93,k*.93,k*.12);g.fill()
+      }
+      g.globalAlpha=.2
+      for(let j=0;j<651;j++){const [x,y]=xy(j);g.fillRect(x-.5,y-.5,1,1)}
+      g.globalAlpha=1
+      const trail=(path,c,alpha,width,dash=[])=>{
+        if(path.length<2)return
+        g.save();g.strokeStyle=c;g.globalAlpha=alpha;g.lineJoin='round';g.lineCap='round';g.lineWidth=width;g.setLineDash(dash)
+        g.beginPath();path.forEach((p,m)=>m?g.lineTo(...xy(p)):g.moveTo(...xy(p)));g.stroke();g.restore()
+      }
+      trail(b.frames.slice(Math.max(0,n-scene.begin-17),n-scene.begin+1).map(s=>s[0][0]),blue,.38,k*.2)
+      const d=b.decisions.find(x=>x[0]===n)
+      if(d){
+        const path=planned(parent[0],parent[1],d[2])
+        if(path.length>1){
+          trail(path,blue,1,k*.13,[k*.16,k*.22])
+          move(path.at(-1));g.strokeStyle=blue;g.lineWidth=k*.1;g.beginPath();g.arc(0,0,k*.445,0,Math.PI*2);g.stroke();g.restore()
+        }
+      }
+      scene.items.forEach(([p,c],j)=>{
+        if(items[j]!=='1')return
+        move(p)
+        if(c==='B')disc(k*.18,ink['muted-foreground'],.7)
+        else{
+          if(c==='P')g.rotate(Math.PI*.25)
+          g.fillStyle=ink[c==='P'?'purple':'green'];g.beginPath();g.roundRect(-k*.285,-k*.285,k*.57,k*.57,k*.11);g.fill()
+          g.fillStyle=bg
+          if(c==='P')disc(k*.073,bg)
+          else{g.fillRect(-k*.18,-k*.055,k*.36,k*.11);g.fillRect(-k*.055,-k*.18,k*.11,k*.36)}
+        }
+        g.restore()
+      })
+      if(child){
+        move(child[0]);disc(.40*k,bg);disc(.34*k,amber)
+        if(visible<0)disc(.21*k,bg)
+        g.restore()
+      }
+      move(parent[0])
+      if(parent[4]!=='-')disc(.78*k,ink[parent[4]==='P'?'purple':parent[4]==='G'?'green':'muted-foreground'],.36)
+      disc(k*.49,bg);disc(k*.425,blue);g.rotate(parent[1]*Math.PI/2)
+      g.beginPath();g.moveTo(k*.28,0);g.lineTo(-k*.16,-k*.2);g.lineTo(-k*.16,k*.2);g.closePath();g.fillStyle=bg;g.fill();g.restore()
+    }
+    function nextHit(){
+      const ticks=scene.branches.flatMap(x=>x.contacts.map(v=>v[0])).filter(t=>t>n)
+      return Math.min(...ticks,scene.end)
+    }
+    function fill(){
+      by('hint').textContent='第 '+scene.t+' 拍结束时的候选评分'
+      scene.branches.forEach((b,i)=>{
+        const title=label(b,i)
+        by('condition'+i).textContent=title
+        const sheet=by('why'+i)
+        sheet.replaceChildren()
+        const top=document.createElement('strong')
+        top.textContent=title+' · '+b.why
+        sheet.append(top)
+        for(const [type,seq,value,taken] of b.values){
+          const row=document.createElement('div');row.className='d39-th'
+          const left=document.createElement('span'),right=document.createElement('span')
+          left.textContent=labels[type]+(seq.length>1?'（'+seq.length+' 拍）':'')+(taken?' ✓':'')
+          right.textContent=value.toFixed(5).replace('-','−')
+          if(taken)row.classList.add('d39-k')
+          row.append(left,right);sheet.append(row)
+        }
+      })
+      by('birth').textContent='出生'
+    }
+    function render(announce=false){
+      const t=scene.t,birth=scene.birth
+      slider.value=String(n)
+      by('time').textContent='世界第 '+n+' 拍 · '+(n<birth?'出生前':n===birth?'出生时':'出生后 '+(n-birth)+' 拍')
+      by('phase').textContent=n===t?'此刻选路，下一拍执行':n<t?'距改选 '+(t-n)+' 拍':'改选后 '+(n-t)+' 拍'
+      by('earlier').disabled=n<=scene.begin
+      by('later').disabled=n>=scene.end
+      by('hit').disabled=!scene.branches.some(b=>b.contacts.some(a=>a[0]>n))
+      const say=[]
+      scene.branches.forEach((b,i)=>{
+        const [p,c,eye]=b.frames[n-scene.begin]
+        const action=b.decisions.find(x=>x[0]===n)
+        const what=action?(action[3]==='评分'?'选定 · ':action[3]==='自发运动'?'自发 · ':'游走 · ')+labels[action[1]]:p[6]?'遇阻':'本拍 · '+(moves[p[2]]||'静止')
+        const seen=!c?'尚未出生':eye>=0?'信号可见':'无幼崽信号'
+        const contact=b.contacts.filter(x=>x[0]<=n).at(-1)
+        const got=n<t?'尚未改选':contact?'最近触球 · '+contact[0]+' 拍 '+food[contact[1]]+' '+plus(contact[2]):'改选后尚未触球'
+        by('e'+i).textContent='体力 '+p[3].toFixed(1)
+        by('next'+i).textContent=what
+        by('eye'+i).textContent=seen
+        by('got'+i).textContent=got
+        const s=label(b,i)+'，'+what+'，'+seen+'，'+got
+        by('map'+i).setAttribute('aria-label',s)
+        say.push(s);paint(b,i)
+      })
+      if(announce)by('say').textContent=by('time').textContent+'。'+say.join('。')
+    }
+    const save=()=>window.openai?.setWidgetState?.({
+      modelContent:{world:scene.id,step:n,decisionAt:scene.t},privateContent:{scores:by('more').open}
+    }).catch(()=>{})
+    function pause(){
+      if(clock!==null)clearInterval(clock)
+      clock=null;play.textContent=n>=scene.end?'重播':'播放'
+    }
+    function jump(t){
+      n=cap(t,scene.begin,scene.end);pause();render(true);save()
+    }
+    function select(i,t){
+      scene=list[i];picker.value=String(i);slider.min=String(scene.begin);slider.max=String(scene.end)
+      n=Number.isInteger(t)?cap(t,scene.begin,scene.end):scene.t;pause();fill();render(true)
+    }
+    function restore(state){
+      const v=state?.modelContent
+      const i=list.findIndex(x=>x.id===v?.world)
+      select(i<0?0:i,i<0?undefined:v.step)
+      by('more').open=state?.privateContent?.scores===true
+    }
+    picker.onchange=()=>{select(+picker.value);save()}
+    slider.oninput=()=>{n=+slider.value;pause();render()}
+    slider.onchange=()=>jump(+slider.value)
+    by('earlier').onclick=()=>jump(n-1)
+    by('later').onclick=()=>jump(n+1)
+    by('birth').onclick=()=>jump(scene.birth)
+    by('fork').onclick=()=>jump(scene.t)
+    by('hit').onclick=()=>jump(nextHit())
+    by('hint').addEventListener('click',()=>setTimeout(save,0))
+    play.onclick=()=>{
+      if(clock!==null){pause();render(true);save();return}
+      if(n>=scene.end)n=scene.t
+      render();play.textContent='暂停'
+      clock=setInterval(()=>{
+        n++
+        const stop=n===scene.t||n===scene.end
+        render(stop)
+        if(stop){pause();save()}
+      },225)
+    }
+    restore(window.openai?.widgetState)
+    window.addEventListener('openai:set_globals',e=>{
+      const globals=e.detail?.globals
+      if(globals&&'widgetState'in globals)restore(globals.widgetState)
+    })
+    const update=()=>{ink=palette();scene.branches.forEach(paint)}
+    new ResizeObserver(update).observe(by('map0'))
+    new MutationObserver(update).observe(document.documentElement,{attributes:true,attributeFilter:['class','style','data-theme']})
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',update)
+  })()
+  </script>
+</div>

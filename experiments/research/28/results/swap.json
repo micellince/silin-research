@@ -1,0 +1,26 @@
+{
+  "swapState": {
+    "changed_top1": 0.30000001192092896,
+    "became_other": 0.05999999865889549
+  },
+  "zeroState": {
+    "changed_top1": 0.3100000023841858,
+    "became_other": 0.03500000014901161
+  },
+  "swapW": {
+    "changed_top1": 0.5149999856948853,
+    "became_other": 0.05999999865889549
+  },
+  "swapRead": {
+    "changed_top1": 0.9549999833106995,
+    "became_other": 0.5350000262260437
+  },
+  "swapAllW": {
+    "changed_top1": 0.9399999976158142,
+    "became_other": 0.699999988079071
+  },
+  "swapBoth": {
+    "changed_top1": 0.949999988079071,
+    "became_other": 1.0
+  }
+}

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'">
+<title>跟着走的 24 步 · Silin 37</title>
+<style>
+  :root{
+    color-scheme:light dark;
+    --ground:light-dark(#f0f3f0,#0f191c);--background:light-dark(#fff,#162427);
+    --foreground:light-dark(#172c31,#f2f7f6);--muted-foreground:light-dark(#4f6467,#b2c7ce);
+    --line:light-dark(#d9e2e3,#34484d);--light:light-dark(#f4f7f7,#213537);
+    --viz-series-1:light-dark(#1961ba,#80bfff);--viz-series-2:light-dark(#cb5a13,#ff9f55);
+    --green:light-dark(#087658,#63d6a1);--purple:light-dark(#894ac3,#d8a2fd);
+    --brand:light-dark(#145952,#8fdfcc);--pick:light-dark(#e3f4ee,#1d433e);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ground);color:var(--foreground);font:15px/1.62 system-ui,-apple-system,"PingFang SC",sans-serif}
+  main{max-width:930px;margin:auto;padding:32px 20px 48px}
+  header{margin:0 2px 18px}
+  .eyebrow{display:flex;justify-content:space-between;align-items:center;color:var(--brand);letter-spacing:.12em;font-weight:650;font-size:12px}
+  h1,h2,h3,p{margin:0}
+  h1{font-size:clamp(25px,4vw,36px);font-weight:650;letter-spacing:-.035em;margin:6px 0}
+  h2{font-size:20px;font-weight:600;letter-spacing:-.015em}
+  .muted,.text-small,header p{color:var(--muted-foreground)}
+  .text-small{font-size:13px}
+  .tabular-nums,table,button,input,select{font-variant-numeric:tabular-nums}
+  .sheet{border-radius:18px;background:var(--background);padding:clamp(14px,2.6vw,26px);margin:14px 0}
+  .sheet>p,.sheet>details{margin-top:12px}
+  .sheet h2+p{margin-top:5px}
+  #lab-calc,.smallcontrols,.viz-controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+  #lab-calc{align-items:flex-end;gap:10px 14px;margin-bottom:14px}
+  #lab-calc label{display:grid;gap:3px;color:var(--muted-foreground);font-size:13px}
+  #lab-id{width:104px}
+  .form-label{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+  input,select,button{font:inherit;color:var(--foreground);background-color:var(--background);max-width:100%;accent-color:var(--brand)}
+  input[type=number],select,button{border:1px solid var(--line);border-radius:9px;min-height:39px;padding:7px 12px;font-size:14px;line-height:1.4}
+  select,button,summary,input[type=range]{cursor:pointer}
+  input[type=range]{display:block;width:100%;min-height:26px;margin:0}
+  button:hover:not(:disabled),select:hover{background:var(--light)}
+  button:disabled{opacity:.42;cursor:default}
+  .btn-primary,button.btn-primary:hover:not(:disabled){color:var(--background);background:var(--foreground);border-color:transparent}
+  #lab-key{font-weight:600;color:var(--brand)}
+  #lab-event{margin-top:4px;font-size:14px}
+  .reference{margin-top:16px;display:flex;gap:9px 18px;align-items:center;flex-wrap:wrap}
+  .reference label{display:flex;align-items:center;gap:7px}
+  #lab-shadow{width:17px;height:17px;margin:0}
+  #lab-here{font-variant-numeric:tabular-nums;margin-top:8px}
+  .detail{margin-top:18px;background:var(--light);padding:14px 16px;border-radius:12px}
+  .smallcontrols{gap:6px 16px}
+  .smallcontrols button{padding:3px 0;background:none;font-size:13px;color:var(--brand);border-radius:0;border:0;min-height:32px}
+  .smallcontrols button:hover{text-decoration:underline}
+  hr{background:var(--line);border:0;height:1px;margin:12px 0 18px}
+  .progress{border-radius:4px;background:var(--line);overflow:hidden;height:7px}
+  .progress-bar{height:100%}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+  .scroll{overflow:auto}
+  table{width:100%;margin:12px 0;font-size:14px;border-collapse:collapse;text-align:right}
+  th,td{border-bottom:1px solid var(--line);padding:9px 8px;white-space:nowrap}
+  th{font-weight:500;color:var(--muted-foreground)}
+  td:nth-child(-n+2),th:nth-child(-n+2){text-align:left}
+  tr.picked td{background:var(--pick);font-weight:600;color:var(--brand)}
+  details summary{font-weight:550}
+  details p{margin-top:8px}
+  footer{font-size:13px;color:var(--muted-foreground);margin:16px 0;text-align:center}
+  @media(max-width:600px){
+    main{padding:16px 8px 25px}header{margin:0 7px 10px}
+    .sheet{padding:13px;border-radius:13px}
+    #lab-calc{gap:8px}
+    #lab-calc label{flex:1 1 122px}#lab-id{width:100%}
+    button,select,input[type=number],.smallcontrols button{min-height:44px;font-size:16px}
+    .smallcontrols button{font-size:14px}
+    .smallcontrols{gap:2px 14px}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow"><span>SILIN &nbsp; / &nbsp; 37</span><span>ORION &nbsp; · &nbsp; 2026.12.29</span></div>
+    <h1>跟着走的 24 步</h1>
+    <p>第 250 至 650 拍，走进地图中心且体力至少为 60 的亲代，会把 52 点交给唯一的幼崽。幼崽最初走在亲代刚刚离开的格子上。什么时候放它自己去觅食？</p>
+  </header>
+  <section class="sheet" aria-label="同场模拟">
+    <form id="lab-calc">
+      <label>地图编号 1–3072<input type="number" id="lab-id" min="1" max="3072" step="1" required value="29"></label>
+      <label>独立条件<select id="lab-mode"><!--MODES--></select></label>
+      <label>回放速度<select id="lab-speed"><option value="3">每秒 3 拍</option><option value="7" selected>每秒 7 拍</option><option value="16">每秒 16 拍</option><option value="32">每秒 32 拍</option></select></label>
+      <button type="submit" class="btn-primary">运行此图</button>
+      <button type="button" id="lab-born">下一张有幼崽的图</button>
+    </form>
+    <div class="smallcontrols">
+      <button type="button" id="lab-reset">从第 0 拍看</button>
+      <button type="button" id="lab-window">从触发期看</button>
+      <button type="button" id="lab-skip">看一次体力不足</button>
+    </div>
+    <hr>
+    <!--REPLAY-->
+    <div class="reference">
+      <label><input id="lab-shadow" type="checkbox">虚线框对照 · 同样扣费，移去幼崽</label>
+      <button type="button" id="lab-diff">首次分路</button>
+    </div>
+    <p id="lab-here" class="text-small" hidden></p>
+    <div class="detail" aria-live="polite">
+      <div id="lab-key"></div>
+      <p id="lab-event"></p>
+    </div>
+    <details>
+      <summary>怎么看这张地图</summary>
+      <p>选 29 号，点“首次补能”，再往后走两拍。幼崽刚吃过，在原地睡着了。亲代还想往前走，却被它挡住。点“首次分路”能看见同样扣过 52 点、身边没有幼崽的亲代会走到哪里。</p>
+      <p>圆点里的小白点表示朝向。地面上的双环在触发期加深。时间轴下方两段颜色分别代表出生前和跟随期。拖动时间轴可以回到每次碰触。切换独立条件会在同一张图重算，保留当前拍数。</p>
+      <p>幼崽不抢食。跟随时每走一步就付移动费，亲代转身或恢复时它付等待费，亲代小睡时它也休息。满足两项条件的那一拍结束后，下一拍起才自己选动作。此时两者会抢同一颗食物，也可能挡住对方。</p>
+      <p>能吃的普通球补 26 点，另一种普通球不补能。紫球有 70% 的概率补 50 点，其余情况扣 26 点。触球后留一个小灰点，过 90 拍重新出现。体力归零会停 4 拍再恢复 8 点。</p>
+      <p>观察者能看见全图和触发点。小圆点只看到原有的前方局部视野、身体和个人经历。亲代不知道后代或出生规则。幼崽的跟随由程序指定，直到独立才开始自主决策。观察在第 1,000 拍结束。</p>
+    </details>
+  </section>
+  <section class="sheet">
+    <h2>同行多久，独立后还剩多少体力？</h2>
+    <p>在 2,048 张地图上有 639 次出生。重新抽取 1,024 张图，有 300 次出生。对每一次出生，保留原有地图、体力、权重和随机序列，改变跟随时长。</p>
+    <div class="scroll"><table>
+      <thead><tr><th>样本</th><th>独立条件</th><th>同行拍数</th><th>移动步数</th><th>独立体力</th><th>先补能</th><th>曾归零</th></tr></thead>
+      <tbody><!--RESULTS--></tbody>
+    </table></div>
+    <p class="text-small">前三项数值为中位数。最后两列看独立后的 90 拍。“先补能”要求在第一次体力归零前吃到正补给。“曾归零”包括吃过一次后又耗尽的情况，两项可能重叠。纯 24 步是主批次完成后补做的对照。</p>
+    <p>复测中，立即独立与跟满 45 拍且走够 24 步各有 283 只先补能。其中 268 只两次都成功，另有 15 只只在一种规则下成功，15 只只在另一种规则下成功。跟到 180 拍，独立时的体力只剩 22.1 点左右。</p>
+    <p>这组规则留给亲子一段共同经历，同时保留约 43 点体力供幼崽自行探索。它尚不能证明跟随教会了幼崽觅食。</p>
+  </section>
+  <footer>Silin Research &nbsp; · &nbsp; 单亲单崽的合成世界 &nbsp; · &nbsp; 离线复演</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'">
+<title>忽然多了一个点 · Silin 38</title>
+<style>
+  :root{
+    color-scheme:light dark;
+    --ground:light-dark(#eff3f2,#0d191d);--background:light-dark(#ffffff,#152428);
+    --foreground:light-dark(#152f37,#f1f6f5);--muted-foreground:light-dark(#526670,#b3c8ce);
+    --line:light-dark(#dbe5e7,#34474d);--light:light-dark(#f5f8f8,#1e333a);
+    --viz-series-1:light-dark(#155eb7,#87c6ff);--viz-series-2:light-dark(#c6580e,#ff9e50);
+    --green:light-dark(#00795c,#6cd6a6);--purple:light-dark(#9144be,#dba3fe);
+    --brand:light-dark(#16665d,#82ddc4);--pick:light-dark(#e1f2ec,#1b423b);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ground);color:var(--foreground);font:15px/1.62 system-ui,-apple-system,"PingFang SC",sans-serif}
+  main{max-width:990px;margin:auto;padding:32px 20px 48px}
+  header{margin:0 2px 18px}
+  .eyebrow{display:flex;justify-content:space-between;align-items:center;color:var(--brand);letter-spacing:.12em;font-weight:650;font-size:12px}
+  h1,h2,p{margin:0}
+  h1{font-size:clamp(25px,4vw,36px);font-weight:650;letter-spacing:-.035em;margin:6px 0}
+  h2{font-size:19px;font-weight:600;letter-spacing:-.015em}
+  .text-muted,.text-small,header p,.muted{color:var(--muted-foreground)}
+  .text-small{font-size:13px}
+  .tabular-nums,table,button,input,select,output{font-variant-numeric:tabular-nums}
+  .sheet{border-radius:18px;background:var(--background);padding:clamp(14px,2.5vw,26px);margin:14px 0}
+  .sheet p+p,.sheet h2+p,.block{margin-top:8px}
+  .viz-row,.form-check,.controls{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+  .controls{gap:8px 12px}
+  .controls label{display:flex;align-items:center;gap:7px}
+  #lab-id{width:96px}
+  input,select,button{font:inherit;color:var(--foreground);background-color:var(--background);max-width:100%;accent-color:var(--brand)}
+  input[type=number],select,button{border:1px solid var(--line);border-radius:9px;min-height:39px;padding:7px 12px;font-size:14px;line-height:1.4}
+  select,button,summary,input{cursor:pointer}
+  input[type=number]{cursor:text}
+  input[type=range]{display:block;width:100%;min-height:26px;margin:0}
+  input[type=checkbox]{width:17px;height:17px;margin:0}
+  button:hover:not(:disabled),select:hover{background:var(--light)}
+  button:disabled{opacity:.42;cursor:default}
+  .btn-primary,button.btn-primary:hover:not(:disabled),button[aria-pressed="true"]{color:var(--background);background:var(--foreground);border-color:transparent}
+  .reading{margin-top:18px;background:var(--light);padding:14px 16px;border-radius:12px}
+  .line{display:flex;gap:4px 18px;flex-wrap:wrap;justify-content:space-between;align-items:baseline}
+  #lab-head,#lab-now{color:var(--brand);font-weight:600}
+  #lab-error{color:light-dark(#ad2717,#ffaf99)}
+  .probe{margin-top:14px}
+  hr{border:0;border-top:1px solid var(--line);margin:17px 0}
+  .sr-only{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+  small{font-size:13px}
+  table{width:100%;border-spacing:0;line-height:1.5;margin:14px 0}
+  th,td{padding:9px 4px;text-align:right;border-bottom:1px solid var(--line)}
+  th:first-child,td:first-child{text-align:left}
+  th{font-weight:500;color:var(--muted-foreground)}
+  summary{font-weight:550}
+  @media (max-width:600px){
+    main{padding:18px 9px 28px}
+    body{font-size:14px}
+    .sheet{padding:12px}
+    button,select,input[type=number]{min-height:44px;padding:7px 10px;font-size:15px}
+    table{font-size:13px}
+    .controls label{min-height:44px}
+    .reading{padding:12px}
+  }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="eyebrow"><span>SILIN RESEARCH　/　38</span><span>ORION</span></div>
+  <h1>忽然多了一个点</h1>
+  <p>在 5 号地图的第 311 拍，亲代正前方出现了一个小圆点。往前倒一拍，再向前走几拍，看一看它转身后还能不能看见对方。</p>
+</header>
+<section class="sheet">
+  <!--REPLAY-->
+  <div class="reading tabular-nums">
+    <div class="line"><span id="lab-head"></span><span id="lab-energy" class="text-small"></span></div>
+    <p id="lab-signal" class="block"></p>
+    <p id="lab-forecast"></p>
+    <p class="text-small" id="lab-family"></p>
+  </div>
+  <div class="controls block">
+    <label>速度<select id="lab-speed"><option value="900">慢放</option><option selected value="420">常速</option><option value="105">4 倍</option><option value="25">快进</option></select></label>
+    <span class="text-small">共 1,000 拍，拖动时间轴可看完整一生。</span>
+  </div>
+  <details class="probe">
+    <summary>怎么看这两幅图</summary>
+    <p>全图中，蓝色大点是亲代，橙色小点是幼崽，三角指向各自身前。着色的格子是所选个体此刻可见的范围。地图中间的方框只给观察者看。</p>
+    <p>另一幅图始终朝上，随身体转动。中央是自己，◎ 仅代表看见另一个圆点，不含身份和朝向。浅色格可见，实心方块是墙，带小点的灰底是未知。视距五格，墙角也能挡住视线。</p>
+    <p>前半圈开关只裁掉同一帧的后半圈，不改已经走过的路。下方实验会让两个身体带着不同的感知条件各活一次。体力与网络预测都来自正在查看的那条轨迹。</p>
+  </details>
+</section>
+<section class="sheet">
+  <h2>同一张地图，重新走两遍</h2>
+  <p class="muted">保留孩子、触发点、费用、跟随和随机种子。只把两个身体感知对方的信号同时关掉。切换时停在同一拍。</p>
+  <form id="lab-use" class="controls probe">
+    <label>地图 <input id="lab-id" type="number" min="1" max="2304" step="1" value="5" required></label>
+    <button type="submit">重跑</button>
+    <button id="lab-another" type="button">下一张有出生的图</button>
+    <button id="lab-demo" type="button">看 66 号分岔</button>
+  </form>
+  <span role="alert" id="lab-error"></span>
+  <div class="controls block">
+    <label><input id="lab-off" type="checkbox">关闭双方圆点信号</label>
+    <button id="lab-jump" type="button">第一次动作不同</button>
+  </div>
+  <div class="reading">
+    <output id="lab-now"></output>
+    <p id="lab-pair" class="block"></p>
+  </div>
+  <p class="text-small block">66 号是特意挑选的少数案例。两种情况下都会出生，第 612 拍亲代分别选择小睡和右转。此后两边的经历可以越来越不同。原有决策只根据体力、困意、耗时等选路，未设照料奖励。</p>
+</section>
+<section class="sheet">
+  <h2>从看到它，到猜它会往哪走</h2>
+  <p>共运行 2,304 张地图，474 次出生。每次支付 52 点体力，幼崽至少跟随 45 拍、移动 24 格，两个条件都满足后独立。跟随期间的走法由环境规定。位移预测器只使用对方的相对位置和自己的动作。</p>
+  <table aria-label="两个批次的观测和预测结果">
+    <thead><tr><th>观察项</th><th>首批</th><th>复测</th></tr></thead>
+    <tbody>
+      <tr><td>出生数 / 地图数</td><td>309 / 1,536</td><td>165 / 768</td></tr>
+      <tr><td>双方可见帧</td><td>16,683</td><td>8,852</td></tr>
+      <tr><td>亲代只看前半圈会漏掉</td><td>11,565</td><td>6,201</td></tr>
+      <tr><td>最初六步位移猜对</td><td>42.1%</td><td>42.0%</td></tr>
+      <tr><td>最后六步位移猜对</td><td>90.5%</td><td>90.9%</td></tr>
+      <tr><td>简单计数对照，最后六步</td><td>97.8%</td><td>98.0%</td></tr>
+    </tbody>
+  </table>
+  <p>第 5 号地图里，第 359 拍亲代前进，幼崽却停在原地转身。亲代仍给“对方走到我原来的格子”很高的分数。那一刻，世界里的规则已经变了，亲代并没有收到这个通知。</p>
+  <p class="text-small">预测器只学习另一点的位移，暂不指挥身体。分数为六类预测中的一个输出，未经概率校准。统计出生至交接当拍的画面，步数只计实际平移。简单计数是事后补做的对照。</p>
+</section>
+<footer class="muted text-small">Silin · 小圆点世界第 38 轮　/　本地重算，所有地图和模型均可离线运行。</footer>
+</main>
+</body>
+</html>

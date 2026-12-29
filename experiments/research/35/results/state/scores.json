@@ -1,0 +1,692 @@
+{
+  "live": {
+    "active": 60,
+    "end": {
+      "facts": 0.87,
+      "fact_changes": 0.0,
+      "B": {
+        "explicit": {
+          "four": 50,
+          "retained": 50,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 14,
+          "retained": 14,
+          "changes": 0
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 55,
+          "retained": 55,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 13,
+          "retained": 13,
+          "changes": 0
+        }
+      }
+    },
+    "pause1": {
+      "facts": 0.8633333333333333,
+      "fact_changes": 0.05708333333333333,
+      "B": {
+        "explicit": {
+          "four": 50,
+          "retained": 33,
+          "changes": 119
+        },
+        "implicit": {
+          "four": 12,
+          "retained": 5,
+          "changes": 142
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 64,
+          "retained": 41,
+          "changes": 85
+        },
+        "implicit": {
+          "four": 12,
+          "retained": 5,
+          "changes": 88
+        }
+      }
+    },
+    "pause8": {
+      "facts": 0.8658333333333333,
+      "fact_changes": 0.06833333333333333,
+      "B": {
+        "explicit": {
+          "four": 37,
+          "retained": 24,
+          "changes": 149
+        },
+        "implicit": {
+          "four": 11,
+          "retained": 5,
+          "changes": 160
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 49,
+          "retained": 35,
+          "changes": 113
+        },
+        "implicit": {
+          "four": 11,
+          "retained": 5,
+          "changes": 103
+        }
+      }
+    },
+    "clear": {
+      "facts": 0.88,
+      "fact_changes": 0.06541666666666666,
+      "B": {
+        "explicit": {
+          "four": 49,
+          "retained": 39,
+          "changes": 124
+        },
+        "implicit": {
+          "four": 10,
+          "retained": 3,
+          "changes": 147
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 58,
+          "retained": 41,
+          "changes": 101
+        },
+        "implicit": {
+          "four": 16,
+          "retained": 8,
+          "changes": 101
+        }
+      }
+    }
+  },
+  "ternary": {
+    "active": 60,
+    "end": {
+      "facts": 0.865,
+      "fact_changes": 0.0,
+      "B": {
+        "explicit": {
+          "four": 37,
+          "retained": 37,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 10,
+          "retained": 10,
+          "changes": 0
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 56,
+          "retained": 56,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 17,
+          "retained": 17,
+          "changes": 0
+        }
+      }
+    },
+    "pause1": {
+      "facts": 0.8625,
+      "fact_changes": 0.065,
+      "B": {
+        "explicit": {
+          "four": 48,
+          "retained": 26,
+          "changes": 116
+        },
+        "implicit": {
+          "four": 11,
+          "retained": 4,
+          "changes": 134
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 66,
+          "retained": 43,
+          "changes": 94
+        },
+        "implicit": {
+          "four": 12,
+          "retained": 5,
+          "changes": 97
+        }
+      }
+    },
+    "pause8": {
+      "facts": 0.8616666666666667,
+      "fact_changes": 0.07208333333333333,
+      "B": {
+        "explicit": {
+          "four": 45,
+          "retained": 20,
+          "changes": 147
+        },
+        "implicit": {
+          "four": 9,
+          "retained": 4,
+          "changes": 150
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 45,
+          "retained": 33,
+          "changes": 106
+        },
+        "implicit": {
+          "four": 18,
+          "retained": 7,
+          "changes": 111
+        }
+      }
+    },
+    "clear": {
+      "facts": 0.8733333333333333,
+      "fact_changes": 0.0675,
+      "B": {
+        "explicit": {
+          "four": 45,
+          "retained": 29,
+          "changes": 109
+        },
+        "implicit": {
+          "four": 10,
+          "retained": 2,
+          "changes": 128
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 60,
+          "retained": 41,
+          "changes": 97
+        },
+        "implicit": {
+          "four": 18,
+          "retained": 8,
+          "changes": 95
+        }
+      }
+    }
+  },
+  "no_edges": {
+    "active": 60,
+    "end": {
+      "facts": 0.8641666666666666,
+      "fact_changes": 0.0,
+      "B": {
+        "explicit": {
+          "four": 48,
+          "retained": 48,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 13,
+          "retained": 13,
+          "changes": 0
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 60,
+          "retained": 60,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 13,
+          "retained": 13,
+          "changes": 0
+        }
+      }
+    },
+    "pause1": {
+      "facts": 0.8608333333333333,
+      "fact_changes": 0.05875,
+      "B": {
+        "explicit": {
+          "four": 45,
+          "retained": 29,
+          "changes": 122
+        },
+        "implicit": {
+          "four": 12,
+          "retained": 3,
+          "changes": 156
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 58,
+          "retained": 41,
+          "changes": 97
+        },
+        "implicit": {
+          "four": 10,
+          "retained": 3,
+          "changes": 114
+        }
+      }
+    },
+    "pause8": {
+      "facts": 0.8675,
+      "fact_changes": 0.07208333333333333,
+      "B": {
+        "explicit": {
+          "four": 43,
+          "retained": 22,
+          "changes": 156
+        },
+        "implicit": {
+          "four": 12,
+          "retained": 9,
+          "changes": 172
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 58,
+          "retained": 42,
+          "changes": 109
+        },
+        "implicit": {
+          "four": 12,
+          "retained": 5,
+          "changes": 125
+        }
+      }
+    },
+    "clear": {
+      "facts": 0.8791666666666667,
+      "fact_changes": 0.06458333333333334,
+      "B": {
+        "explicit": {
+          "four": 48,
+          "retained": 30,
+          "changes": 120
+        },
+        "implicit": {
+          "four": 13,
+          "retained": 5,
+          "changes": 142
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 59,
+          "retained": 45,
+          "changes": 91
+        },
+        "implicit": {
+          "four": 15,
+          "retained": 6,
+          "changes": 110
+        }
+      }
+    }
+  },
+  "uniform": {
+    "active": 60,
+    "end": {
+      "facts": 0.8641666666666666,
+      "fact_changes": 0.0,
+      "B": {
+        "explicit": {
+          "four": 41,
+          "retained": 41,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 10,
+          "retained": 10,
+          "changes": 0
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 60,
+          "retained": 60,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 10,
+          "retained": 10,
+          "changes": 0
+        }
+      }
+    },
+    "pause1": {
+      "facts": 0.8666666666666667,
+      "fact_changes": 0.06416666666666666,
+      "B": {
+        "explicit": {
+          "four": 35,
+          "retained": 28,
+          "changes": 110
+        },
+        "implicit": {
+          "four": 11,
+          "retained": 3,
+          "changes": 125
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 49,
+          "retained": 35,
+          "changes": 95
+        },
+        "implicit": {
+          "four": 16,
+          "retained": 7,
+          "changes": 107
+        }
+      }
+    },
+    "pause8": {
+      "facts": 0.8683333333333333,
+      "fact_changes": 0.06875,
+      "B": {
+        "explicit": {
+          "four": 41,
+          "retained": 25,
+          "changes": 153
+        },
+        "implicit": {
+          "four": 14,
+          "retained": 2,
+          "changes": 170
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 56,
+          "retained": 39,
+          "changes": 111
+        },
+        "implicit": {
+          "four": 12,
+          "retained": 5,
+          "changes": 102
+        }
+      }
+    },
+    "clear": {
+      "facts": 0.8808333333333334,
+      "fact_changes": 0.058333333333333334,
+      "B": {
+        "explicit": {
+          "four": 45,
+          "retained": 27,
+          "changes": 113
+        },
+        "implicit": {
+          "four": 6,
+          "retained": 2,
+          "changes": 148
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 59,
+          "retained": 36,
+          "changes": 103
+        },
+        "implicit": {
+          "four": 10,
+          "retained": 3,
+          "changes": 105
+        }
+      }
+    }
+  },
+  "flat768": {
+    "active": 60,
+    "end": {
+      "facts": 0.8741666666666666,
+      "fact_changes": 0.0,
+      "B": {
+        "explicit": {
+          "four": 60,
+          "retained": 60,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 15,
+          "retained": 15,
+          "changes": 0
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 65,
+          "retained": 65,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 19,
+          "retained": 19,
+          "changes": 0
+        }
+      }
+    },
+    "pause1": {
+      "facts": 0.8741666666666666,
+      "fact_changes": 0.0,
+      "B": {
+        "explicit": {
+          "four": 60,
+          "retained": 60,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 15,
+          "retained": 15,
+          "changes": 0
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 65,
+          "retained": 65,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 19,
+          "retained": 19,
+          "changes": 0
+        }
+      }
+    },
+    "pause8": {
+      "facts": 0.8741666666666666,
+      "fact_changes": 0.0,
+      "B": {
+        "explicit": {
+          "four": 60,
+          "retained": 60,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 15,
+          "retained": 15,
+          "changes": 0
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 65,
+          "retained": 65,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 19,
+          "retained": 19,
+          "changes": 0
+        }
+      }
+    },
+    "clear": {
+      "facts": 0.8741666666666666,
+      "fact_changes": 0.0,
+      "B": {
+        "explicit": {
+          "four": 60,
+          "retained": 60,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 15,
+          "retained": 15,
+          "changes": 0
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 65,
+          "retained": 65,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 19,
+          "retained": 19,
+          "changes": 0
+        }
+      }
+    }
+  },
+  "flat1024": {
+    "active": 60,
+    "end": {
+      "facts": 0.8808333333333334,
+      "fact_changes": 0.0,
+      "B": {
+        "explicit": {
+          "four": 60,
+          "retained": 60,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 14,
+          "retained": 14,
+          "changes": 0
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 68,
+          "retained": 68,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 12,
+          "retained": 12,
+          "changes": 0
+        }
+      }
+    },
+    "pause1": {
+      "facts": 0.8808333333333334,
+      "fact_changes": 0.0,
+      "B": {
+        "explicit": {
+          "four": 60,
+          "retained": 60,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 14,
+          "retained": 14,
+          "changes": 0
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 68,
+          "retained": 68,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 12,
+          "retained": 12,
+          "changes": 0
+        }
+      }
+    },
+    "pause8": {
+      "facts": 0.8808333333333334,
+      "fact_changes": 0.0,
+      "B": {
+        "explicit": {
+          "four": 60,
+          "retained": 60,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 14,
+          "retained": 14,
+          "changes": 0
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 68,
+          "retained": 68,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 12,
+          "retained": 12,
+          "changes": 0
+        }
+      }
+    },
+    "clear": {
+      "facts": 0.8808333333333334,
+      "fact_changes": 0.0,
+      "B": {
+        "explicit": {
+          "four": 60,
+          "retained": 60,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 14,
+          "retained": 14,
+          "changes": 0
+        }
+      },
+      "C": {
+        "explicit": {
+          "four": 68,
+          "retained": 68,
+          "changes": 0
+        },
+        "implicit": {
+          "four": 12,
+          "retained": 12,
+          "changes": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "max_error": 8.582377559740451e-07,
+  "active": [
+    [
+      60,
+      60,
+      60
+    ],
+    [
+      60,
+      60,
+      60
+    ]
+  ],
+  "same": {
+    "0": {
+      "global": {
+        "explicit": {
+          "initial": 11,
+          "original": 11,
+          "reversed": 0,
+          "retained": 11,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 7,
+          "original": 7,
+          "reversed": 0,
+          "retained": 7,
+          "converted": 0
+        }
+      },
+      "frozen": {
+        "explicit": {
+          "initial": 55,
+          "original": 55,
+          "reversed": 0,
+          "retained": 55,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 13,
+          "converted": 0
+        }
+      },
+      "rolling": {
+        "explicit": {
+          "initial": 55,
+          "original": 55,
+          "reversed": 0,
+          "retained": 55,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 13,
+          "converted": 0
+        }
+      },
+      "resleep": {
+        "explicit": {
+          "initial": 55,
+          "original": 55,
+          "reversed": 0,
+          "retained": 55,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 13,
+          "converted": 0
+        }
+      }
+    },
+    "32": {
+      "global": {
+        "explicit": {
+          "initial": 11,
+          "original": 23,
+          "reversed": 0,
+          "retained": 7,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 7,
+          "original": 4,
+          "reversed": 0,
+          "retained": 3,
+          "converted": 0
+        }
+      },
+      "frozen": {
+        "explicit": {
+          "initial": 55,
+          "original": 55,
+          "reversed": 0,
+          "retained": 35,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 11,
+          "reversed": 0,
+          "retained": 0,
+          "converted": 0
+        }
+      },
+      "rolling": {
+        "explicit": {
+          "initial": 55,
+          "original": 68,
+          "reversed": 0,
+          "retained": 40,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 8,
+          "reversed": 0,
+          "retained": 2,
+          "converted": 0
+        }
+      },
+      "resleep": {
+        "explicit": {
+          "initial": 55,
+          "original": 66,
+          "reversed": 0,
+          "retained": 41,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 7,
+          "reversed": 0,
+          "retained": 3,
+          "converted": 0
+        }
+      }
+    },
+    "64": {
+      "global": {
+        "explicit": {
+          "initial": 11,
+          "original": 36,
+          "reversed": 0,
+          "retained": 8,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 7,
+          "original": 9,
+          "reversed": 0,
+          "retained": 2,
+          "converted": 0
+        }
+      },
+      "frozen": {
+        "explicit": {
+          "initial": 55,
+          "original": 58,
+          "reversed": 0,
+          "retained": 36,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 14,
+          "reversed": 0,
+          "retained": 2,
+          "converted": 0
+        }
+      },
+      "rolling": {
+        "explicit": {
+          "initial": 55,
+          "original": 69,
+          "reversed": 0,
+          "retained": 41,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 11,
+          "reversed": 0,
+          "retained": 3,
+          "converted": 0
+        }
+      },
+      "resleep": {
+        "explicit": {
+          "initial": 55,
+          "original": 61,
+          "reversed": 0,
+          "retained": 35,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 9,
+          "reversed": 0,
+          "retained": 2,
+          "converted": 0
+        }
+      }
+    }
+  },
+  "flip": {
+    "0": {
+      "global": {
+        "explicit": {
+          "initial": 11,
+          "original": 11,
+          "reversed": 0,
+          "retained": 11,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 7,
+          "original": 7,
+          "reversed": 0,
+          "retained": 7,
+          "converted": 0
+        }
+      },
+      "frozen": {
+        "explicit": {
+          "initial": 55,
+          "original": 55,
+          "reversed": 0,
+          "retained": 55,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 13,
+          "converted": 0
+        }
+      },
+      "rolling": {
+        "explicit": {
+          "initial": 55,
+          "original": 55,
+          "reversed": 0,
+          "retained": 55,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 13,
+          "converted": 0
+        }
+      },
+      "resleep": {
+        "explicit": {
+          "initial": 55,
+          "original": 55,
+          "reversed": 0,
+          "retained": 55,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 13,
+          "reversed": 0,
+          "retained": 13,
+          "converted": 0
+        }
+      }
+    },
+    "32": {
+      "global": {
+        "explicit": {
+          "initial": 11,
+          "original": 0,
+          "reversed": 0,
+          "retained": 0,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 7,
+          "original": 0,
+          "reversed": 1,
+          "retained": 0,
+          "converted": 0
+        }
+      },
+      "frozen": {
+        "explicit": {
+          "initial": 55,
+          "original": 62,
+          "reversed": 0,
+          "retained": 38,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 14,
+          "reversed": 0,
+          "retained": 2,
+          "converted": 0
+        }
+      },
+      "rolling": {
+        "explicit": {
+          "initial": 55,
+          "original": 0,
+          "reversed": 0,
+          "retained": 0,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 0,
+          "reversed": 8,
+          "retained": 0,
+          "converted": 0
+        }
+      },
+      "resleep": {
+        "explicit": {
+          "initial": 55,
+          "original": 0,
+          "reversed": 0,
+          "retained": 0,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 0,
+          "reversed": 8,
+          "retained": 0,
+          "converted": 1
+        }
+      }
+    },
+    "64": {
+      "global": {
+        "explicit": {
+          "initial": 11,
+          "original": 0,
+          "reversed": 8,
+          "retained": 0,
+          "converted": 4
+        },
+        "implicit": {
+          "initial": 7,
+          "original": 0,
+          "reversed": 1,
+          "retained": 0,
+          "converted": 0
+        }
+      },
+      "frozen": {
+        "explicit": {
+          "initial": 55,
+          "original": 59,
+          "reversed": 0,
+          "retained": 37,
+          "converted": 0
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 11,
+          "reversed": 0,
+          "retained": 2,
+          "converted": 0
+        }
+      },
+      "rolling": {
+        "explicit": {
+          "initial": 55,
+          "original": 0,
+          "reversed": 17,
+          "retained": 0,
+          "converted": 11
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 0,
+          "reversed": 4,
+          "retained": 0,
+          "converted": 0
+        }
+      },
+      "resleep": {
+        "explicit": {
+          "initial": 55,
+          "original": 0,
+          "reversed": 15,
+          "retained": 0,
+          "converted": 8
+        },
+        "implicit": {
+          "initial": 13,
+          "original": 0,
+          "reversed": 3,
+          "retained": 0,
+          "converted": 1
+        }
+      }
+    }
+  }
+}

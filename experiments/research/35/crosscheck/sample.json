@@ -1,0 +1,150 @@
+[
+  {
+    "tag": "rls_half",
+    "seed": 19,
+    "partition": 0,
+    "world": 0,
+    "mode": "reset",
+    "decisions": 640,
+    "wrong_winner": 0,
+    "wrong_gate": 0,
+    "different_a_count": 0,
+    "different_b_count": 0,
+    "max_top_error": 5.613112543656484e-07
+  },
+  {
+    "tag": "rls_half",
+    "seed": 19,
+    "partition": 0,
+    "world": 0,
+    "mode": "continuous",
+    "decisions": 640,
+    "wrong_winner": 0,
+    "wrong_gate": 0,
+    "different_a_count": 0,
+    "different_b_count": 0,
+    "max_top_error": 6.358932355121638e-07
+  },
+  {
+    "tag": "rls_half",
+    "seed": 19,
+    "partition": 0,
+    "world": 0,
+    "mode": "interrupted",
+    "decisions": 640,
+    "wrong_winner": 0,
+    "wrong_gate": 0,
+    "different_a_count": 0,
+    "different_b_count": 0,
+    "max_top_error": 5.373745557424314e-07
+  },
+  {
+    "tag": "rls_all",
+    "seed": 71,
+    "partition": 0,
+    "world": 1,
+    "mode": "reset",
+    "decisions": 640,
+    "wrong_winner": 0,
+    "wrong_gate": 0,
+    "different_a_count": 0,
+    "different_b_count": 0,
+    "max_top_error": 5.631399332406417e-07
+  },
+  {
+    "tag": "rls_all",
+    "seed": 71,
+    "partition": 0,
+    "world": 1,
+    "mode": "continuous",
+    "decisions": 640,
+    "wrong_winner": 0,
+    "wrong_gate": 0,
+    "different_a_count": 0,
+    "different_b_count": 0,
+    "max_top_error": 5.056252483370827e-07
+  },
+  {
+    "tag": "rls_all",
+    "seed": 71,
+    "partition": 0,
+    "world": 1,
+    "mode": "interrupted",
+    "decisions": 640,
+    "wrong_winner": 0,
+    "wrong_gate": 0,
+    "different_a_count": 0,
+    "different_b_count": 0,
+    "max_top_error": 4.747559341211627e-07
+  },
+  {
+    "tag": "fine_half",
+    "seed": 997,
+    "partition": 1,
+    "world": 1,
+    "mode": "reset",
+    "decisions": 640,
+    "wrong_winner": 0,
+    "wrong_gate": 0,
+    "different_a_count": 0,
+    "different_b_count": 0,
+    "max_top_error": 5.960464477539062e-07
+  },
+  {
+    "tag": "fine_half",
+    "seed": 997,
+    "partition": 1,
+    "world": 1,
+    "mode": "continuous",
+    "decisions": 640,
+    "wrong_winner": 0,
+    "wrong_gate": 0,
+    "different_a_count": 0,
+    "different_b_count": 0,
+    "max_top_error": 5.353567661403602e-07
+  },
+  {
+    "tag": "fine_half",
+    "seed": 997,
+    "partition": 1,
+    "world": 1,
+    "mode": "interrupted",
+    "decisions": 640,
+    "wrong_winner": 0,
+    "wrong_gate": 0,
+    "different_a_count": 1,
+    "different_b_count": 1,
+    "max_top_error": 0.00017009042945970165,
+    "exceptions": [
+      {
+        "case": "q_near",
+        "question": 37,
+        "port": "a",
+        "archived": 559,
+        "closed": 556
+      },
+      {
+        "case": "q_near",
+        "question": 37,
+        "port": "b",
+        "archived": 162,
+        "closed": 163,
+        "nearest_color": 1,
+        "coordinate": 23,
+        "raw_values": [
+          0.43826871220614383,
+          0.41999833693859134
+        ],
+        "float32_values": [
+          0.4382692873477936,
+          0.4200000762939453
+        ],
+        "float32_changes": [
+          559,
+          162
+        ],
+        "float32_top_error": 7.959951731084658e-08
+      }
+    ]
+  }
+]

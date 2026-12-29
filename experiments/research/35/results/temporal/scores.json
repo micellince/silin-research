@@ -1,0 +1,344 @@
+{
+  "core": {
+    "lag": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "direct": {
+      "plain": {
+        "stable": 200,
+        "conditional": 14,
+        "latest": 2
+      },
+      "fixed": {
+        "stable": 200,
+        "conditional": 200,
+        "latest": 0
+      },
+      "recent": {
+        "stable": 200,
+        "conditional": 200,
+        "latest": 0
+      },
+      "opposite_cue_pairs": [
+        20,
+        20
+      ]
+    },
+    "interrupt1": {
+      "plain": {
+        "stable": 200,
+        "conditional": 11,
+        "latest": 20
+      },
+      "fixed": {
+        "stable": 200,
+        "conditional": 11,
+        "latest": 20
+      },
+      "recent": {
+        "stable": 200,
+        "conditional": 200,
+        "latest": 0
+      },
+      "opposite_cue_pairs": [
+        0,
+        20
+      ]
+    },
+    "interrupt2": {
+      "plain": {
+        "stable": 200,
+        "conditional": 3,
+        "latest": 40
+      },
+      "fixed": {
+        "stable": 200,
+        "conditional": 3,
+        "latest": 40
+      },
+      "recent": {
+        "stable": 200,
+        "conditional": 3,
+        "latest": 40
+      },
+      "opposite_cue_pairs": [
+        0,
+        0
+      ]
+    },
+    "casual_cue": {
+      "plain": {
+        "stable": 200,
+        "conditional": 9,
+        "latest": 18
+      },
+      "fixed": {
+        "stable": 200,
+        "conditional": 19,
+        "latest": 20
+      },
+      "recent": {
+        "stable": 200,
+        "conditional": 19,
+        "latest": 20
+      },
+      "opposite_cue_pairs": [
+        0,
+        0
+      ]
+    },
+    "casual_question": {
+      "plain": {
+        "stable": 183,
+        "conditional": 34,
+        "latest": 22
+      },
+      "fixed": {
+        "stable": 179,
+        "conditional": 173,
+        "latest": 0
+      },
+      "recent": {
+        "stable": 179,
+        "conditional": 173,
+        "latest": 0
+      },
+      "opposite_cue_pairs": [
+        20,
+        20
+      ]
+    },
+    "opposing_then_current": {
+      "plain": {
+        "stable": 200,
+        "conditional": 7,
+        "latest": 4
+      },
+      "fixed": {
+        "stable": 200,
+        "conditional": 200,
+        "latest": 0
+      },
+      "recent": {
+        "stable": 200,
+        "conditional": 200,
+        "latest": 0
+      },
+      "opposite_cue_pairs": [
+        20,
+        20
+      ]
+    },
+    "empty_buffer": {
+      "plain": {
+        "stable": 200,
+        "conditional": 14,
+        "latest": 2
+      },
+      "fixed": {
+        "stable": 200,
+        "conditional": 14,
+        "latest": 2
+      },
+      "recent": {
+        "stable": 200,
+        "conditional": 14,
+        "latest": 2
+      },
+      "opposite_cue_pairs": [
+        0,
+        0
+      ]
+    }
+  },
+  "transfer": {
+    "lag": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "direct": {
+      "plain": {
+        "stable": 200,
+        "conditional": 5,
+        "latest": 2
+      },
+      "fixed": {
+        "stable": 200,
+        "conditional": 200,
+        "latest": 0
+      },
+      "recent": {
+        "stable": 200,
+        "conditional": 200,
+        "latest": 0
+      },
+      "opposite_cue_pairs": [
+        20,
+        20
+      ]
+    },
+    "interrupt1": {
+      "plain": {
+        "stable": 200,
+        "conditional": 6,
+        "latest": 15
+      },
+      "fixed": {
+        "stable": 200,
+        "conditional": 6,
+        "latest": 15
+      },
+      "recent": {
+        "stable": 200,
+        "conditional": 200,
+        "latest": 0
+      },
+      "opposite_cue_pairs": [
+        0,
+        20
+      ]
+    },
+    "interrupt2": {
+      "plain": {
+        "stable": 200,
+        "conditional": 2,
+        "latest": 30
+      },
+      "fixed": {
+        "stable": 200,
+        "conditional": 2,
+        "latest": 30
+      },
+      "recent": {
+        "stable": 200,
+        "conditional": 2,
+        "latest": 30
+      },
+      "opposite_cue_pairs": [
+        0,
+        0
+      ]
+    },
+    "casual_cue": {
+      "plain": {
+        "stable": 200,
+        "conditional": 3,
+        "latest": 17
+      },
+      "fixed": {
+        "stable": 200,
+        "conditional": 14,
+        "latest": 22
+      },
+      "recent": {
+        "stable": 200,
+        "conditional": 14,
+        "latest": 22
+      },
+      "opposite_cue_pairs": [
+        0,
+        0
+      ]
+    },
+    "casual_question": {
+      "plain": {
+        "stable": 191,
+        "conditional": 17,
+        "latest": 23
+      },
+      "fixed": {
+        "stable": 190,
+        "conditional": 187,
+        "latest": 1
+      },
+      "recent": {
+        "stable": 190,
+        "conditional": 187,
+        "latest": 1
+      },
+      "opposite_cue_pairs": [
+        20,
+        20
+      ]
+    },
+    "opposing_then_current": {
+      "plain": {
+        "stable": 200,
+        "conditional": 2,
+        "latest": 2
+      },
+      "fixed": {
+        "stable": 200,
+        "conditional": 200,
+        "latest": 0
+      },
+      "recent": {
+        "stable": 200,
+        "conditional": 200,
+        "latest": 0
+      },
+      "opposite_cue_pairs": [
+        20,
+        20
+      ]
+    },
+    "empty_buffer": {
+      "plain": {
+        "stable": 200,
+        "conditional": 5,
+        "latest": 2
+      },
+      "fixed": {
+        "stable": 200,
+        "conditional": 5,
+        "latest": 2
+      },
+      "recent": {
+        "stable": 200,
+        "conditional": 5,
+        "latest": 2
+      },
+      "opposite_cue_pairs": [
+        0,
+        0
+      ]
+    }
+  }
+}

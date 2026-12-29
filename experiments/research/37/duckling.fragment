@@ -1,0 +1,273 @@
+<div id="duck37" class="tabular-nums">
+  <style>
+    #duck37{container-type:inline-size;color:var(--foreground);display:grid;gap:12px}
+    #duck37 .d37stage{display:grid;grid-template-columns:minmax(0,1fr) 158px;gap:16px;align-items:center}
+    #duck37 .d37board{width:100%;height:auto;aspect-ratio:25/17;display:block;border-radius:12px;background:color-mix(in srgb,var(--foreground) 3%,var(--background))}
+    #duck37 .d37cap{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline}
+    #duck37 .d37status{display:grid;gap:18px}
+    #duck37 .d37subject{display:grid;gap:6px}
+    #duck37 .d37dot{border-radius:50%;display:inline-block;vertical-align:baseline;width:.83em;height:.83em;margin-right:.35em;background:var(--viz-series-1)}
+    #duck37 .d37small{width:.64em;height:.64em;background:var(--viz-series-2)}
+    #duck37 .d37food{color:var(--green)}
+    #duck37 .d37risk{color:var(--purple)}
+    #duck37 .d37line{display:flex;gap:5px 14px;align-items:center;flex-wrap:wrap;margin-top:7px}
+    #duck37 .d37stat{font-size:1.1em;font-weight:500}
+    #duck37 .d37ph{font-weight:500;min-height:1.6em}
+    #duck37 .d37limits{display:grid;gap:5px}
+    #duck37 .d37choose{padding-right:88px}
+    #duck37 .d37time{display:grid;gap:3px}
+    #duck37 .d37phase{display:flex;border-radius:5px;overflow:hidden;height:5px;background:color-mix(in srgb,var(--foreground) 8%,transparent)}
+    #duck37 .d37phase span:first-child{background:color-mix(in srgb,var(--viz-series-1) 46%,transparent)}
+    #duck37 .d37phase span:last-child{background:var(--viz-series-2)}
+    #duck37 .d37target{color:var(--foreground);font-weight:500}
+    @container(max-width:600px){
+      #duck37 .d37stage{grid-template-columns:1fr;gap:10px}
+      #duck37 .d37status{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}
+      #duck37 .d37limits{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px}
+      #duck37 .d37choose{padding-right:0}
+    }
+    @container(max-width:354px){
+      #duck37 .d37subject .d37cap{display:grid;gap:2px}
+    }
+  </style>
+  <div class="d37choose">
+    <div class="viz-controls">
+      <label class="form-label">地图与经历<select id="d37case" class="form-select"></select></label>
+    </div>
+  </div>
+  <div class="d37stage">
+    <div>
+      <canvas class="d37board" id="d37board" width="750" height="510" role="img" aria-label="亲代与幼崽的行走位置"></canvas>
+      <div class="text-small d37line">
+        <span><span class="d37target">◎</span> 触发点</span>
+        <span><span class="d37food">●</span> 食物</span>
+        <span>○ 空球</span>
+        <span><span class="d37risk">◆</span> 风险球</span>
+      </div>
+    </div>
+    <div class="d37status">
+      <div class="d37subject">
+        <div class="d37cap"><span><i class="d37dot"></i>亲代体力</span><span id="d37old" class="d37stat"></span></div>
+        <div class="progress" id="d37om" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="亲代体力"><div class="progress-bar" style="background:var(--viz-series-1)"></div></div>
+        <div class="text-small" id="d37oa"></div>
+      </div>
+      <div class="d37subject">
+        <div class="d37cap"><span><i class="d37dot d37small"></i>幼崽体力</span><span id="d37new" class="d37stat"></span></div>
+        <div class="progress" id="d37nm" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="幼崽体力"><div class="progress-bar" style="background:var(--viz-series-2)"></div></div>
+        <div class="text-small" id="d37na"></div>
+      </div>
+      <div class="d37limits">
+        <div class="d37cap"><span class="text-small">同行</span><span id="d37age"></span></div>
+        <div class="d37cap"><span class="text-small">走动</span><span id="d37move"></span></div>
+      </div>
+    </div>
+  </div>
+  <div class="d37time">
+    <div class="d37cap"><label class="form-label" for="d37tick" id="d37clock"></label><span class="d37ph" id="d37phase"></span></div>
+    <input class="form-range" type="range" id="d37tick" min="0" max="1000" step="1" value="0">
+    <div class="d37phase" aria-hidden="true"><span id="d37before"></span><span id="d37span"></span></div>
+  </div>
+  <div class="viz-controls">
+    <button type="button" class="btn btn-primary" id="d37play">播放</button>
+    <button type="button" class="btn" id="d37back">上拍</button>
+    <button type="button" class="btn" id="d37next">下拍</button>
+    <button type="button" class="btn" id="d37first">首次进点</button>
+    <button type="button" class="btn" id="d37birth">出生</button>
+    <button type="button" class="btn" id="d37min">满 45 拍</button>
+    <button type="button" class="btn" id="d37release">独立</button>
+    <button type="button" class="btn" id="d37meal">首次补能</button>
+  </div>
+  <div class="sr-only" aria-live="polite" id="d37live"></div>
+  <span hidden aria-hidden="true" id="d37color"></span>
+  <script id="d37data" type="application/json">__CASES__</script>
+  <script>
+  (()=>{
+    const root=document.getElementById('duck37')
+    const el=id=>root.querySelector('#d37'+id)
+    const scenes=JSON.parse(el('data').textContent),select=el('case'),tick=el('tick')
+    const canvas=el('board'),g=canvas.getContext('2d')
+    const act={F:'前进',L:'左转',R:'右转',Z:'小睡',X:'恢复',S:'停留','-':'起点'}
+    const cols=25,rows=17
+    const coords=p=>[p%cols+.5,Math.floor(p/cols)+.5]
+    const position=(a,b,u)=>a.map((v,i)=>v+(b[i]-v)*u)
+    let scene,frames,t=0,live=false,raf=0,then=0,speed=7,chosen=0,colors={}
+    let steps=[],ready=[],custom=null,compareFrame=null
+    function readColors(){
+      const sample=el('color')
+      const color=k=>{sample.style.color='var(--'+k+')';return getComputedStyle(sample).color}
+      colors={fg:color('foreground'),bg:color('background'),a:color('viz-series-1'),b:color('viz-series-2'),good:color('green'),risk:color('purple')}
+    }
+    const disc=(xy,r,color,opacity=1,weight=0)=>{
+      g.globalAlpha=opacity;g.beginPath();g.arc(xy[0],xy[1],r,0,Math.PI*2)
+      if(weight){g.strokeStyle=color;g.lineWidth=weight;g.stroke()}else{g.fillStyle=color;g.fill()}
+      g.globalAlpha=1
+    }
+    function path(points,col,width,alpha){
+      g.beginPath();points.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y))
+      g.strokeStyle=col;g.lineWidth=width;g.globalAlpha=alpha;g.stroke();g.globalAlpha=1
+    }
+    function picture(u=0){
+      const v=colors, pair=frames[t],nxt=frames[t+1]||pair
+      const active=t>=250&&t<=650&&(scene.birth===null||t<scene.birth)
+      g.setTransform(canvas.width/cols,0,0,canvas.height/rows,0,0)
+      g.clearRect(0,0,cols,rows);g.lineCap='round';g.lineJoin='round'
+      g.fillStyle=v.fg;g.globalAlpha=.145
+      for(const i of scene.walls)g.fillRect(i%cols,Math.floor(i/cols),1.005,1.005)
+      g.globalAlpha=1
+      for(const [i,k] of scene.items){
+        const a=coords(i)
+        if(ready[t][i]>t){disc(a,.056,v.fg,.24);continue}
+        if(k===3){
+          g.fillStyle=v.risk;g.save();g.translate(...a);g.rotate(Math.PI/4);g.fillRect(-.17,-.17,.34,.34);g.restore()
+        }else if(k===scene.good)disc(a,.17,v.good)
+        else disc(a,.145,v.fg,.5,.078)
+      }
+      const site=coords(scene.site),atBirth=scene.birth===t
+      disc(site,.61,v.fg,active||atBirth?.09:.03)
+      disc(site,.49,v.fg,active||atBirth?.85:.32,.064)
+      disc(site,.29,v.fg,active||atBirth?.66:.25,.06)
+      const together=pair[1]&&t<scene.release
+      const centers=pair.map((p,i)=>p?position(coords(p[0]),coords((nxt[i]||p)[0]),u):null)
+      for(const i of [1,0]){
+        if(!pair[i]||i&&together)continue
+        const since=i?Math.max(t-24,scene.release):Math.max(0,t-24)
+        const trail=frames.slice(since,t+1).filter(z=>z[i]).map(z=>coords(z[i][0]))
+        trail.push(centers[i]);path(trail,i?v.b:v.a,i?.125:.18,.28)
+      }
+      if(together)path(centers,v.fg,.1,.58)
+      pair.forEach((b,i)=>{
+        if(!b)return
+        const color=i?v.b:v.a,r=i?.34:.427,pt=centers[i]
+        if(b[6]||b[7]||atBirth)disc(pt,.63,color,.32,.09)
+        disc(pt,r+.045,v.bg)
+        disc(pt,r,color)
+        const angle=b[1]*Math.PI/2
+        disc([pt[0]+Math.cos(angle)*r*.52,pt[1]+Math.sin(angle)*r*.52],r*.225,v.bg)
+        if(b[4]==='Z')disc([pt[0]+.31,pt[1]-.48],.085,color,.75)
+      })
+      if(compareFrame)compareFrame(pair,u)
+    }
+    function resize(){
+      const width=canvas.clientWidth
+      if(width<1)return
+      const scale=Math.min(3,window.devicePixelRatio||1)
+      canvas.width=Math.round(width*scale);canvas.height=Math.round(width*rows/cols*scale)
+      readColors();picture()
+    }
+    function describe(b,i){
+      if(!b)return '未出生'
+      if(t===scene.birth)return i?'获得 52':'交出 52'
+      if(b[7])return '前路被挡'
+      if(b[5])return b[6]===0?'碰到空球':(b[5]===3?'风险球 ':'进食 ')+(b[6]>0?'+':'')+b[6]
+      if(i&&t<=scene.release)return b[4]==='F'?'跟上一步':b[4]==='Z'?'一起小睡':'等亲代'
+      return act[b[4]]
+    }
+    const stepsText=(n,limit,unit)=>limit?n+' / '+limit+' '+unit:n+' '+unit
+    function show(announce=true){
+      const pair=frames[t],born=!!pair[1]
+      const duration=born?Math.min(t,scene.release)-scene.birth:0
+      const remaining=duration>=scene.limits[0]&&steps[t]<scene.limits[1]?'还差 '+(scene.limits[1]-steps[t])+' 步':
+        steps[t]>=scene.limits[1]&&scene.limits[1]>0?'还差 '+(scene.limits[0]-duration)+' 拍':'跟随中'
+      const phase=t===scene.birth&&scene.birth===scene.release?'出生即独立':t===scene.birth?'出生':t===scene.release?'达到独立条件':
+        born?(t<scene.release?remaining:t===scene.meal?'首次自行补能':'已独立 '+(t-scene.release)+' 拍'):
+        t<250?'触发点未开放':t>650?'触发期结束':pair[0][0]===scene.site&&pair[0][4]==='F'?'体力不足 60':'触发点已开放'
+      tick.value=String(t);el('phase').textContent=phase
+      el('clock').textContent='第 '+t+' / '+(frames.length-1)+' 拍'
+      tick.setAttribute('aria-valuetext','第 '+t+' 拍，'+phase)
+      el('age').textContent=stepsText(duration,scene.limits[0],'拍')
+      el('move').textContent=stepsText(steps[t],scene.limits[1],'步')
+      pair.forEach((b,i)=>{
+        const kind=i?'n':'o',meter=el(kind+'m')
+        el(i?'new':'old').textContent=b?b[2].toFixed(2):'—'
+        meter.setAttribute('aria-valuenow',String(b?b[2]:0))
+        meter.firstElementChild.style.width=(b?b[2]:0)+'%'
+        el(kind+'a').textContent=describe(b,i)
+      })
+      el('back').disabled=t===0;el('next').disabled=t>=frames.length-1
+      const spoken='第 '+t+' 拍，'+phase+'。亲代体力 '+el('old').textContent+(born?'，幼崽体力 '+el('new').textContent+'，同行 '+duration+' 拍，走了 '+steps[t]+' 步。':'。')
+      canvas.setAttribute('aria-label',spoken)
+      if(announce)el('live').textContent=spoken
+      picture()
+    }
+    const save=()=>{
+      if(!window.openai?.setWidgetState||chosen===-1)return
+      window.openai.setWidgetState({modelContent:{dotMap:scene.id,worldTick:t,rule:scene.mode},privateContent:null}).catch(()=>{})
+    }
+    function pause(){
+      live=false;cancelAnimationFrame(raf);el('play').textContent='播放'
+    }
+    function seek(k,remember=true){
+      pause();t=Math.max(0,Math.min(frames.length-1,k));show()
+      if(remember)save()
+    }
+    function play(time){
+      if(!live)return
+      if(!then)then=time
+      const amount=Math.min(3,(time-then)*speed/1000)
+      const next=Math.floor(amount)
+      if(next>0){
+        t=Math.min(frames.length-1,t+next);then=time-(amount-next)*1000/speed
+        if(t===frames.length-1){seek(t);return}
+        show(false)
+      }
+      const u=amount-next
+      picture(u*u*(3-2*u));raf=requestAnimationFrame(play)
+    }
+    function open(index,start){
+      pause();chosen=index;scene=index===-1?custom:scenes[index]
+      select.value=String(index);frames=scene.frames;tick.max=String(frames.length-1)
+      steps=[];ready=[]
+      const food=new Uint16Array(cols*rows)
+      for(const [pos,k] of scene.items)if(k===3)food[pos]=60
+      let count=0
+      frames.forEach((pair,i)=>{
+        if(pair[1]&&i<=scene.release&&pair[1][4]==='F')count++
+        steps.push(count)
+        for(const b of pair)if(b&&b[5])food[b[0]]=i+90
+        ready.push(food.slice())
+      })
+      el('before').style.width=((scene.birth??0)/10)+'%'
+      el('span').style.width=((scene.release??0)-(scene.birth??0))/10+'%'
+      el('min').disabled=scene.birth===null
+      el('min').onclick=()=>seek(scene.birth+45)
+      for(const [btn,point] of [['first',scene.firstEntry],['birth',scene.birth],['release',scene.release],['meal',scene.meal]]){
+        const jump=el(btn)
+        jump.disabled=point===null||(btn==='first'&&point===scene.birth)
+        jump.onclick=()=>seek(point)
+      }
+      seek(start??scene.birth??scene.firstEntry??250,false)
+      if(whenOpen)whenOpen(scene)
+    }
+    let whenOpen=null
+    for(const [i,s] of scenes.entries())select.add(new Option(s.label,String(i)))
+    select.onchange=()=>{open(Number(select.value));save()}
+    tick.oninput=()=>seek(Number(tick.value),false)
+    tick.onchange=save
+    el('back').onclick=()=>seek(t-1)
+    el('next').onclick=()=>seek(t+1)
+    el('play').onclick=()=>{
+      if(live){seek(t);return}
+      if(t===frames.length-1)seek(0,false)
+      live=true;then=0;el('play').textContent='暂停';raf=requestAnimationFrame(play)
+    }
+    function restore(obj){
+      const s=obj?.modelContent??obj
+      const i=scenes.findIndex(a=>a.id===s?.dotMap&&a.mode===s?.rule)
+      if(i<0||!Number.isInteger(s.worldTick))return false
+      if(i!==chosen||!scene||t!==s.worldTick)open(i,s.worldTick)
+      return true
+    }
+    window.addEventListener('openai:set_globals',e=>{
+      const state=e.detail?.globals?.widgetState
+      if(state!==undefined&&!restore(state))open(0)
+    })
+    document.addEventListener('visibilitychange',()=>{if(document.hidden&&live)seek(t,false)})
+    readColors()
+    if(!restore(window.openai?.widgetState))open(0)
+    new ResizeObserver(resize).observe(canvas)
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',resize)
+    new MutationObserver(resize).observe(document.documentElement,{attributes:true,attributeFilter:['class','data-theme','style']})
+    /*LAB37*/
+  })()
+  </script>
+</div>

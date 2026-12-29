@@ -1,0 +1,106 @@
+{
+  "B": {
+    "familiar": {
+      "eight": 15,
+      "topics": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        3,
+        0,
+        8
+      ],
+      "relative": 332,
+      "ties": 0,
+      "disturbance": 0.40347222222222223,
+      "sensitivity": 0.3423611111111111,
+      "other_tight": 68,
+      "other_calm": 56,
+      "same": 33,
+      "opposing": 184
+    },
+    "varied": {
+      "eight": 4,
+      "topics": [
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative": 349,
+      "ties": 0,
+      "disturbance": 0.2263888888888889,
+      "sensitivity": 0.2569444444444444,
+      "other_tight": 25,
+      "other_calm": 23,
+      "same": 79,
+      "opposing": 5
+    }
+  },
+  "C": {
+    "familiar": {
+      "eight": 28,
+      "topics": [
+        4,
+        0,
+        2,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2,
+        3,
+        0,
+        14
+      ],
+      "relative": 332,
+      "ties": 0,
+      "disturbance": 0.4125,
+      "sensitivity": 0.4083333333333333,
+      "other_tight": 95,
+      "other_calm": 79,
+      "same": 60,
+      "opposing": 223
+    },
+    "varied": {
+      "eight": 8,
+      "topics": [
+        2,
+        0,
+        3,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative": 359,
+      "ties": 0,
+      "disturbance": 0.25555555555555554,
+      "sensitivity": 0.3138888888888889,
+      "other_tight": 61,
+      "other_calm": 32,
+      "same": 133,
+      "opposing": 8
+    }
+  }
+}

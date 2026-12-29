@@ -1,0 +1,60 @@
+{
+  "explicit": {
+    "global_vs_local": {
+      "before": 11,
+      "after": 55,
+      "retained": 7,
+      "gained": 48,
+      "lost": 4,
+      "neither": 181
+    },
+    "original_B_vs_local": {
+      "before": 50,
+      "after": 55,
+      "retained": 32,
+      "gained": 23,
+      "lost": 18,
+      "neither": 167
+    },
+    "both_assignments": {
+      "before": 3,
+      "after": 21,
+      "retained": 2,
+      "gained": 19,
+      "lost": 1,
+      "neither": 98
+    },
+    "improved": 13,
+    "worsened": 0,
+    "robust_topics": 5
+  },
+  "implicit": {
+    "global_vs_local": {
+      "before": 7,
+      "after": 13,
+      "retained": 1,
+      "gained": 12,
+      "lost": 6,
+      "neither": 221
+    },
+    "original_B_vs_local": {
+      "before": 14,
+      "after": 13,
+      "retained": 4,
+      "gained": 9,
+      "lost": 10,
+      "neither": 217
+    },
+    "both_assignments": {
+      "before": 1,
+      "after": 5,
+      "retained": 0,
+      "gained": 5,
+      "lost": 1,
+      "neither": 114
+    },
+    "improved": 8,
+    "worsened": 3,
+    "robust_topics": 0
+  }
+}

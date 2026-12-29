@@ -1,0 +1,125 @@
+{
+  "19": {
+    "bytes": 6562816,
+    "archive_rows": 76,
+    "disk_bytes": 6091820,
+    "forecast_shapes": [
+      [
+        32,
+        1024
+      ],
+      [
+        32,
+        256
+      ],
+      [
+        32,
+        256
+      ]
+    ],
+    "turn": 92
+  },
+  "71": {
+    "bytes": 6562816,
+    "archive_rows": 76,
+    "disk_bytes": 6091429,
+    "forecast_shapes": [
+      [
+        32,
+        1024
+      ],
+      [
+        32,
+        256
+      ],
+      [
+        32,
+        256
+      ]
+    ],
+    "turn": 92
+  },
+  "233": {
+    "bytes": 6562816,
+    "archive_rows": 76,
+    "disk_bytes": 6091393,
+    "forecast_shapes": [
+      [
+        32,
+        1024
+      ],
+      [
+        32,
+        256
+      ],
+      [
+        32,
+        256
+      ]
+    ],
+    "turn": 92
+  },
+  "509": {
+    "bytes": 6562816,
+    "archive_rows": 76,
+    "disk_bytes": 6091876,
+    "forecast_shapes": [
+      [
+        32,
+        1024
+      ],
+      [
+        32,
+        256
+      ],
+      [
+        32,
+        256
+      ]
+    ],
+    "turn": 92
+  },
+  "997": {
+    "bytes": 6562816,
+    "archive_rows": 76,
+    "disk_bytes": 6090996,
+    "forecast_shapes": [
+      [
+        32,
+        1024
+      ],
+      [
+        32,
+        256
+      ],
+      [
+        32,
+        256
+      ]
+    ],
+    "turn": 92
+  },
+  "rounding": [
+    {
+      "seed": 997,
+      "row": 206,
+      "cell": 70,
+      "batch": 0,
+      "single": 1,
+      "outcomes": [
+        {
+          "top_index": 12,
+          "proposed": -1,
+          "top": 0.31550347805023193,
+          "margin": 0.0036818087100982666
+        },
+        {
+          "top_index": 12,
+          "proposed": -1,
+          "top": 0.32122743129730225,
+          "margin": 0.006714731454849243
+        }
+      ]
+    }
+  ]
+}

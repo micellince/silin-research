@@ -1,0 +1,188 @@
+{
+  "main": {
+    "maps": 1536,
+    "births": 309,
+    "reasons": {
+      "miss": 1224,
+      "ok": 309,
+      "insufficient": 3
+    },
+    "frames": 16683,
+    "seen": 16683,
+    "front": 5118,
+    "rear": 11565,
+    "childSeen": 16683,
+    "birthMidPlan": 1,
+    "moves": 7477,
+    "decisions": 26155,
+    "changed": 20,
+    "childDecisions": 14786,
+    "childChanged": 1,
+    "postNear": 1280,
+    "postFill": 506,
+    "postExpected": 697.9777907527042,
+    "birthInFront": 309,
+    "firstMoveBehind": 309,
+    "actualShift": 33,
+    "whileAttached": 11,
+    "changedParents": 18,
+    "shiftedActions": 33,
+    "sameFirstStep": 194,
+    "early": {
+      "full": 0.30717180121504084,
+      "image": 0.25297897347380544,
+      "motor": 0.26023642884744524,
+      "hit": 0.42071197411003236,
+      "hitImage": 0.3128371089536138,
+      "hitMotor": 0.34573894282632145,
+      "hitStay": 0,
+      "ifWait": 0.19520566586901925,
+      "hitCount": 0.5107874865156419
+    },
+    "late": {
+      "full": 0.7273602401067796,
+      "image": 0.40474504615878165,
+      "motor": 0.47506097020512433,
+      "hit": 0.9050701186623517,
+      "hitImage": 0.43096008629989213,
+      "hitMotor": 0.6127292340884574,
+      "hitStay": 0,
+      "ifWait": 0.09743157222571365,
+      "hitCount": 0.9784250269687162
+    },
+    "paired": {
+      "late_full-early_full": [
+        0.42018843889173874,
+        0.40342649454003676,
+        0.4367633369818824
+      ],
+      "late_hit-early_hit": [
+        0.48435814455231935,
+        0.4600862998921252,
+        0.5091693635382956
+      ],
+      "late_hit-late_hitImage": [
+        0.4741100323624596,
+        0.4498381877022654,
+        0.49784250269687164
+      ],
+      "late_hit-late_hitMotor": [
+        0.2923408845738943,
+        0.267529665587918,
+        0.31715210355987056
+      ],
+      "late_hit-late_hitCount": [
+        -0.07335490830636461,
+        -0.08468176914778856,
+        -0.06256742179072275
+      ],
+      "fwd-wait": [
+        0.8167833978268876,
+        0.8118473310065009,
+        0.8214763940751887
+      ]
+    },
+    "firstIndependent": {
+      "n": 165,
+      "predicted": 0.8764158220625791,
+      "filled": 107
+    },
+    "frozenProbe": {
+      "fwd": 0.8906222944593075,
+      "wait": 0.07383889663241995
+    }
+  },
+  "held": {
+    "maps": 768,
+    "births": 165,
+    "reasons": {
+      "ok": 165,
+      "miss": 599,
+      "insufficient": 4
+    },
+    "frames": 8852,
+    "seen": 8852,
+    "front": 2651,
+    "rear": 6201,
+    "childSeen": 8852,
+    "birthMidPlan": 1,
+    "moves": 4009,
+    "decisions": 13593,
+    "changed": 14,
+    "childDecisions": 7662,
+    "childChanged": 4,
+    "postNear": 656,
+    "postFill": 259,
+    "postExpected": 358.9212891169163,
+    "birthInFront": 165,
+    "firstMoveBehind": 165,
+    "actualShift": 26,
+    "whileAttached": 7,
+    "changedParents": 13,
+    "shiftedActions": 26,
+    "sameFirstStep": 102,
+    "early": {
+      "full": 0.3029876234976035,
+      "image": 0.2486662619030876,
+      "motor": 0.2552913555111157,
+      "hit": 0.4202020202020202,
+      "hitImage": 0.29393939393939394,
+      "hitMotor": 0.33030303030303027,
+      "hitStay": 0,
+      "ifWait": 0.19353495519717462,
+      "hitCount": 0.5111111111111111
+    },
+    "late": {
+      "full": 0.7382300234683675,
+      "image": 0.42300421791117665,
+      "motor": 0.4818435538152711,
+      "hit": 0.9090909090909091,
+      "hitImage": 0.4626262626262626,
+      "hitMotor": 0.6232323232323232,
+      "hitStay": 0,
+      "ifWait": 0.10194766424599516,
+      "hitCount": 0.9797979797979798
+    },
+    "paired": {
+      "late_full-early_full": [
+        0.43524239997076397,
+        0.41160009045259177,
+        0.45697553384453604
+      ],
+      "late_hit-early_hit": [
+        0.48888888888888893,
+        0.4555555555555556,
+        0.5232323232323233
+      ],
+      "late_hit-late_hitImage": [
+        0.4464646464646465,
+        0.4131313131313131,
+        0.47979797979797983
+      ],
+      "late_hit-late_hitMotor": [
+        0.28585858585858587,
+        0.24949494949494952,
+        0.32222222222222224
+      ],
+      "late_hit-late_hitCount": [
+        -0.07070707070707069,
+        -0.08484848484848484,
+        -0.056565656565656555
+      ],
+      "fwd-wait": [
+        0.8170648155263651,
+        0.8108000122558887,
+        0.8229360215334092
+      ]
+    },
+    "firstIndependent": {
+      "n": 79,
+      "predicted": 0.878562111710955,
+      "filled": 52
+    },
+    "frozenProbe": {
+      "fwd": 0.8941781245781257,
+      "wait": 0.0771133090517606
+    }
+  }
+}

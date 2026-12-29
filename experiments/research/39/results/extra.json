@@ -1,0 +1,654 @@
+{
+  "old": {
+    "n": 474,
+    "first": {
+      "all": {
+        "n": 472,
+        "transitions": {
+          "F>F": 87,
+          "F>G": 101,
+          "F>L": 6,
+          "F>P": 83,
+          "F>R": 1,
+          "F>Z": 1,
+          "G>G": 7,
+          "L>G": 28,
+          "L>L": 12,
+          "L>P": 16,
+          "L>R": 2,
+          "P>P": 3,
+          "R>G": 22,
+          "R>L": 1,
+          "R>P": 17,
+          "R>R": 13,
+          "S>G": 21,
+          "S>P": 13,
+          "S>S": 15,
+          "Z>F": 1,
+          "Z>G": 10,
+          "Z>L": 2,
+          "Z>P": 8,
+          "Z>Z": 2
+        },
+        "after": {
+          "F": 88,
+          "G": 189,
+          "L": 21,
+          "P": 140,
+          "R": 16,
+          "S": 15,
+          "Z": 3
+        },
+        "restored": {
+          "F": 279,
+          "G": 7,
+          "L": 58,
+          "P": 3,
+          "R": 53,
+          "S": 49,
+          "Z": 23
+        }
+      },
+      "both": {
+        "n": 207,
+        "transitions": {
+          "F>F": 22,
+          "F>G": 49,
+          "F>P": 44,
+          "G>G": 4,
+          "L>G": 18,
+          "L>L": 3,
+          "L>P": 9,
+          "P>P": 1,
+          "R>G": 12,
+          "R>P": 11,
+          "R>R": 1,
+          "S>G": 15,
+          "S>P": 8,
+          "S>S": 2,
+          "Z>G": 4,
+          "Z>P": 4
+        },
+        "after": {
+          "F": 22,
+          "G": 102,
+          "L": 3,
+          "P": 77,
+          "R": 1,
+          "S": 2
+        },
+        "restored": {
+          "F": 115,
+          "G": 4,
+          "L": 30,
+          "P": 1,
+          "R": 24,
+          "S": 25,
+          "Z": 8
+        }
+      }
+    },
+    "shadow": {
+      "n": 114650,
+      "offer": 42437,
+      "dual": 21289,
+      "diff": 47,
+      "plus": 3,
+      "minus": 0,
+      "swap": 0,
+      "noCross": 0,
+      "actual": 1417,
+      "changedMaps": 42,
+      "purpleMaps": 3,
+      "gapMaps": 474
+    },
+    "immediate": {
+      "all": {
+        "n": 34,
+        "full": 33,
+        "headToPurple": 3,
+        "leavePurple": 4,
+        "sameFirstAction": 5,
+        "sameFirstContact": 4,
+        "sameHits": 15,
+        "purpleCount": [
+          4,
+          20,
+          9
+        ],
+        "neverSeparate": 0
+      },
+      "purple": {
+        "n": 7,
+        "full": 7,
+        "headToPurple": 3,
+        "leavePurple": 4,
+        "sameFirstAction": 3,
+        "sameFirstContact": 3,
+        "sameHits": 2,
+        "purpleCount": [
+          0,
+          4,
+          3
+        ],
+        "neverSeparate": 0
+      },
+      "sleep": 14,
+      "scoredBoth": 2,
+      "phases": {
+        "early": 16,
+        "late": 15,
+        "later": 3
+      },
+      "anyPurpleOpportunity": 3
+    },
+    "forks": {
+      "early": {
+        "moved": 20,
+        "by45": 12,
+        "late": 8,
+        "lateNoDot": 8,
+        "latePurple": 0,
+        "noDotTransitions": {
+          "F>R": 1,
+          "F>Z": 1,
+          "L>G": 1,
+          "S>G": 2,
+          "Z>F": 3
+        },
+        "latePurpleIds": [],
+        "latePursue": 0,
+        "lateLeave": 0,
+        "latePurplePhysicalNow": 0,
+        "lateWait": [
+          71,
+          107.5,
+          264
+        ],
+        "matchedSwap": 8,
+        "laterPurpleContactDiff": 7
+      },
+      "live": {
+        "moved": 45,
+        "by45": 12,
+        "late": 33,
+        "lateNoDot": 14,
+        "latePurple": 1,
+        "noDotTransitions": {
+          "F>Z": 4,
+          "G>R": 1,
+          "L>F": 1,
+          "L>P": 1,
+          "R>Z": 1,
+          "S>G": 3,
+          "Z>F": 1,
+          "Z>R": 1,
+          "Z>S": 1
+        },
+        "latePurpleIds": [
+          56
+        ],
+        "latePursue": 1,
+        "lateLeave": 0,
+        "latePurplePhysicalNow": 1,
+        "lateWait": [
+          60,
+          127.5,
+          264
+        ],
+        "matchedSwap": 14,
+        "laterPurpleContactDiff": 10
+      }
+    },
+    "tests": {
+      "rear0": {
+        "rank": {},
+        "firstPlace": {}
+      },
+      "early0": {
+        "rank": {},
+        "firstPlace": {}
+      },
+      "live0": {
+        "rank": {},
+        "firstPlace": {}
+      },
+      "rear45": {
+        "rank": {
+          "G>P": 19,
+          "P>G": 1
+        },
+        "firstPlace": {
+          "G>S": 35,
+          "S>G": 2
+        }
+      },
+      "early45": {
+        "rank": {
+          "G>P": 1,
+          "P>G": 5
+        },
+        "firstPlace": {
+          "G>S": 2,
+          "S>G": 8
+        }
+      },
+      "live45": {
+        "rank": {
+          "G>P": 1,
+          "P>G": 5
+        },
+        "firstPlace": {
+          "G>S": 2,
+          "S>G": 8
+        }
+      },
+      "rear180": {
+        "rank": {
+          "G>P": 28,
+          "P>G": 4
+        },
+        "firstPlace": {
+          "G>S": 27,
+          "S>G": 11
+        }
+      },
+      "early180": {
+        "rank": {
+          "G>P": 2,
+          "P>G": 3
+        },
+        "firstPlace": {
+          "G>S": 2,
+          "S>G": 3
+        }
+      },
+      "live180": {
+        "rank": {
+          "G>P": 3,
+          "P>G": 2
+        },
+        "firstPlace": {
+          "G>S": 3,
+          "S>G": 6
+        }
+      },
+      "rear350": {
+        "rank": {
+          "G>P": 27,
+          "P>G": 5
+        },
+        "firstPlace": {
+          "G>S": 32,
+          "S>G": 12
+        }
+      },
+      "early350": {
+        "rank": {
+          "P>G": 1
+        },
+        "firstPlace": {
+          "G>S": 1,
+          "S>G": 5
+        }
+      },
+      "live350": {
+        "rank": {
+          "G>P": 1,
+          "P>G": 1
+        },
+        "firstPlace": {
+          "G>S": 5,
+          "S>G": 5
+        }
+      }
+    }
+  },
+  "new": {
+    "n": 1770,
+    "first": {
+      "all": {
+        "n": 1760,
+        "transitions": {
+          "F>B": 1,
+          "F>F": 232,
+          "F>G": 455,
+          "F>L": 8,
+          "F>P": 291,
+          "F>R": 12,
+          "F>Z": 1,
+          "G>G": 23,
+          "L>G": 115,
+          "L>L": 57,
+          "L>P": 68,
+          "L>R": 3,
+          "P>P": 4,
+          "R>G": 90,
+          "R>L": 3,
+          "R>P": 64,
+          "R>R": 55,
+          "S>G": 86,
+          "S>L": 1,
+          "S>P": 53,
+          "S>R": 1,
+          "S>S": 42,
+          "Z>B": 1,
+          "Z>F": 10,
+          "Z>G": 42,
+          "Z>L": 1,
+          "Z>P": 28,
+          "Z>R": 3,
+          "Z>S": 3,
+          "Z>Z": 7
+        },
+        "after": {
+          "B": 2,
+          "F": 242,
+          "G": 811,
+          "L": 70,
+          "P": 508,
+          "R": 74,
+          "S": 45,
+          "Z": 8
+        },
+        "restored": {
+          "F": 1000,
+          "G": 23,
+          "L": 243,
+          "P": 4,
+          "R": 212,
+          "S": 183,
+          "Z": 95
+        }
+      },
+      "both": {
+        "n": 732,
+        "transitions": {
+          "F>F": 48,
+          "F>G": 202,
+          "F>L": 1,
+          "F>P": 161,
+          "G>G": 11,
+          "L>G": 58,
+          "L>L": 11,
+          "L>P": 39,
+          "P>P": 1,
+          "R>G": 36,
+          "R>L": 1,
+          "R>P": 38,
+          "R>R": 9,
+          "S>G": 38,
+          "S>P": 29,
+          "S>S": 10,
+          "Z>B": 1,
+          "Z>F": 1,
+          "Z>G": 24,
+          "Z>P": 12,
+          "Z>Z": 1
+        },
+        "after": {
+          "B": 1,
+          "F": 49,
+          "G": 369,
+          "L": 13,
+          "P": 280,
+          "R": 9,
+          "S": 10,
+          "Z": 1
+        },
+        "restored": {
+          "F": 412,
+          "G": 11,
+          "L": 108,
+          "P": 1,
+          "R": 84,
+          "S": 77,
+          "Z": 39
+        }
+      }
+    },
+    "shadow": {
+      "n": 427791,
+      "offer": 153111,
+      "dual": 79279,
+      "diff": 167,
+      "plus": 12,
+      "minus": 6,
+      "swap": 0,
+      "noCross": 0,
+      "actual": 5183,
+      "changedMaps": 155,
+      "purpleMaps": 17,
+      "gapMaps": 1770
+    },
+    "immediate": {
+      "all": {
+        "n": 112,
+        "full": 110,
+        "headToPurple": 9,
+        "leavePurple": 3,
+        "sameFirstAction": 14,
+        "sameFirstContact": 8,
+        "sameHits": 59,
+        "purpleCount": [
+          19,
+          75,
+          16
+        ],
+        "neverSeparate": 2
+      },
+      "purple": {
+        "n": 12,
+        "full": 12,
+        "headToPurple": 9,
+        "leavePurple": 3,
+        "sameFirstAction": 2,
+        "sameFirstContact": 2,
+        "sameHits": 2,
+        "purpleCount": [
+          1,
+          8,
+          3
+        ],
+        "neverSeparate": 1
+      },
+      "sleep": 64,
+      "scoredBoth": 5,
+      "phases": {
+        "early": 75,
+        "late": 30,
+        "later": 7
+      },
+      "anyPurpleOpportunity": 5
+    },
+    "forks": {
+      "early": {
+        "moved": 106,
+        "by45": 69,
+        "late": 37,
+        "lateNoDot": 37,
+        "latePurple": 6,
+        "noDotTransitions": {
+          "F>G": 5,
+          "F>P": 5,
+          "F>R": 2,
+          "F>Z": 6,
+          "G>L": 1,
+          "L>P": 1,
+          "L>Z": 1,
+          "R>Z": 2,
+          "S>Z": 5,
+          "Z>F": 3,
+          "Z>L": 2,
+          "Z>R": 3,
+          "Z>S": 1
+        },
+        "latePurpleIds": [
+          10644,
+          11633,
+          12385,
+          14484,
+          16886,
+          17346
+        ],
+        "latePursue": 6,
+        "lateLeave": 0,
+        "latePurplePhysicalNow": 4,
+        "lateWait": [
+          46,
+          97,
+          335
+        ],
+        "matchedSwap": 37,
+        "laterPurpleContactDiff": 30
+      },
+      "live": {
+        "moved": 131,
+        "by45": 69,
+        "late": 62,
+        "lateNoDot": 35,
+        "latePurple": 6,
+        "noDotTransitions": {
+          "F>G": 3,
+          "F>L": 1,
+          "F>P": 5,
+          "F>R": 1,
+          "F>Z": 5,
+          "G>L": 1,
+          "G>R": 1,
+          "L>G": 1,
+          "L>P": 1,
+          "L>Z": 2,
+          "R>Z": 2,
+          "S>G": 1,
+          "S>Z": 1,
+          "Z>F": 6,
+          "Z>R": 3,
+          "Z>S": 1
+        },
+        "latePurpleIds": [
+          10644,
+          11633,
+          12385,
+          14484,
+          16886,
+          17346
+        ],
+        "latePursue": 6,
+        "lateLeave": 0,
+        "latePurplePhysicalNow": 4,
+        "lateWait": [
+          68,
+          118,
+          335
+        ],
+        "matchedSwap": 35,
+        "laterPurpleContactDiff": 24
+      }
+    },
+    "tests": {
+      "rear0": {
+        "rank": {},
+        "firstPlace": {}
+      },
+      "early0": {
+        "rank": {},
+        "firstPlace": {}
+      },
+      "live0": {
+        "rank": {},
+        "firstPlace": {}
+      },
+      "rear45": {
+        "rank": {
+          "G>P": 83,
+          "P>G": 10
+        },
+        "firstPlace": {
+          "G>S": 138,
+          "S>G": 8
+        }
+      },
+      "early45": {
+        "rank": {
+          "G>P": 4,
+          "P>G": 20
+        },
+        "firstPlace": {
+          "G>S": 1,
+          "S>G": 26
+        }
+      },
+      "live45": {
+        "rank": {
+          "G>P": 4,
+          "P>G": 20
+        },
+        "firstPlace": {
+          "G>S": 1,
+          "S>G": 26
+        }
+      },
+      "rear180": {
+        "rank": {
+          "G>P": 96,
+          "P>G": 16
+        },
+        "firstPlace": {
+          "G>S": 93,
+          "S>G": 46
+        }
+      },
+      "early180": {
+        "rank": {
+          "G>P": 4,
+          "P>G": 7
+        },
+        "firstPlace": {
+          "G>S": 18,
+          "S>G": 8
+        }
+      },
+      "live180": {
+        "rank": {
+          "G>P": 5,
+          "P>G": 10
+        },
+        "firstPlace": {
+          "G>S": 18,
+          "S>G": 15
+        }
+      },
+      "rear350": {
+        "rank": {
+          "G>P": 98,
+          "P>G": 16
+        },
+        "firstPlace": {
+          "G>S": 118,
+          "S>G": 54
+        }
+      },
+      "early350": {
+        "rank": {
+          "G>P": 9,
+          "P>G": 3
+        },
+        "firstPlace": {
+          "G>S": 13,
+          "S>G": 6
+        }
+      },
+      "live350": {
+        "rank": {
+          "G>P": 11,
+          "P>G": 4
+        },
+        "firstPlace": {
+          "G>S": 14,
+          "S>G": 10
+        }
+      }
+    }
+  }
+}

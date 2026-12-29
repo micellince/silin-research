@@ -1,0 +1,160 @@
+{
+  "folds": [
+    {
+      "explicit": [
+        18,
+        2,
+        19,
+        9,
+        20,
+        22,
+        0,
+        5
+      ],
+      "implicit": [
+        9,
+        7,
+        4,
+        18,
+        12,
+        10,
+        11,
+        19
+      ],
+      "wordings": [
+        5,
+        7,
+        8,
+        6
+      ]
+    },
+    {
+      "explicit": [
+        1,
+        6,
+        10,
+        21,
+        4,
+        17,
+        11,
+        13
+      ],
+      "implicit": [
+        5,
+        21,
+        6,
+        0,
+        8,
+        1,
+        23,
+        3
+      ],
+      "wordings": [
+        3,
+        4,
+        1,
+        10
+      ]
+    },
+    {
+      "explicit": [
+        8,
+        7,
+        3,
+        16,
+        12,
+        23,
+        15,
+        14
+      ],
+      "implicit": [
+        16,
+        17,
+        13,
+        15,
+        22,
+        20,
+        2,
+        14
+      ],
+      "wordings": [
+        0,
+        2,
+        11,
+        9
+      ]
+    }
+  ],
+  "bias": {
+    "ctx_displacement": {
+      "explicit": [
+        -0.00643,
+        0.006722
+      ],
+      "implicit": [
+        0.066675,
+        -0.076126
+      ],
+      "unshifted": 8,
+      "subtract_explicit": 9,
+      "other_seven": 15,
+      "same_pair": 74
+    },
+    "flat_displacement": {
+      "explicit": [
+        0.003182,
+        0.006354
+      ],
+      "implicit": [
+        0.076562,
+        -0.075124
+      ],
+      "unshifted": 7,
+      "subtract_explicit": 9,
+      "other_seven": 15,
+      "same_pair": 81
+    },
+    "float_in_displacement": {
+      "explicit": [
+        -0.000233,
+        0.005448
+      ],
+      "implicit": [
+        0.089012,
+        -0.088903
+      ],
+      "unshifted": 4,
+      "subtract_explicit": 4,
+      "other_seven": 19,
+      "same_pair": 86
+    },
+    "float_both_displacement": {
+      "explicit": [
+        -0.005712,
+        0.000967
+      ],
+      "implicit": [
+        0.135797,
+        -0.128287
+      ],
+      "unshifted": 6,
+      "subtract_explicit": 5,
+      "other_seven": 24,
+      "same_pair": 99
+    },
+    "float_both_continuous": {
+      "explicit": [
+        -0.007337,
+        0.000241
+      ],
+      "implicit": [
+        0.153829,
+        -0.143972
+      ],
+      "unshifted": 4,
+      "subtract_explicit": 6,
+      "other_seven": 24,
+      "same_pair": 102
+    }
+  }
+}

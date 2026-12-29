@@ -1,0 +1,12 @@
+{
+  "heldout.npz": "9f0db501d39d49e87a794700a159f34378cf17a73ca4152bce8260fcd1aef05a",
+  "smoke.npz": "81c07af99f9e552ba228f36ae46250ec82726c4694274617ab5cb5fe05d089d3",
+  "results/projection.pt": "399563acfecbe9446bcf775fcea4ae9b825738cbabaf2aa20c01443304c63971",
+  "personal.py": "9fe6680287b95f3d491508cda65f516e3f5a753ca06f96062f715314ce8a7f72",
+  "diagnose.py": "eda5a7bf4a315e240fc94055eb3b91203c9bc312a3bcd99e79a0fcb0d36d9ba5",
+  "results/assessment.json": "498b65b17fba2236dd812a4715a4577c5d8f4a04cc7be24deb9e891c9207d872",
+  "results/challenge.json": "d5987716bc953bc4ae9ef1e78135598e2685073213fefb239927d279981169a7",
+  "results/diagnostics.json": "ba6c35bdd927546fa3699a2a239eeb3087f020bf17c083a0cd28221d0a64987d",
+  "results/challenge_scores.npz": "a768460d2b51774cbb0cc96c5cebb9ba5011a5a811e4b13544b2680c0296a385",
+  "results/evidence.npz": "8c7006e2fd56ba6cc857722a3219584c5d76e8d5c73a8d24e0477cc13243e36f"
+}

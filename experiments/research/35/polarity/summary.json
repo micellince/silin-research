@@ -1,0 +1,316 @@
+{
+  "active": 60,
+  "trajectories": 60,
+  "B": {
+    "overall": {
+      "n": 480,
+      "relative": 245,
+      "tie": 0,
+      "four": 1,
+      "all_reversed": 1,
+      "mean_delta": 0.00014900862006470562
+    },
+    "swap_entity": {
+      "n": 240,
+      "relative": 113,
+      "tie": 0,
+      "four": 0,
+      "all_reversed": 1,
+      "mean_delta": -0.0011033333799180885
+    },
+    "swap_time": {
+      "n": 240,
+      "relative": 132,
+      "tie": 0,
+      "four": 1,
+      "all_reversed": 0,
+      "mean_delta": 0.0014013506200474997
+    },
+    "per_item": [
+      {
+        "n": 30,
+        "relative": 8,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 1,
+        "mean_delta": -0.0032272614538669587
+      },
+      {
+        "n": 30,
+        "relative": 16,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.004152677146097025
+      },
+      {
+        "n": 30,
+        "relative": 13,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": -0.0018937831744551658
+      },
+      {
+        "n": 30,
+        "relative": 4,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": -0.01313148532062769
+      },
+      {
+        "n": 30,
+        "relative": 21,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.0035715177344779175
+      },
+      {
+        "n": 30,
+        "relative": 25,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.0046242949863274894
+      },
+      {
+        "n": 30,
+        "relative": 12,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": -0.0017498089621464411
+      },
+      {
+        "n": 30,
+        "relative": 14,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": -0.001172817995150884
+      },
+      {
+        "n": 30,
+        "relative": 21,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.0008564760908484458
+      },
+      {
+        "n": 30,
+        "relative": 15,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.0004356106743216515
+      },
+      {
+        "n": 30,
+        "relative": 19,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.005074471266319354
+      },
+      {
+        "n": 30,
+        "relative": 13,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": -0.0013663399343689282
+      },
+      {
+        "n": 30,
+        "relative": 19,
+        "tie": 0,
+        "four": 1,
+        "all_reversed": 0,
+        "mean_delta": 0.004045996163040399
+      },
+      {
+        "n": 30,
+        "relative": 15,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.002127317152917385
+      },
+      {
+        "n": 30,
+        "relative": 12,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": -0.003354002193858226
+      },
+      {
+        "n": 30,
+        "relative": 18,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.003391275741159916
+      }
+    ]
+  },
+  "C": {
+    "overall": {
+      "n": 480,
+      "relative": 273,
+      "tie": 0,
+      "four": 2,
+      "all_reversed": 1,
+      "mean_delta": 0.0006153716788200351
+    },
+    "swap_entity": {
+      "n": 240,
+      "relative": 127,
+      "tie": 0,
+      "four": 0,
+      "all_reversed": 1,
+      "mean_delta": -0.0006269395530883533
+    },
+    "swap_time": {
+      "n": 240,
+      "relative": 146,
+      "tie": 0,
+      "four": 2,
+      "all_reversed": 0,
+      "mean_delta": 0.0018576829107284235
+    },
+    "per_item": [
+      {
+        "n": 30,
+        "relative": 11,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": -0.0030668854247778653
+      },
+      {
+        "n": 30,
+        "relative": 16,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.003250446589663625
+      },
+      {
+        "n": 30,
+        "relative": 17,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 1,
+        "mean_delta": -0.003000484484558304
+      },
+      {
+        "n": 30,
+        "relative": 5,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": -0.014781165902968496
+      },
+      {
+        "n": 30,
+        "relative": 29,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.00714798163001736
+      },
+      {
+        "n": 30,
+        "relative": 24,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.008340148321197678
+      },
+      {
+        "n": 30,
+        "relative": 15,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": -0.001121991768013686
+      },
+      {
+        "n": 30,
+        "relative": 10,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": -0.0017835653852671385
+      },
+      {
+        "n": 30,
+        "relative": 12,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": -0.0009464399811501304
+      },
+      {
+        "n": 30,
+        "relative": 20,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.004108828418732931
+      },
+      {
+        "n": 30,
+        "relative": 21,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.004419259773567319
+      },
+      {
+        "n": 30,
+        "relative": 16,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": -0.004792672349140048
+      },
+      {
+        "n": 30,
+        "relative": 24,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.007602457612908135
+      },
+      {
+        "n": 30,
+        "relative": 20,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": 0.003429380637438347
+      },
+      {
+        "n": 30,
+        "relative": 13,
+        "tie": 0,
+        "four": 0,
+        "all_reversed": 0,
+        "mean_delta": -0.005112528094711403
+      },
+      {
+        "n": 30,
+        "relative": 20,
+        "tie": 0,
+        "four": 2,
+        "all_reversed": 0,
+        "mean_delta": 0.006153177268182238
+      }
+    ]
+  }
+}

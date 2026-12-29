@@ -1,0 +1,1028 @@
+{
+  "birth": {
+    "decoder": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 0.9166666666666666,
+        "body_delta": 0.031655453145504,
+        "decoder_delta": 0.13525564968585968,
+        "active": 0.6888888888888889,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": {
+          "input_images": 160,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.027060605585575104,
+        "decoder_delta": 0.11297592520713806,
+        "active": 0.762962962962963,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 9,
+        "read": 12,
+        "params": 21953,
+        "check": {
+          "input_images": 320,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.03410830721259117,
+        "decoder_delta": 0.12576499581336975,
+        "active": 0.6148148148148148,
+        "new_output_activity": 0.6125661375661375
+      },
+      {
+        "through": 60,
+        "side": 9,
+        "read": 15,
+        "params": 28514,
+        "check": {
+          "input_images": 480,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.02808411419391632,
+        "decoder_delta": 0.11344597488641739,
+        "active": 0.6395061728395062,
+        "new_output_activity": 0.6195023148148148
+      }
+    ],
+    "joint": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 0.9166666666666666,
+        "body_delta": 0.031655453145504,
+        "decoder_delta": 0.13525564968585968,
+        "active": 0.6888888888888889,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": {
+          "input_images": 160,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.027060605585575104,
+        "decoder_delta": 0.11297592520713806,
+        "active": 0.762962962962963,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 12,
+        "read": 12,
+        "params": 39026,
+        "check": {
+          "input_images": 320,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.032448817044496536,
+        "decoder_delta": 0.12319780886173248,
+        "active": 0.6527777777777778,
+        "new_output_activity": 0.6914351851851852
+      },
+      {
+        "through": 60,
+        "side": 15,
+        "read": 15,
+        "params": 79202,
+        "check": {
+          "input_images": 480,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.028007712215185165,
+        "decoder_delta": 0.0998486578464508,
+        "active": 0.6826666666666666,
+        "new_output_activity": 0.7492476851851851
+      }
+    ],
+    "joint_raw": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 0.9166666666666666,
+        "body_delta": 0.031655453145504,
+        "decoder_delta": 0.13525564968585968,
+        "active": 0.6888888888888889,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": {
+          "input_images": 160,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.027060605585575104,
+        "decoder_delta": 0.11297592520713806,
+        "active": 0.762962962962963,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 12,
+        "read": 12,
+        "params": 39026,
+        "check": {
+          "input_images": 320,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.033859580755233765,
+        "decoder_delta": 0.1174716204404831,
+        "active": 0.6194444444444445,
+        "new_output_activity": 0.6928240740740741
+      },
+      {
+        "through": 60,
+        "side": 15,
+        "read": 15,
+        "params": 79202,
+        "check": {
+          "input_images": 480,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.02668972685933113,
+        "decoder_delta": 0.10340626537799835,
+        "active": 0.6764444444444444,
+        "new_output_activity": 0.7486574074074074
+      }
+    ],
+    "fixed9": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 0.9166666666666666,
+        "body_delta": 0.031655453145504,
+        "decoder_delta": 0.13525564968585968,
+        "active": 0.6888888888888889,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": {
+          "input_images": 160,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.027060605585575104,
+        "decoder_delta": 0.11297592520713806,
+        "active": 0.762962962962963,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": null,
+        "trained": 0.9956521739130435,
+        "body_delta": 0.03347886726260185,
+        "decoder_delta": 0.13466626405715942,
+        "active": 0.6123456790123457,
+        "new_output_activity": null
+      },
+      {
+        "through": 60,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": null,
+        "trained": 0.967741935483871,
+        "body_delta": 0.027868323028087616,
+        "decoder_delta": 0.11217410862445831,
+        "active": 0.6518518518518519,
+        "new_output_activity": null
+      }
+    ],
+    "fixed6": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 0.9166666666666666,
+        "body_delta": 0.031655453145504,
+        "decoder_delta": 0.13525564968585968,
+        "active": 0.6888888888888889,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 0.8769230769230769,
+        "body_delta": 0.03190939873456955,
+        "decoder_delta": 0.13701103627681732,
+        "active": 0.7638888888888888,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 0.7478260869565218,
+        "body_delta": 0.03450538218021393,
+        "decoder_delta": 0.14123773574829102,
+        "active": 0.7027777777777777,
+        "new_output_activity": null
+      },
+      {
+        "through": 60,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 0.7258064516129032,
+        "body_delta": 0.02701004035770893,
+        "decoder_delta": 0.11653637886047363,
+        "active": 0.6333333333333333,
+        "new_output_activity": null
+      }
+    ]
+  },
+  "mixed_birth": {
+    "decoder": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 1.0,
+        "body_delta": 0.031382620334625244,
+        "decoder_delta": 0.13459542393684387,
+        "active": 0.675,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": {
+          "input_images": 160,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.026122964918613434,
+        "decoder_delta": 0.10762777179479599,
+        "active": 0.7925925925925926,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 9,
+        "read": 12,
+        "params": 21953,
+        "check": {
+          "input_images": 320,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.034890562295913696,
+        "decoder_delta": 0.12487231194972992,
+        "active": 0.5679012345679012,
+        "new_output_activity": 0.5794973544973545
+      },
+      {
+        "through": 60,
+        "side": 9,
+        "read": 15,
+        "params": 28514,
+        "check": {
+          "input_images": 480,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.02795911207795143,
+        "decoder_delta": 0.11433567106723785,
+        "active": 0.6172839506172839,
+        "new_output_activity": 0.5902777777777778
+      }
+    ],
+    "joint": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 1.0,
+        "body_delta": 0.031382620334625244,
+        "decoder_delta": 0.13459542393684387,
+        "active": 0.675,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": {
+          "input_images": 160,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.026122964918613434,
+        "decoder_delta": 0.10762777179479599,
+        "active": 0.7925925925925926,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 12,
+        "read": 12,
+        "params": 39026,
+        "check": {
+          "input_images": 320,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.03322906419634819,
+        "decoder_delta": 0.11690905690193176,
+        "active": 0.6159722222222223,
+        "new_output_activity": 0.6997685185185185
+      },
+      {
+        "through": 60,
+        "side": 15,
+        "read": 15,
+        "params": 79202,
+        "check": {
+          "input_images": 480,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.027006080374121666,
+        "decoder_delta": 0.10445277392864227,
+        "active": 0.6786666666666666,
+        "new_output_activity": 0.7425810185185185
+      }
+    ],
+    "joint_raw": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 1.0,
+        "body_delta": 0.031382620334625244,
+        "decoder_delta": 0.13459542393684387,
+        "active": 0.675,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": {
+          "input_images": 160,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.026122964918613434,
+        "decoder_delta": 0.10762777179479599,
+        "active": 0.7925925925925926,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 12,
+        "read": 12,
+        "params": 39026,
+        "check": {
+          "input_images": 320,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.03354906290769577,
+        "decoder_delta": 0.1191745325922966,
+        "active": 0.6069444444444444,
+        "new_output_activity": 0.6818452380952381
+      },
+      {
+        "through": 60,
+        "side": 15,
+        "read": 15,
+        "params": 79202,
+        "check": {
+          "input_images": 480,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.027314305305480957,
+        "decoder_delta": 0.10551478713750839,
+        "active": 0.6715555555555556,
+        "new_output_activity": 0.7428935185185185
+      }
+    ],
+    "fixed9": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 1.0,
+        "body_delta": 0.031382620334625244,
+        "decoder_delta": 0.13459542393684387,
+        "active": 0.675,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": {
+          "input_images": 160,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.026122964918613434,
+        "decoder_delta": 0.10762777179479599,
+        "active": 0.7925925925925926,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": null,
+        "trained": 1.0,
+        "body_delta": 0.03276277333498001,
+        "decoder_delta": 0.1319475769996643,
+        "active": 0.582716049382716,
+        "new_output_activity": null
+      },
+      {
+        "through": 60,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": null,
+        "trained": 0.9548387096774194,
+        "body_delta": 0.02781420201063156,
+        "decoder_delta": 0.11084558069705963,
+        "active": 0.6222222222222222,
+        "new_output_activity": null
+      }
+    ],
+    "fixed6": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 1.0,
+        "body_delta": 0.031382620334625244,
+        "decoder_delta": 0.13459542393684387,
+        "active": 0.675,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 0.9692307692307692,
+        "body_delta": 0.030703101307153702,
+        "decoder_delta": 0.12745711207389832,
+        "active": 0.8111111111111111,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 0.9391304347826087,
+        "body_delta": 0.0346003919839859,
+        "decoder_delta": 0.14045947790145874,
+        "active": 0.6055555555555555,
+        "new_output_activity": null
+      },
+      {
+        "through": 60,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 0.8903225806451613,
+        "body_delta": 0.027704231441020966,
+        "decoder_delta": 0.11249382793903351,
+        "active": 0.5833333333333334,
+        "new_output_activity": null
+      }
+    ]
+  },
+  "cold": {
+    "decoder": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 1.0,
+        "body_delta": 0.030740324407815933,
+        "decoder_delta": 0.13494116067886353,
+        "active": 0.7,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": {
+          "input_images": 160,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.026884496212005615,
+        "decoder_delta": 0.11026384681463242,
+        "active": 0.7802469135802469,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 9,
+        "read": 12,
+        "params": 21953,
+        "check": {
+          "input_images": 320,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.034599073231220245,
+        "decoder_delta": 0.1281173974275589,
+        "active": 0.5851851851851851,
+        "new_output_activity": 0.573776455026455
+      },
+      {
+        "through": 60,
+        "side": 9,
+        "read": 15,
+        "params": 28514,
+        "check": {
+          "input_images": 480,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.02685835212469101,
+        "decoder_delta": 0.11183632165193558,
+        "active": 0.6407407407407407,
+        "new_output_activity": 0.5897685185185185
+      }
+    ],
+    "joint": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 1.0,
+        "body_delta": 0.030740324407815933,
+        "decoder_delta": 0.13494116067886353,
+        "active": 0.7,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": {
+          "input_images": 160,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.026884496212005615,
+        "decoder_delta": 0.11026384681463242,
+        "active": 0.7802469135802469,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 12,
+        "read": 12,
+        "params": 39026,
+        "check": {
+          "input_images": 320,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.033504586666822433,
+        "decoder_delta": 0.11874580383300781,
+        "active": 0.6305555555555555,
+        "new_output_activity": 0.6986772486772487
+      },
+      {
+        "through": 60,
+        "side": 15,
+        "read": 15,
+        "params": 79202,
+        "check": {
+          "input_images": 480,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.026583950966596603,
+        "decoder_delta": 0.10483141988515854,
+        "active": 0.6773333333333333,
+        "new_output_activity": 0.7490162037037037
+      }
+    ],
+    "joint_raw": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 1.0,
+        "body_delta": 0.030740324407815933,
+        "decoder_delta": 0.13494116067886353,
+        "active": 0.7,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": {
+          "input_images": 160,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.026884496212005615,
+        "decoder_delta": 0.11026384681463242,
+        "active": 0.7802469135802469,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 12,
+        "read": 12,
+        "params": 39026,
+        "check": {
+          "input_images": 320,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.03271850198507309,
+        "decoder_delta": 0.11831720918416977,
+        "active": 0.6222222222222222,
+        "new_output_activity": 0.6826058201058202
+      },
+      {
+        "through": 60,
+        "side": 15,
+        "read": 15,
+        "params": 79202,
+        "check": {
+          "input_images": 480,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.027250386774539948,
+        "decoder_delta": 0.09655394405126572,
+        "active": 0.6693333333333333,
+        "new_output_activity": 0.7483217592592593
+      }
+    ],
+    "fixed9": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 1.0,
+        "body_delta": 0.030740324407815933,
+        "decoder_delta": 0.13494116067886353,
+        "active": 0.7,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": {
+          "input_images": 160,
+          "prior_grid_changes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "trained": 1.0,
+        "body_delta": 0.026884496212005615,
+        "decoder_delta": 0.11026384681463242,
+        "active": 0.7802469135802469,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": null,
+        "trained": 0.991304347826087,
+        "body_delta": 0.034419067203998566,
+        "decoder_delta": 0.13617181777954102,
+        "active": 0.5888888888888889,
+        "new_output_activity": null
+      },
+      {
+        "through": 60,
+        "side": 9,
+        "read": 9,
+        "params": 16850,
+        "check": null,
+        "trained": 0.9806451612903225,
+        "body_delta": 0.02780027687549591,
+        "decoder_delta": 0.11283479630947113,
+        "active": 0.6382716049382716,
+        "new_output_activity": null
+      }
+    ],
+    "fixed6": [
+      {
+        "through": 16,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 1.0,
+        "body_delta": 0.030740324407815933,
+        "decoder_delta": 0.13494116067886353,
+        "active": 0.7,
+        "new_output_activity": null
+      },
+      {
+        "through": 32,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 0.9923076923076923,
+        "body_delta": 0.029614422470331192,
+        "decoder_delta": 0.12920233607292175,
+        "active": 0.7861111111111111,
+        "new_output_activity": null
+      },
+      {
+        "through": 48,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 0.9391304347826087,
+        "body_delta": 0.03286696597933769,
+        "decoder_delta": 0.1431918740272522,
+        "active": 0.5694444444444444,
+        "new_output_activity": null
+      },
+      {
+        "through": 60,
+        "side": 6,
+        "read": 6,
+        "params": 5870,
+        "check": null,
+        "trained": 0.9290322580645162,
+        "body_delta": 0.026670899242162704,
+        "decoder_delta": 0.11691078543663025,
+        "active": 0.5777777777777777,
+        "new_output_activity": null
+      }
+    ]
+  }
+}

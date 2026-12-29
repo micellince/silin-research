@@ -1,0 +1,59 @@
+{
+  "system": "Darwin",
+  "cpu": "arm64",
+  "python": "3.12.13",
+  "torch": "2.6.0",
+  "numpy": "1.26.4",
+  "threads": 1,
+  "turn": 92,
+  "candidates": 76,
+  "learned_tensors_bytes": {
+    "m": 4096,
+    "weights": 1048576,
+    "decoder": 262144,
+    "P": 4194304,
+    "mu": 4096,
+    "center": 1024,
+    "cov": 1048576,
+    "left": 4096,
+    "right": 2048,
+    "origin_r": 2048,
+    "origin_k": 4096,
+    "counts": 16,
+    "means": 8192,
+    "scatter": 2097152,
+    "targets": 2048
+  },
+  "learned_bytes": 8682512,
+  "predict": {
+    "n": 500,
+    "p50_ms": 0.161833,
+    "p95_ms": 0.1677625
+  },
+  "predict_match": {
+    "n": 500,
+    "p50_ms": 0.25868749999999996,
+    "p95_ms": 0.27722979999999997
+  },
+  "commit": {
+    "n": 300,
+    "p50_ms": 0.5254795,
+    "p95_ms": 0.6010045
+  },
+  "sleep_92": {
+    "n": 40,
+    "p50_ms": 13.411688,
+    "p95_ms": 13.8565205
+  },
+  "text_to_match": {
+    "n": 240,
+    "p50_ms": 1.8104375,
+    "p95_ms": 2.1288916499999995
+  },
+  "saved_bytes": 8055026,
+  "reload": {
+    "n": 15,
+    "p50_ms": 32.749209,
+    "p95_ms": 33.0357543
+  }
+}

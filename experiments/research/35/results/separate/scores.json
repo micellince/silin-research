@@ -1,0 +1,518 @@
+{
+  "history": {
+    "pairs_min": 32,
+    "pairs_max": 32,
+    "live_C": {
+      "time": {
+        "eight": 3,
+        "four": 34,
+        "relative": 219,
+        "flips": 134,
+        "per_seed": [
+          0,
+          0,
+          0,
+          2,
+          1
+        ]
+      },
+      "reversibility": {
+        "eight": 1,
+        "four": 5,
+        "relative": 167,
+        "flips": 218,
+        "per_seed": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "pooled": {
+      "time": {
+        "eight": 3,
+        "four": 34,
+        "relative": 219,
+        "flips": 134,
+        "per_seed": [
+          0,
+          0,
+          0,
+          2,
+          1
+        ]
+      },
+      "reversibility": {
+        "eight": 1,
+        "four": 5,
+        "relative": 167,
+        "flips": 218,
+        "per_seed": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "separate": {
+      "time": {
+        "eight": 21,
+        "four": 59,
+        "relative": 231,
+        "flips": 45,
+        "per_seed": [
+          5,
+          2,
+          5,
+          3,
+          6
+        ]
+      },
+      "reversibility": {
+        "eight": 3,
+        "four": 12,
+        "relative": 162,
+        "flips": 50,
+        "per_seed": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    "wrong": {
+      "time": {
+        "eight": 0,
+        "four": 1,
+        "relative": 119,
+        "flips": 281,
+        "per_seed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reversibility": {
+        "eight": 0,
+        "four": 1,
+        "relative": 115,
+        "flips": 315,
+        "per_seed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "repeated": {
+      "time": {
+        "eight": 3,
+        "four": 34,
+        "relative": 219,
+        "flips": 134,
+        "per_seed": [
+          0,
+          0,
+          0,
+          2,
+          1
+        ]
+      },
+      "reversibility": {
+        "eight": 1,
+        "four": 5,
+        "relative": 167,
+        "flips": 218,
+        "per_seed": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "pairs": {
+      "time": {
+        "eight": 12,
+        "four": 46,
+        "relative": 226,
+        "flips": 136,
+        "per_seed": [
+          4,
+          2,
+          0,
+          4,
+          2
+        ]
+      },
+      "reversibility": {
+        "eight": 1,
+        "four": 10,
+        "relative": 177,
+        "flips": 280,
+        "per_seed": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "current": {
+    "pairs_min": 32,
+    "pairs_max": 32,
+    "live_C": {
+      "time": {
+        "eight": 3,
+        "four": 34,
+        "relative": 219,
+        "flips": 134,
+        "per_seed": [
+          0,
+          0,
+          0,
+          2,
+          1
+        ]
+      },
+      "reversibility": {
+        "eight": 1,
+        "four": 5,
+        "relative": 167,
+        "flips": 218,
+        "per_seed": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "pooled": {
+      "time": {
+        "eight": 9,
+        "four": 43,
+        "relative": 225,
+        "flips": 101,
+        "per_seed": [
+          2,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      "reversibility": {
+        "eight": 0,
+        "four": 4,
+        "relative": 165,
+        "flips": 197,
+        "per_seed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "separate": {
+      "time": {
+        "eight": 35,
+        "four": 70,
+        "relative": 226,
+        "flips": 0,
+        "per_seed": [
+          6,
+          6,
+          8,
+          9,
+          6
+        ]
+      },
+      "reversibility": {
+        "eight": 6,
+        "four": 12,
+        "relative": 172,
+        "flips": 0,
+        "per_seed": [
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      }
+    },
+    "wrong": {
+      "time": {
+        "eight": 0,
+        "four": 0,
+        "relative": 0,
+        "flips": 284,
+        "per_seed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reversibility": {
+        "eight": 0,
+        "four": 0,
+        "relative": 0,
+        "flips": 332,
+        "per_seed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "repeated": {
+      "time": {
+        "eight": 9,
+        "four": 43,
+        "relative": 225,
+        "flips": 101,
+        "per_seed": [
+          2,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      "reversibility": {
+        "eight": 0,
+        "four": 4,
+        "relative": 165,
+        "flips": 197,
+        "per_seed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "pairs": {
+      "time": {
+        "eight": 34,
+        "four": 68,
+        "relative": 226,
+        "flips": 92,
+        "per_seed": [
+          7,
+          3,
+          6,
+          9,
+          9
+        ]
+      },
+      "reversibility": {
+        "eight": 3,
+        "four": 6,
+        "relative": 172,
+        "flips": 284,
+        "per_seed": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "continuous": {
+    "pairs_min": 32,
+    "pairs_max": 32,
+    "live_C": {
+      "time": {
+        "eight": 3,
+        "four": 34,
+        "relative": 219,
+        "flips": 134,
+        "per_seed": [
+          0,
+          0,
+          0,
+          2,
+          1
+        ]
+      },
+      "reversibility": {
+        "eight": 1,
+        "four": 5,
+        "relative": 167,
+        "flips": 218,
+        "per_seed": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "pooled": {
+      "time": {
+        "eight": 17,
+        "four": 54,
+        "relative": 226,
+        "flips": 100,
+        "per_seed": [
+          5,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "reversibility": {
+        "eight": 0,
+        "four": 4,
+        "relative": 171,
+        "flips": 195,
+        "per_seed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "separate": {
+      "time": {
+        "eight": 49,
+        "four": 98,
+        "relative": 228,
+        "flips": 0,
+        "per_seed": [
+          9,
+          10,
+          12,
+          9,
+          9
+        ]
+      },
+      "reversibility": {
+        "eight": 6,
+        "four": 12,
+        "relative": 184,
+        "flips": 0,
+        "per_seed": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ]
+      }
+    },
+    "wrong": {
+      "time": {
+        "eight": 0,
+        "four": 0,
+        "relative": 0,
+        "flips": 296,
+        "per_seed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reversibility": {
+        "eight": 0,
+        "four": 0,
+        "relative": 0,
+        "flips": 354,
+        "per_seed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "repeated": {
+      "time": {
+        "eight": 17,
+        "four": 54,
+        "relative": 226,
+        "flips": 100,
+        "per_seed": [
+          5,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "reversibility": {
+        "eight": 0,
+        "four": 4,
+        "relative": 171,
+        "flips": 195,
+        "per_seed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "pairs": {
+      "time": {
+        "eight": 34,
+        "four": 68,
+        "relative": 228,
+        "flips": 96,
+        "per_seed": [
+          7,
+          7,
+          7,
+          7,
+          6
+        ]
+      },
+      "reversibility": {
+        "eight": 3,
+        "four": 6,
+        "relative": 168,
+        "flips": 248,
+        "per_seed": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  }
+}

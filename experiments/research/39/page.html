@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'">
+  <title>多了一个跟随者，亲代会改主意吗？ · Silin 39</title>
+  <style>
+    :root{color-scheme:light dark;--ground:light-dark(#edf3f0,#0d1719);--background:light-dark(#fff,#15242a);
+      --foreground:light-dark(#152f37,#eff7f6);--muted-foreground:light-dark(#526670,#b3c8ce);
+      --border:light-dark(#dbe5e7,#34474d);--near:light-dark(#f4f8f7,#1c3036);
+      --viz-series-1:light-dark(#1564a8,#8dcaff);--viz-series-2:light-dark(#cf600c,#ffad55);
+      --green:light-dark(#007b59,#66dfb4);--purple:light-dark(#8a37c1,#d791ff);
+      --brand:light-dark(#136858,#72e5bf)}
+    *{box-sizing:border-box}
+    body{background:var(--ground);color:var(--foreground);font:15px/1.64 system-ui,-apple-system,"PingFang SC",sans-serif;margin:0}
+    main{max-width:1000px;padding:28px 22px 44px;margin:auto}
+    h1,h2,h3,p{margin:0}
+    h1{font-size:clamp(24px,3.5vw,35px);line-height:1.25;font-weight:640;letter-spacing:-.03em;margin:9px 0}
+    h2{font-size:21px;font-weight:600}
+    h3{font-size:17px;font-weight:560}
+    .overline,footer{display:flex;justify-content:space-between;flex-wrap:wrap;color:var(--brand);font-size:12px;letter-spacing:.09em;font-weight:600}
+    .sheet{padding:clamp(14px,2.5vw,26px);border-radius:18px;background:var(--background);margin:16px 0}
+    .wrap{max-width:50em}
+    .sheet p+p,.sheet h2+p{margin-top:8px}
+    .text-small,.small,small{font-size:13px;color:var(--muted-foreground)}
+    .tabular-nums,table,select,button{font-variant-numeric:tabular-nums}
+    .viz-controls{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+    input,button,select{font:inherit;color:inherit;max-width:100%;accent-color:var(--brand)}
+    button,select{font-size:14px;border:1px solid var(--border);border-radius:9px;background:var(--background);padding:7px 13px;min-height:38px}
+    select{width:100%}
+    input[type=range]{display:block;min-height:24px;margin:0;width:100%}
+    input,button,select,summary{cursor:pointer}
+    button:hover:not(:disabled),select:hover{background:var(--near)}
+    button:disabled{opacity:.43;cursor:default}
+    .btn-primary,button.btn-primary:hover:not(:disabled){color:var(--background);background:var(--foreground);border-color:transparent}
+    .sr-only{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+    table{width:100%;border-spacing:0;margin:12px 0}
+    th,td{text-align:right;padding:9px 5px;border-bottom:1px solid var(--border)}
+    th:first-child,td:first-child{text-align:left}
+    th{color:var(--muted-foreground);font-weight:500}
+    .lesson{margin-top:15px;border-radius:12px;padding:14px 18px;background:var(--near)}
+    .lesson strong{color:var(--brand)}
+    .key{color:var(--brand);font-weight:600}
+    @media(pointer:coarse){button,select,input[type=range]{min-height:44px}select{font-size:16px}}
+    @media(max-width:560px){
+      main{padding:18px 8px 28px}
+      main>header,footer{padding:0 8px}
+      table{font-size:13px;line-height:1.45}
+      th,td{padding:8px 3px}
+      .lesson{padding:12px}
+      .sheet{border-radius:12px}
+      .overline,footer{font-size:11px}
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="overline"><span>SILIN ／ 小圆点实验 39</span><span>ORION · 2026.12.29</span></div>
+      <h1>多了一个跟随者，亲代会改主意吗？</h1>
+      <p class="wrap">两边都有同一只幼崽，都转出了 52 点体力。改变的只有亲代能在哪几拍看见它。</p>
+    </header>
+    <section class="sheet">
+      __REPLAY__
+      <div class="lesson" aria-live="polite" id="reading"></div>
+      <p class="small">两幅图跟随亲代移动，方向始终相同。橙色实心代表亲代收到幼崽信号，空心代表没有收到。画面给观察者看，亲代只能看清周围五格内无遮挡的区域。虚线标出当前新选路线，落脚前还可能受阻。触球显示原始增减，实际体力还会扣行动成本，最高 100。</p>
+      <p class="small">每次选路的起点是上一拍结束。分数越高越靠前。停留得分第一时会在停留、前进和转向中游走，其他情况也保留少量自发动作。✓ 标出最终选择。回放播放到改选处会暂停，再次播放可看后果。</p>
+    </section>
+    <section class="sheet">
+      <h2>扣掉体力和看见幼崽，各改变了什么？</h2>
+      <p>在 8,192 张新地图里，有 1,770 次出生。以下用同一个亲代的四种经历比较出生后头 45 拍。这时幼崽还不能抢食或挡路。</p>
+      <table>
+        <thead><tr><th>亲代经历</th><th>选紫球</th><th>选稳定球</th><th>吃到紫球</th></tr></thead>
+        <tbody>__ROWS__</tbody>
+      </table>
+      <p class="small">前两列以两种球同时有路可走的选路机会为分母。还可以选睡觉、游走等，两个比例不相加到 100%。末列统计所有触球，包含当初没有两种选择的路线。</p>
+      <p>体力下降后，两种食物都更常成为目标。两种都可达、而且确实选择其中一种时，紫球占比从 46.2% 变成 42.7%。两条路上的体力和食物本身也会变化，不能单凭占比判断偏好。</p>
+    </section>
+    <section class="sheet">
+      <h2>看不见以后，差别还留着吗？</h2>
+      <p>一边只在头 45 拍能看见幼崽，另一边一直看不见。两边都有幼崽，幼崽对亲代的视觉始终按原规则运行。只记录第一次选路发生变化的时刻。</p>
+      <table>
+        <thead><tr><th>地图批次</th><th>有幼崽</th><th>前 45 拍改选</th><th>后来才改选</th><th>到 350 拍仍相同</th></tr></thead>
+        <tbody>__COHORTS__</tbody>
+      </table>
+      <p id="repeat-text">__RESULT__</p>
+      <p class="small">回放特意挑了罕见分叉，发生率请看全样本。这条选路回路在线学习的目标只有自己的体力变化，幼崽的身份、安全和得失都没有进入评分。学到的位置预测也没有接到选路。这段经历能改变个别决定，无法证明它想照顾幼崽。</p>
+    </section>
+    <footer><span>小圆点世界 · 合成地图</span><span>31 × 21 · 360° 视觉 · 离线回放</span></footer>
+  </main>
+  <script>
+    (()=>{
+      const tips={
+        44331:'出生后头 94 拍，两边执行了同样的动作。第 719 拍结束，两边的体力都是 81.54，给出的第一名却不同。实验组先左转，下一拍吃到紫球。对照组睡了六拍，醒来后也吃到了它。两边都按评分行动，两次都是 +50。',
+        25287:'关闭幼崽信号后，双方又执行了完全相同的 163 拍动作。第 626 拍结束，面对正前方的紫球，实验组选择去吃，对照组选择游走并停了一拍。同一格，先到的原始剂量 +50，后到的 −26。先到者当时体力已超过 94，实际补到 100 为止。',
+        27429:'实验组只决定向前游走一步，对照组一次选了前进、左转、再前进。两边都在第 731 拍吃到了同一颗紫球，都扣 26 点。最初计划不同，第一次触球却相同。',
+        33029:'实验组选择前方紫球，第 406 拍扣 26 点。对照组游走时左转，晚两拍吃到同一格的球，拿到 +50。早到也可能吃亏。',
+        40917:'第 505 拍结束，实验组决定掉头去吃身后的紫球，第 508 拍抵达。对照组先往前探了一格，第 510 拍仍然吃到了这颗紫球，原始剂量从 −26 变为 +50。',
+        47221:'实验组第 678 拍走到紫球处，原始剂量 +50。对照组先向左转，第 681 拍到达，原始剂量 −26。两条路线的前三拍已经不同。',
+        14484:'两边前 71 拍走得完全一样。第 636 拍结束，先看见的亲代决定左转去紫球，第 638 拍吃到，扣了 26 点。对照组向前游走，到第 668 拍才吃到另一颗紫球。展开评分看，实验组追紫球的分数其实也下降了，停留的分数降得更多。',
+        12385:'两边当前都没有幼崽信号。第 645 拍结束，实验组选了右转再前进，随后吃到紫球。对照组没有转，接下来 45 拍没吃到任何球。',
+        11633:'实验组第 541 拍碰到紫球。对照组先在第 542 拍吃稳定球，随后第 544 拍也吃到同一颗紫球。两边起初在游走与追紫球之间分开。',
+        11863:'第一次不同的是休息。实验组选了连续六拍小睡，对照组只停留一拍。二十多拍后，实验组先吃到紫球，对照组先吃到稳定球。',
+        10644:'实验组一次选定连续前进三格，对照组只决定往前走一格。两边第 465 拍仍撞上同一颗紫球，同样扣了 26 点。只看触球，完全看不见这次改选。',
+        680:'只在第 477 拍结束时去掉对照组的幼崽信号，实验组选了紫球，对照组停留。两边最终都去同一格。第 481 拍到达会扣 26，第 504 拍到达会加 50。这个世界按地点和拍数生成结果。',
+        11702:'只遮一帧，对照组就直接吃到了正前方的紫球。实验组保留信号后转向，之后 45 拍内没有碰到紫球。',
+        1780:'满体力时，实验组先停了一拍。对照组在第 600 拍碰到眼前的紫球，实验组第 601 拍也吃到了。两次球的原始剂量都为正，实际收益受上限限制。',
+        2202:'实验组选了六拍路线，对照组只选了一拍。两边都在第 577 拍吃到同一颗紫球，接下来的位置从第 578 拍才开始不同。'
+      }
+      const select=document.getElementById('d39-pick')
+      const read=()=>{const id=select.selectedOptions[0].textContent.split(' ')[0];document.getElementById('reading').textContent=tips[id]}
+      select.addEventListener('change',read);read()
+    })()
+  </script>
+</body>
+</html>

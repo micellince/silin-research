@@ -1,0 +1,10 @@
+{
+  "episodic": {
+    "stable": 1.0,
+    "switch": 1.0
+  },
+  "last": {
+    "stable": 1.0,
+    "switch": 0.0
+  }
+}

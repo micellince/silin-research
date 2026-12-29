@@ -1,0 +1,460 @@
+{
+  "files": 12,
+  "cells": 4896,
+  "max_abs_difference": 1.1102230246251565e-16,
+  "conditions": 288,
+  "columns": [
+    "stable_four",
+    "switch_four",
+    "both_pairs"
+  ],
+  "summary": {
+    "delta_pair": {
+      "reset_base": [
+        0.99,
+        0.0,
+        0.0
+      ],
+      "continuous_base": [
+        0.99,
+        0.0,
+        0.0
+      ],
+      "continuous_end": [
+        0.99,
+        0.0,
+        0.0
+      ],
+      "interrupted_after": [
+        0.99,
+        0.0,
+        0.0
+      ]
+    },
+    "delta_dual": {
+      "reset_base": [
+        0.98,
+        0.005,
+        0.0
+      ],
+      "continuous_base": [
+        0.985,
+        0.005,
+        0.0
+      ],
+      "continuous_end": [
+        0.98,
+        0.005,
+        0.0
+      ],
+      "interrupted_after": [
+        0.98,
+        0.005,
+        0.0
+      ]
+    },
+    "delta_half": {
+      "reset_base": [
+        0.97,
+        0.05,
+        0.0
+      ],
+      "continuous_base": [
+        0.985,
+        0.04,
+        0.0
+      ],
+      "continuous_end": [
+        0.965,
+        0.015,
+        0.0
+      ],
+      "interrupted_after": [
+        0.98,
+        0.005,
+        0.0
+      ]
+    },
+    "delta_all": {
+      "reset_base": [
+        0.88,
+        0.185,
+        0.04
+      ],
+      "continuous_base": [
+        0.925,
+        0.05,
+        0.0
+      ],
+      "continuous_end": [
+        0.94,
+        0.02,
+        0.0
+      ],
+      "interrupted_after": [
+        0.935,
+        0.015,
+        0.0
+      ]
+    },
+    "rls_pair": {
+      "reset_base": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "continuous_base": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "continuous_end": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "interrupted_after": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "rls_dual": {
+      "reset_base": [
+        1.0,
+        0.205,
+        0.13
+      ],
+      "continuous_base": [
+        1.0,
+        0.29,
+        0.1
+      ],
+      "continuous_end": [
+        1.0,
+        0.1,
+        0.02
+      ],
+      "interrupted_after": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "rls_linear": {
+      "reset_base": [
+        1.0,
+        0.085,
+        0.03
+      ],
+      "continuous_base": [
+        1.0,
+        0.155,
+        0.06
+      ],
+      "continuous_end": [
+        1.0,
+        0.07,
+        0.0
+      ],
+      "interrupted_after": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "rls_half": {
+      "reset_base": [
+        1.0,
+        0.765,
+        0.71
+      ],
+      "continuous_base": [
+        1.0,
+        0.64,
+        0.43
+      ],
+      "continuous_end": [
+        1.0,
+        0.38,
+        0.14
+      ],
+      "interrupted_after": [
+        1.0,
+        0.03,
+        0.0
+      ]
+    },
+    "rls_all": {
+      "reset_base": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "continuous_base": [
+        0.99,
+        0.865,
+        0.76
+      ],
+      "continuous_end": [
+        1.0,
+        0.615,
+        0.44
+      ],
+      "interrupted_after": [
+        1.0,
+        0.715,
+        0.7
+      ]
+    },
+    "fine_dual": {
+      "reset_base": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "continuous_base": [
+        1.0,
+        0.58,
+        0.38
+      ],
+      "continuous_end": [
+        1.0,
+        0.395,
+        0.15
+      ],
+      "interrupted_after": [
+        1.0,
+        0.965,
+        0.93
+      ]
+    },
+    "fine_half": {
+      "reset_base": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "continuous_base": [
+        1.0,
+        0.78,
+        0.64
+      ],
+      "continuous_end": [
+        1.0,
+        0.55,
+        0.32
+      ],
+      "interrupted_after": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "fixed_zero": {
+      "reset_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continuous_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "continuous_end": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "interrupted_after": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "references": {
+    "episodic": {
+      "stable": 1.0,
+      "switch": 1.0
+    },
+    "last": {
+      "stable": 1.0,
+      "switch": 0.0
+    }
+  },
+  "excluding_last_topic": {
+    "denominator": 180,
+    "results": {
+      "delta_pair": {
+        "stable": {
+          "base": 180,
+          "end": 180,
+          "lost": 0,
+          "gained": 0
+        },
+        "switch": {
+          "base": 0,
+          "end": 0,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "delta_dual": {
+        "stable": {
+          "base": 179,
+          "end": 178,
+          "lost": 2,
+          "gained": 1
+        },
+        "switch": {
+          "base": 1,
+          "end": 1,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "delta_half": {
+        "stable": {
+          "base": 179,
+          "end": 175,
+          "lost": 4,
+          "gained": 0
+        },
+        "switch": {
+          "base": 8,
+          "end": 3,
+          "lost": 6,
+          "gained": 1
+        }
+      },
+      "delta_all": {
+        "stable": {
+          "base": 168,
+          "end": 170,
+          "lost": 3,
+          "gained": 5
+        },
+        "switch": {
+          "base": 10,
+          "end": 4,
+          "lost": 6,
+          "gained": 0
+        }
+      },
+      "rls_pair": {
+        "stable": {
+          "base": 180,
+          "end": 180,
+          "lost": 0,
+          "gained": 0
+        },
+        "switch": {
+          "base": 0,
+          "end": 0,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "rls_dual": {
+        "stable": {
+          "base": 180,
+          "end": 180,
+          "lost": 0,
+          "gained": 0
+        },
+        "switch": {
+          "base": 55,
+          "end": 20,
+          "lost": 40,
+          "gained": 5
+        }
+      },
+      "rls_linear": {
+        "stable": {
+          "base": 180,
+          "end": 180,
+          "lost": 0,
+          "gained": 0
+        },
+        "switch": {
+          "base": 28,
+          "end": 13,
+          "lost": 21,
+          "gained": 6
+        }
+      },
+      "rls_half": {
+        "stable": {
+          "base": 180,
+          "end": 180,
+          "lost": 0,
+          "gained": 0
+        },
+        "switch": {
+          "base": 115,
+          "end": 72,
+          "lost": 58,
+          "gained": 15
+        }
+      },
+      "rls_all": {
+        "stable": {
+          "base": 178,
+          "end": 180,
+          "lost": 0,
+          "gained": 2
+        },
+        "switch": {
+          "base": 155,
+          "end": 115,
+          "lost": 44,
+          "gained": 4
+        }
+      },
+      "fine_dual": {
+        "stable": {
+          "base": 180,
+          "end": 180,
+          "lost": 0,
+          "gained": 0
+        },
+        "switch": {
+          "base": 105,
+          "end": 72,
+          "lost": 57,
+          "gained": 24
+        }
+      },
+      "fine_half": {
+        "stable": {
+          "base": 180,
+          "end": 180,
+          "lost": 0,
+          "gained": 0
+        },
+        "switch": {
+          "base": 141,
+          "end": 100,
+          "lost": 51,
+          "gained": 10
+        }
+      },
+      "fixed_zero": {
+        "stable": {
+          "base": 0,
+          "end": 0,
+          "lost": 0,
+          "gained": 0
+        },
+        "switch": {
+          "base": 0,
+          "end": 0,
+          "lost": 0,
+          "gained": 0
+        }
+      }
+    }
+  }
+}

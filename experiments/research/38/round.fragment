@@ -1,0 +1,274 @@
+<div id="silin-eye38" class="tabular-nums">
+  <style>
+    #silin-eye38{container-type:inline-size;display:grid;gap:12px;color:var(--foreground)}
+    #silin-eye38 .scene38{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-inline-end:88px}
+    #silin-eye38 .draw38{display:grid;grid-template-columns:minmax(0,31fr) minmax(0,21fr);gap:16px}
+    #silin-eye38 .plate38{display:grid;gap:6px;min-width:0;align-content:start}
+    #silin-eye38 .cap38{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px}
+    #silin-eye38 .space38{display:grid;gap:4px}
+    #silin-eye38 canvas{width:100%;height:auto;display:block;border-radius:10px;background:color-mix(in srgb,var(--foreground) 4%,var(--background))}
+    #silin-eye38 #map38{aspect-ratio:31/21}
+    #silin-eye38 #eye38{aspect-ratio:1}
+    #silin-eye38 .legend38{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
+    #silin-eye38 .legend38 span{white-space:nowrap}
+    #silin-eye38 .p38,#silin-eye38 .c38{display:inline-block;width:.8em;height:.8em;background:var(--viz-series-1);border-radius:50%;margin-inline-end:.3em}
+    #silin-eye38 .c38{background:var(--viz-series-2);width:.66em;height:.66em}
+    #silin-eye38 .k38{color:var(--green)}
+    #silin-eye38 .v38{color:var(--purple)}
+    #silin-eye38 .strong38{font-weight:500}
+    #silin-eye38 .eyeChecks38{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap}
+    #silin-eye38 .jumps38{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+    #silin-eye38 .info38{display:flex;align-items:center;gap:3px 10px;flex-wrap:wrap}
+    @container (max-width:565px){
+      #silin-eye38 .draw38{grid-template-columns:1fr;gap:12px}
+      #silin-eye38 .plate38:last-child{grid-template-columns:minmax(0,1fr) minmax(92px,35%);align-items:center;gap:6px 14px}
+      #silin-eye38 .plate38:last-child .cap38{grid-column:1/-1}
+      #silin-eye38 .scene38{padding-inline-end:0}
+      #silin-eye38 .eyeChecks38{gap:6px 10px}
+    }
+  </style>
+  <div class="scene38">
+    <select class="form-select" id="case38" aria-label="选择地图片段">
+      <option value="5">5 号 · 两次转身</option>
+      <option value="11">11 号 · 迎面换位</option>
+      <option value="20">20 号 · 独立后仍跟进</option>
+      <option value="351">351 号 · 路线途中出生</option>
+    </select>
+    <span id="stage38" class="strong38"></span>
+  </div>
+  <div class="draw38">
+    <div class="plate38">
+      <div class="cap38"><span class="strong38">全图 · 31 × 21</span><span class="text-small" id="moves38"></span></div>
+      <canvas id="map38" width="620" height="420" role="img" aria-label="全图和当前视野"></canvas>
+      <div class="legend38 text-small">
+        <span><i class="p38"></i>亲代</span><span><i class="c38"></i>幼崽</span>
+        <span><b class="k38">● ○</b> 普通球</span><span><b class="v38">◆</b> 紫球</span><span>▣ 触发点</span>
+      </div>
+    </div>
+    <div class="plate38">
+      <div class="cap38"><span class="strong38" id="view38"></span><span class="text-small">↑ 正前方</span></div>
+      <canvas id="eye38" width="420" height="420" role="img" aria-label="以自己为中心的实际观察"></canvas>
+      <div class="info38"><span class="strong38" id="where38"></span><span class="text-small text-muted" id="signal38"></span></div>
+    </div>
+  </div>
+  <div class="eyeChecks38">
+    <div class="viz-row" role="group" aria-label="观察者">
+      <button type="button" class="btn" id="adult38" aria-pressed="true">亲代视角</button>
+      <button type="button" class="btn" id="young38" aria-pressed="false">幼崽视角</button>
+    </div>
+    <label class="form-check form-switch">
+      <input class="form-check-input" type="checkbox" id="cut38">
+      <span class="form-check-label">同一帧只看前半圈</span>
+    </label>
+  </div>
+  <div class="space38">
+    <div class="cap38">
+      <label for="time38" class="strong38" id="tick38"></label>
+      <span id="act38" class="text-small"></span>
+    </div>
+    <input type="range" class="form-range" id="time38" min="0" max="1000" step="1" aria-label="回放时刻">
+  </div>
+  <div class="jumps38">
+    <button class="btn btn-primary" id="go38" type="button">播放</button>
+    <button class="btn" id="prev38" aria-label="上一拍" type="button">←</button>
+    <button class="btn" id="next38" aria-label="下一拍" type="button">→</button>
+    <button class="btn" id="pre38" type="button">出生前</button>
+    <button class="btn" id="born38" type="button">出现</button>
+    <button class="btn" id="back38" type="button">到身后</button>
+    <button class="btn" id="leave38" type="button">独立后</button>
+    <button class="btn" id="blind38" type="button">隔墙</button>
+  </div>
+  <span class="sr-only" aria-live="polite" id="read38"></span>
+  <span hidden id="color38"></span>
+  <script type="application/json" id="data38">__CASES__</script>
+  <script>
+  (()=>{
+    'use strict'
+    const root=document.getElementById('silin-eye38')
+    const el=id=>root.querySelector('#'+id+'38')
+    const {grid,scenes}=JSON.parse(el('data').textContent)
+    const move={F:'前进',L:'左转',R:'右转',S:'停留',Z:'小睡',X:'恢复',B:'受阻','-':'起点'}
+    const options=new Map(scenes.map(s=>[s.id,s]))
+    const X=p=>p%31,Y=p=>Math.floor(p/31),stride=[1,31,-1,-31]
+    const state={who:0,cut:false,t:scenes[0].birth}
+    let scene=scenes[0],timer=0,period=420,observe=()=>{},custom=null
+    const ink=name=>{
+      const sample=el('color')
+      sample.style.color='var(--'+name+')'
+      return getComputedStyle(sample).color
+    }
+    const palette=()=>({paper:ink('background'),fg:ink('foreground'),sub:ink('muted-foreground'),
+      roles:[ink('viz-series-1'),ink('viz-series-2')],food:ink('green'),risk:ink('purple')})
+    let colors=palette()
+    const clamp=t=>Math.max(scene.start,Math.min(scene.end,Math.round(t)))
+    const active=i=>i>=0&&(!state.cut||grid[i][0]>=0)
+    const xy=(c,i)=>c[0]+grid[i][0]*stride[c[1]]+grid[i][1]*stride[(c[1]+1)%4]
+    function board(canvas,w,h){
+      const q=canvas.getContext('2d'),size=Math.max(1,Math.round(canvas.getBoundingClientRect().width*(window.devicePixelRatio||1)/w))
+      if(canvas.width!==w*size||canvas.height!==h*size){canvas.width=w*size;canvas.height=h*size}
+      q.setTransform(size,0,0,size,0,0)
+      q.clearRect(0,0,w,h)
+      const square=(x,y,a,color,opacity=1,pad=.014)=>{
+        q.globalAlpha=opacity;q.fillStyle=color
+        q.fillRect(x+pad,y+pad,a-2*pad,a-2*pad)
+      }
+      const disk=(x,y,r,col,op=1)=>{
+        q.globalAlpha=op;q.fillStyle=col;q.beginPath();q.arc(x+.5,y+.5,r,0,Math.PI*2);q.fill()
+      }
+      const ball=(x,y,k,op=1)=>{
+        if(k===3){
+          q.save();q.translate(x+.5,y+.5);q.rotate(Math.PI/4);square(-.2,-.2,.4,colors.risk,op,0);q.restore()
+        }else{
+          disk(x,y,.23,colors.food,op)
+          if(k===2)disk(x,y,.12,colors.paper,1)
+        }
+      }
+      function self(x,y,d,role){
+        const r=role?.32:.425
+        disk(x,y,r+.068,colors.paper)
+        disk(x,y,r,colors.roles[role])
+        q.save();q.translate(x+.5,y+.5);q.rotate(Math.PI*d/2)
+        q.beginPath();q.moveTo(.7*r,0);q.lineTo(-.22*r,-.48*r);q.lineTo(-.22*r,.48*r)
+        q.fillStyle=colors.paper;q.fill();q.restore()
+      }
+      square(0,0,Math.max(w,h),colors.paper,1,0)
+      return {square,disk,ball,self}
+    }
+    function render(frame,c,i){
+      const own=state.who,map=board(el('map'),31,21),eye=board(el('eye'),11,11)
+      const tiles=new Set()
+      if(c){
+        tiles.add(c[0])
+        grid.forEach((_,j)=>{if(active(j)&&c[5][j]!=='0')tiles.add(xy(c,j))})
+      }
+      const role=colors.roles[own]
+      map.square(0,0,31,colors.fg,.046,0)
+      for(const p of tiles)map.square(X(p),Y(p),1,role,.20,.025)
+      for(const p of scene.walls)map.square(X(p),Y(p),1,colors.fg,tiles.has(p)?.64:.31,.015)
+      scene.items.forEach(([p,k],j)=>{if(frame[2][j]==='1')map.ball(X(p),Y(p),k,tiles.has(p)?1:.64)})
+      const site=scene.site
+      map.square(X(site),Y(site),1,colors.fg,.52,.11)
+      map.square(X(site),Y(site),1,colors.paper,1,.23)
+      map.square(X(site),Y(site),1,colors.fg,.52,.36)
+      for(const k of [0,1]){
+        const b=frame[k]
+        if(b)map.self(X(b[0]),Y(b[0]),b[1],k)
+      }
+      eye.square(0,0,11,colors.fg,.085,0)
+      for(let y=0;y<11;y++)for(let x=0;x<11;x++)eye.disk(x,y,.037,colors.sub,.36)
+      if(!c)return
+      grid.forEach(([a,b],j)=>{
+        const k=Number(c[5][j])
+        if(!k||!active(j))return
+        const x=5+b,y=5-a
+        eye.square(x,y,1,colors.paper,1,.018)
+        if(k===1)eye.square(x,y,1,colors.fg,.6,.025)
+        else{
+          eye.square(x,y,1,role,.115,.026)
+          if(k>2)eye.ball(x,y,k-2)
+        }
+      })
+      eye.square(5,5,1,colors.paper)
+      eye.square(5,5,1,role,.24)
+      eye.self(5,5,3,own)
+      if(i>=0){
+        const [a,b]=grid[i],x=5+b,y=5-a
+        eye.disk(x,y,.405,colors.paper)
+        eye.disk(x,y,.35,colors.fg)
+        eye.disk(x,y,.222,colors.paper)
+        eye.disk(x,y,.105,colors.fg)
+      }
+    }
+    function phase(t){
+      if(!scene.birth||t<scene.birth)return '独行'
+      if(t===scene.birth)return '幼崽出现'
+      if(t===scene.release)return '同行结束'
+      return t<scene.release?'跟随中':'各自行动'
+    }
+    function relative(i){
+      if(i<0)return '未见圆点'
+      const [a,b]=grid[i]
+      if(!b)return '正'+(a>0?'前':'后')+'方 '+Math.abs(a)+' 格'
+      return (a?(a>0?'前':'后')+Math.abs(a)+' · ':'')+(b>0?'右':'左')+Math.abs(b)+' 格'
+    }
+    const jumps=()=>({pre:scene.birth?scene.birth-1:null,born:scene.birth,back:scene.behind,
+      leave:scene.release?scene.release+1:null,blind:scene.hidden})
+    function show(){
+      const {t,cut,who}=state,frame=scene.frames[t-scene.start],c=frame[who],name=who?'幼崽':'亲代'
+      const seen=c&&active(c[4])?c[4]:-1
+      el('case').value=String(scene.id)
+      el('stage').textContent=phase(t)
+      el('moves').textContent=frame[1]?'出生后 '+(t-scene.birth)+' 拍':'亲代独行'
+      el('view').textContent=name+' · '+(cut?'前半圈':'360°')
+      el('adult').setAttribute('aria-pressed',String(!who))
+      el('young').setAttribute('aria-pressed',String(!!who))
+      el('young').disabled=!scene.birth
+      el('cut').checked=cut
+      el('tick').textContent='第 '+t+' 拍'
+      el('act').textContent='亲代'+move[frame[0][2]]+(frame[1]?' 　幼崽'+(t===scene.birth?'出现':move[frame[1][2]]):'')
+      el('where').textContent=!c?'尚未出生':relative(seen)
+      el('signal').textContent=!c?'':seen<0?'圆点信号 0':'◎ 圆点信号 1'
+      el('map').setAttribute('aria-label','第 '+t+' 拍，全图，'+el('act').textContent)
+      el('eye').setAttribute('aria-label',el('view').textContent+'，'+el('where').textContent)
+      el('time').min=String(scene.start);el('time').max=String(scene.end);el('time').value=String(t)
+      el('time').setAttribute('aria-valuetext','第 '+t+' 拍')
+      el('go').textContent=timer?'暂停':t===scene.end?'重播':'播放'
+      el('prev').disabled=t<=scene.start;el('next').disabled=t>=scene.end
+      for(const [id,v] of Object.entries(jumps()))el(id).disabled=v===null
+      if(!timer)el('read').textContent='第 '+t+' 拍，'+phase(t)+'，'+el('view').textContent+'，'+el('where').textContent
+      render(frame,c,seen)
+      observe(scene,frame,{...state},c,seen)
+    }
+    function save(){
+      if(!window.openai?.setWidgetState)return
+      window.openai.setWidgetState({modelContent:{map:scene.id,tick:state.t,observer:state.who?'child':'parent',frontOnly:state.cut},privateContent:null}).catch(()=>{})
+    }
+    function stop(){clearInterval(timer);timer=0}
+    function set(t){stop();state.t=clamp(t);show();save()}
+    function activate(v,t){
+      scene=v
+      if(!v.birth)state.who=0
+      if(!options.has(scene.id)&&custom)custom(scene)
+      set(t??scene.birth??0)
+    }
+    function restore(snapshot){
+      const v=snapshot?.modelContent
+      if(!v||!options.has(v.map)||!Number.isInteger(v.tick))return
+      const same=scene.id===v.map&&v.tick===state.t&&state.who===+(v.observer==='child')&&state.cut===(v.frontOnly===true)
+      if(same)return
+      stop();scene=options.get(v.map);state.t=clamp(v.tick)
+      state.who=+(v.observer==='child');state.cut=v.frontOnly===true
+      show()
+    }
+    el('case').onchange=()=>activate(options.get(Number(el('case').value)))
+    el('time').oninput=()=>{stop();state.t=clamp(el('time').valueAsNumber);show()}
+    el('time').onchange=save
+    el('adult').onclick=()=>{state.who=0;set(state.t)}
+    el('young').onclick=()=>{state.who=1;set(Math.max(state.t,scene.birth))}
+    el('cut').onchange=()=>{state.cut=el('cut').checked;show();save()}
+    el('prev').onclick=()=>set(state.t-1)
+    el('next').onclick=()=>set(state.t+1)
+    for(const id of Object.keys(jumps()))el(id).onclick=()=>set(jumps()[id])
+    function play(){
+      if(timer){stop();show();save();return}
+      if(state.t===scene.end)state.t=scene.start
+      timer=setInterval(()=>{
+        state.t++
+        if(state.t>=scene.end){set(scene.end);return}
+        show()
+      },period)
+      show()
+    }
+    el('go').onclick=play
+    window.addEventListener('openai:set_globals',e=>{const g=e.detail?.globals;if(g?.widgetState)restore(g.widgetState)})
+    window.addEventListener('pagehide',stop)
+    const recolor=()=>{colors=palette();show()}
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',recolor)
+    new ResizeObserver(recolor).observe(el('map'))
+    new MutationObserver(recolor).observe(document.documentElement,{attributes:true,attributeFilter:['class','data-theme','style']})
+    /*LAB38*/
+    restore(window.openai?.widgetState)
+    show()
+  })()
+  </script>
+</div>

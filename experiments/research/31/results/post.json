@@ -1,0 +1,15 @@
+{
+  "fresh.npz": "0c0011bcaaeb76ed94d3eda641e9b759cf62d9be8bfc6df1799e968719a22136",
+  "verify31.py": "d4c72a871b441737c064db3388ce258c12ea6039940fe39cf85dca89e36995c5",
+  "personal31.py": "ee1307c458e5f309bf7ca8f4899e58f7a556424a1972441deb40ffe8743349d6",
+  "test_personal31.py": "529574b9fc4f66907fa84231c15abcb132f9fc0e218e6a56cfb3fd4b6c54a77a",
+  "decisions31.py": "e765cfaf51109d5c68e95e75c767437da76e136092c2964e91dcc031a8349bfe",
+  "results/lock.json": "e32e18cc50184ac10333fe3ebf44fa051cf8e1ff8d3e857c82ca4dc789782a4a",
+  "results/readout.json": "0e47befe59921b347fb528e42ae8e48ded7736791ad9184a63a6f8f1e8d81462",
+  "results/fit.json": "76d39c705976e8bf08c8085228089de7090a9714aff39643869b8b964835256d",
+  "results/new.json": "e9f28cca40af9e45cabb667acfe0eb13a9d032f865f5b4c6a7279761f70c306b",
+  "results/previous.json": "a490ade25dcb5571ce04db71b68e530a4b1fd0278268ea06b6ece8bf0dffc7ae",
+  "results/scores.npz": "043bb9654fb6175314da62f427572467dcf0079fb4d3ce4c99d9e83146231114",
+  "results/new_scores.npz": "721622e6f16977ade7d57dd74cbb1633b9eacedcb56379f69edceb49e8af3aaa",
+  "results/decisions.json": "35d0527dc89795c44c5e6809181621151ab05c3bfd92fb1ed0f111d8d605f54f"
+}

@@ -1,0 +1,72 @@
+{
+  "seed": 71,
+  "initial": 92,
+  "period": 160,
+  "samples": [
+    {
+      "turn": 92,
+      "sealed_replay": true,
+      "max_scatter_error": 9.5367431640625e-07,
+      "mismatched_cells": 0,
+      "exact_restart": true,
+      "split": true,
+      "cue": false,
+      "sleep_ms": 19.829,
+      "load_ms": 78.145,
+      "state_file": 8040680,
+      "observation_file": 45568
+    },
+    {
+      "turn": 252,
+      "sealed_replay": true,
+      "max_scatter_error": 6.67572021484375e-06,
+      "mismatched_cells": 0,
+      "exact_restart": true,
+      "split": true,
+      "cue": true,
+      "sleep_ms": 56.565,
+      "load_ms": 113.504,
+      "state_file": 7212387,
+      "observation_file": 108373
+    },
+    {
+      "turn": 1000,
+      "sealed_replay": true,
+      "max_scatter_error": 8.392333984375e-05,
+      "mismatched_cells": 0,
+      "exact_restart": true,
+      "split": true,
+      "cue": true,
+      "sleep_ms": 201.546,
+      "load_ms": 259.102,
+      "state_file": 7137837,
+      "observation_file": 400805
+    },
+    {
+      "turn": 3000,
+      "sealed_replay": false,
+      "max_scatter_error": 0.00081634521484375,
+      "mismatched_cells": 1617,
+      "exact_restart": true,
+      "split": true,
+      "cue": true,
+      "sleep_ms": 715.751,
+      "load_ms": 780.352,
+      "state_file": 7138589,
+      "observation_file": 1183251
+    },
+    {
+      "turn": 10000,
+      "sealed_replay": false,
+      "max_scatter_error": 0.011077880859375,
+      "mismatched_cells": 69417,
+      "exact_restart": true,
+      "split": true,
+      "cue": true,
+      "sleep_ms": 1994.442,
+      "load_ms": 2019.727,
+      "state_file": 7137271,
+      "observation_file": 3918804
+    }
+  ]
+}

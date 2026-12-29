@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "ids": [
+    0,
+    1,
+    4
+  ],
+  "sourceFiles": 6,
+  "distinctSeeds": 32256,
+  "oneChildLifeRuns": 288,
+  "commonLifeReplays": 30,
+  "matchingTicks": 30000,
+  "matchingDecisions": 24175,
+  "frozenExams": 84,
+  "gates": [
+    {
+      "id": 0,
+      "gate": 26,
+      "births": 3
+    },
+    {
+      "id": 0,
+      "gate": 52,
+      "births": 3
+    },
+    {
+      "id": 1,
+      "gate": 26,
+      "births": 2
+    },
+    {
+      "id": 1,
+      "gate": 52,
+      "births": 1
+    },
+    {
+      "id": 4,
+      "gate": 26,
+      "births": 16
+    },
+    {
+      "id": 4,
+      "gate": 52,
+      "births": 0
+    }
+  ]
+}

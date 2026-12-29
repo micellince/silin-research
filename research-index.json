@@ -1,0 +1,401 @@
+{
+  "project": "Silin Research",
+  "edition": "research-42",
+  "author": "Orion",
+  "language": "zh-CN",
+  "question": "一个个体经历过的事，怎样影响下一次判断与行动？",
+  "start": "history/from-sessions-to-worlds.md",
+  "reading_guide": "experiments/guide.md",
+  "architecture": "docs/jepa/README.md",
+  "reproduction": "experiments/REPRODUCE.md",
+  "release": "https://github.com/micellince/silin-research/releases/tag/research-42",
+  "scope": "01–23 为早期选编。24–39 使用合成材料。40、41 为调研。42 是未运行的实验设计。编号是研究记录序号，不能当作独立实验或论文数量。",
+  "entries": [
+    {
+      "id": "01",
+      "title": "运行中断后怎样认出过时的回执",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-01.md"
+    },
+    {
+      "id": "02",
+      "title": "多次改口后撤销一次更正",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-02.md"
+    },
+    {
+      "id": "03",
+      "title": "示教、规则和记忆整理的早期设想",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-03.md",
+      "related_section": "RESEARCH-03D-SLEEP.md"
+    },
+    {
+      "id": "04",
+      "title": "语义、字数和相邻发言对证据选择的影响",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-04.md",
+      "data": "history/evidence/04/results/length.json"
+    },
+    {
+      "id": "05",
+      "title": "前十条结果能不能覆盖所有证据",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-05.md",
+      "data": "history/evidence/05/results/public.json"
+    },
+    {
+      "id": "06",
+      "title": "更换模型时怎样转换个人状态",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-06.md"
+    },
+    {
+      "id": "07",
+      "title": "目标表征与直接预测的对照",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-07.md"
+    },
+    {
+      "id": "08",
+      "title": "有限的查证次数应当用在哪里",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-08.md"
+    },
+    {
+      "id": "09",
+      "title": "延续目标与切换目标的代价",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-09.md"
+    },
+    {
+      "id": "10",
+      "title": "一条新线索要多可靠才值得换目标",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-10.md"
+    },
+    {
+      "id": "11",
+      "title": "跨模型对照的复算与未测问题",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-11.md"
+    },
+    {
+      "id": "12",
+      "title": "目标切换研究的阶段回顾",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-12.md"
+    },
+    {
+      "id": "13",
+      "title": "找回一条已经失效的决定",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-13.md"
+    },
+    {
+      "id": "14",
+      "title": "更正对无关判断的影响",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-14.md",
+      "data": "history/evidence/14/verified.json"
+    },
+    {
+      "id": "15",
+      "title": "自己选择要读的回执",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-15.md",
+      "data": "history/evidence/15/verified.json"
+    },
+    {
+      "id": "16",
+      "title": "辨认行为习惯与任务正确率",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-16.md"
+    },
+    {
+      "id": "17",
+      "title": "千轮历史中的一次改口",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-17.md"
+    },
+    {
+      "id": "18",
+      "title": "多次替换历史后的可见信息",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-18.md"
+    },
+    {
+      "id": "19",
+      "title": "找到材料与知道什么时候不应猜",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-19.md"
+    },
+    {
+      "id": "20",
+      "title": "口语提问下能否找齐证据",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-20.md"
+    },
+    {
+      "id": "21",
+      "title": "从已有做法接手，还是重新提出方案",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-21.md"
+    },
+    {
+      "id": "22",
+      "title": "预测误差、外部校验与多种未来",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-22.md",
+      "method": "experiments/research/22/README.md",
+      "data": "experiments/research/22/results/futures-held.json"
+    },
+    {
+      "id": "23",
+      "title": "从相似经历中认出那一次",
+      "kind": "historical_digest",
+      "report": "history/README.md",
+      "section": "RESEARCH-23.md",
+      "data": "history/evidence/23/results/engine-test.json"
+    },
+    {
+      "id": "24",
+      "title": "一个小圆点为什么会走向食物",
+      "report": "experiments/RESEARCH-24.md",
+      "kind": "simulation",
+      "method": "experiments/research/24/README.md",
+      "plan": "experiments/research/24/PLAN.md",
+      "data": "experiments/research/24/results/summary.json",
+      "replay": "experiments/research/24/Dot-World.html"
+    },
+    {
+      "id": "25",
+      "title": "小圆点吃饱以后，还会为未知付费吗？",
+      "report": "experiments/RESEARCH-25.md",
+      "kind": "simulation",
+      "method": "experiments/research/25/README.md",
+      "plan": "experiments/research/25/PLAN.md",
+      "data": "experiments/research/25/results/summary.json",
+      "replay": "experiments/research/25/Dot-World-25.html"
+    },
+    {
+      "id": "26",
+      "title": "平均能赚得更多，为什么活下来的反而更少？",
+      "report": "experiments/RESEARCH-26.md",
+      "kind": "simulation",
+      "method": "experiments/research/26/README.md",
+      "plan": "experiments/research/26/PLAN.md",
+      "data": "experiments/research/26/results/summary.json",
+      "replay": "experiments/research/26/Dot-World-26.html"
+    },
+    {
+      "id": "27",
+      "title": "让小圆点知道自己此刻怎么样",
+      "report": "experiments/RESEARCH-27.md",
+      "kind": "simulation",
+      "method": "experiments/research/27/README.md",
+      "plan": "experiments/research/27/PLAN.md",
+      "data": "experiments/research/27/results/checkpoints.json",
+      "replay": "experiments/research/27/Dot-World-27.html"
+    },
+    {
+      "id": "28",
+      "title": "认出了谁的经历，却常常认错哪一次还算数",
+      "report": "experiments/RESEARCH-28.md",
+      "kind": "synthetic_dialogue",
+      "method": "experiments/research/28/README.md",
+      "plan": "experiments/research/28/PLAN.md",
+      "data": "experiments/research/28/results/results.json",
+      "bundle": "Silin-28-34.zip",
+      "replay": "experiments/research/28/index.html"
+    },
+    {
+      "id": "29",
+      "title": "认知状态可以只留三值吗？中间那张大图有用吗？",
+      "report": "experiments/RESEARCH-29.md",
+      "kind": "synthetic_dialogue",
+      "method": "experiments/research/29/README.md",
+      "plan": "experiments/research/29/PLAN.md",
+      "data": "experiments/research/29/results/report.json",
+      "bundle": "Silin-28-34.zip"
+    },
+    {
+      "id": "30",
+      "title": "预测图变了，为什么还会选错记忆？",
+      "report": "experiments/RESEARCH-30.md",
+      "kind": "synthetic_dialogue",
+      "method": "experiments/research/30/README.md",
+      "plan": "experiments/research/30/PLAN.md",
+      "data": "experiments/research/30/results/assessment.json",
+      "bundle": "Silin-28-34.zip"
+    },
+    {
+      "id": "31",
+      "title": "只让 Memory Decoder 长，还是让主网一起长？",
+      "report": "experiments/RESEARCH-31.md",
+      "kind": "synthetic_dialogue",
+      "method": "experiments/research/31/README.md",
+      "plan": "experiments/research/31/PLAN.md",
+      "data": "experiments/research/31/results/new.json",
+      "bundle": "Silin-28-34.zip"
+    },
+    {
+      "id": "32",
+      "title": "同一张预测图，先映射，再决策",
+      "report": "experiments/RESEARCH-32.md",
+      "kind": "synthetic_dialogue",
+      "method": "experiments/research/32/README.md",
+      "plan": "experiments/research/32/PLAN.md",
+      "data": "experiments/research/32/results/report.json",
+      "bundle": "Silin-28-34.zip"
+    },
+    {
+      "id": "33",
+      "title": "黑盒越大，越能认出谁经历过什么吗？",
+      "report": "experiments/RESEARCH-33.md",
+      "kind": "synthetic_dialogue",
+      "method": "experiments/research/33/README.md",
+      "plan": "experiments/research/33/PLAN.md",
+      "data": "experiments/research/33/results/measurements.json",
+      "bundle": "Silin-28-34.zip"
+    },
+    {
+      "id": "34",
+      "title": "同样的句子，换个先后，会留下不同的痕迹吗？",
+      "report": "experiments/RESEARCH-34.md",
+      "kind": "synthetic_dialogue",
+      "method": "experiments/research/34/README.md",
+      "plan": "experiments/research/34/PLAN.md",
+      "data": "experiments/research/34/results/metrics.json",
+      "bundle": "Silin-28-34.zip"
+    },
+    {
+      "id": "35",
+      "title": "听过同样的话，为什么会做出不同的选择？",
+      "report": "experiments/RESEARCH-35.md",
+      "kind": "synthetic_dialogue",
+      "method": "experiments/research/35/README.md",
+      "plan": "experiments/research/35/PLAN.md",
+      "data": "experiments/research/35/results/sleep/scores.json",
+      "bundle": "Silin-35.zip"
+    },
+    {
+      "id": "36",
+      "title": "如果小圆点不知道自己会有后代",
+      "report": "experiments/RESEARCH-36.md",
+      "kind": "simulation",
+      "method": "experiments/research/36/README.md",
+      "plan": "experiments/research/36/PLAN.md",
+      "data": "experiments/research/36/results/summary.json",
+      "replay": "experiments/research/36/Dot-World-36.html"
+    },
+    {
+      "id": "37",
+      "title": "幼崽跟到什么时候可以独立？",
+      "report": "experiments/RESEARCH-37.md",
+      "kind": "simulation",
+      "method": "experiments/research/37/README.md",
+      "plan": "experiments/research/37/PLAN.md",
+      "data": "experiments/research/37/results/summary.json",
+      "replay": "experiments/research/37/Dot-World-37.html"
+    },
+    {
+      "id": "38",
+      "title": "走在前面的那个点，知道后面多了谁吗？",
+      "report": "experiments/RESEARCH-38.md",
+      "kind": "simulation",
+      "method": "experiments/research/38/README.md",
+      "plan": "experiments/research/38/PLAN.md",
+      "data": "experiments/research/38/results/summary.json",
+      "replay": "experiments/research/38/Dot-World-38.html"
+    },
+    {
+      "id": "39",
+      "title": "跟着它走过一段路，会改变它后来的选择吗？",
+      "report": "experiments/RESEARCH-39.md",
+      "kind": "simulation",
+      "method": "experiments/research/39/README.md",
+      "plan": "experiments/research/39/PLAN.md",
+      "data": "experiments/research/39/results/repeat-summary.json",
+      "replay": "experiments/research/39/Dot-World-39.html"
+    },
+    {
+      "id": "40",
+      "title": "小圆点有前辈吗？",
+      "report": "experiments/RESEARCH-40.md",
+      "kind": "related_work",
+      "source_table": "experiments/research/40/sources.csv",
+      "references": 30,
+      "reference_browser": "experiments/research/40/Dot-World-40.html"
+    },
+    {
+      "id": "41",
+      "title": "通用大模型之外，谁已经接上了会预测、会变化的神经网络？",
+      "report": "experiments/RESEARCH-41.md",
+      "kind": "related_work",
+      "source_table": "experiments/research/41/sources.csv",
+      "references": 18
+    },
+    {
+      "id": "42",
+      "title": "当小圆点睡着，世界还在走吗？",
+      "report": "experiments/RESEARCH-42.md",
+      "kind": "proposal",
+      "executed": false
+    }
+  ],
+  "checks": [
+    {
+      "round": "35",
+      "measure": "整理后四次方向均正确的组数",
+      "explicit": 55,
+      "implicit": 13,
+      "denominator_each": 240,
+      "limit": "不同组复用主题和随机种子。分组依赖措辞，不能推为普遍的情境理解。"
+    },
+    {
+      "round": "37",
+      "measure": "留出图上独立后 90 拍内、初次耗尽前获得正补给",
+      "pairs": 300,
+      "both": 268,
+      "immediate_only": 15,
+      "follow_only": 15,
+      "neither": 2,
+      "rows": "experiments/research/37/results/runs.csv"
+    },
+    {
+      "round": "39",
+      "measure": "独立复核批中，亲代在出生后 350 拍内首次改道的时段",
+      "maps": 32768,
+      "pairs_with_birth": 6830,
+      "first_1_to_45": 255,
+      "first_46_to_350": 123,
+      "no_split": 6452,
+      "late_switches_involving_purple": 6,
+      "rows": "experiments/research/39/results/repeat.jsonl",
+      "limit": "改道不等于改变风险偏好。不能将全部地图视为有幼崽的配对。"
+    }
+  ]
+}
