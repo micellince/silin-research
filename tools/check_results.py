@@ -4,6 +4,7 @@ Full simulation of the weight swaps is separate, see experiments/REPRODUCE.md.
 """
 import csv
 import json
+import sys
 from collections import Counter
 from pathlib import Path
 
@@ -101,8 +102,55 @@ def branches():
     print('    including 72 with no purple choice at the first split.')
 
 
+def wiring():
+    if not __debug__:
+        raise RuntimeError('44 requires Python without -O')
+    root = LAB / '44'
+    sys.path.insert(0, str(root))
+    try:
+        from audit44 import audit
+        from notice_audit44 import count as notices
+        from length_audit44 import count as equal_lengths
+        from probe_audit44 import count as probe
+    finally:
+        sys.path.pop(0)
+    folder = root / 'results'
+    graphs, versions, length = audit(folder), notices(folder), equal_lengths(folder)
+    probes = probe(folder)
+    for name, data in (('summary', graphs), ('notice-summary', versions), ('length-summary', length),
+                       ('probe-summary', probes)):
+        if data != summary(f'44/results/{name}.json'):
+            raise ValueError(f'44 divergent recount: {name}')
+    totals = {k: v['panels']['both']['all'] for k,v in graphs['layouts'].items()}
+    baseline, five = totals['original'], totals['five']
+    check('44 before and after', (baseline['pre'], baseline['post'], baseline['changed_since_pre']),
+          (6, 57, 828))
+    check('44 five-dimensional', (five['post'], five['direction_changes']), (58, 112))
+    check('44 paired change', five['vs_original'], dict(gained=12, lost=11, both=46, neither=443))
+    check('44 same wiring', totals['five'] == totals['seven_same'] == totals['ten_same'], True)
+    scores = versions['original']['both']['scores']
+    check('44 different deadlines', [scores[k]['complete'] for k in ('new_first','new_last','new_only')],
+          [0, 1, 143])
+    check('44 equal length, both orders', length['both']['both_orders'],
+          dict(conflict=0, agree=138, place=54))
+    counts = length['both']['scores']
+    check('44 equal length, selected', counts['selected']['complete'], 161)
+    bge = probes['15min']['shared']['BGE']
+    check('44 readouts', [bge[k]['single'] for k in ('L','T','direct','composed')], [39,37,32,32])
+    check('44 paired probes', (bge['both_components_correct'], bge['wrong_direct_but_both_right'],
+          bge['double_errors_cancel']), (22,8,10))
+    page = (LAB.parents[1] / 'docs/cognition/index.html').read_text(encoding='utf8')
+    display = json.JSONDecoder().raw_decode(page.split('const counts=', 1)[1])[0]
+    check('44 interactive diagram', display, {key: counts[mode]['hits_by_column'] for key, mode in
+          [('first', 'conflict_first'), ('last', 'conflict_last'), ('part', 'selected')]})
+    print('44  512 matched groups: 57 original, 58 five-dimensional (+12/-11).')
+    print('    Equal length, both orders: 0 conflict, 54 location, 138 agreement. Diagram verified.')
+    print('    64 probes: 22 with both positions correct, 8 of those miss the deadline directly.')
+
+
 if __name__ == '__main__':
     learning()
     independence()
     visibility()
     branches()
+    wiring()

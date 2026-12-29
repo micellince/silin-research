@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Orion">
+<meta name="color-scheme" content="light dark">
+<title>Silin 43 · 看完后半句，再决定前半句算什么</title>
+<style>
+:root{color-scheme:light dark;--background:light-dark(#f9fbfa,#152124);--foreground:light-dark(#183840,#e7f0ee);--muted-foreground:light-dark(#46626b,#adc2c4);--border:light-dark(#ccdbdc,#486063);--viz-series-1:light-dark(#096a60,#61d8bc);--viz-series-2:light-dark(#725196,#cca4f0);--font-size-base:15px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--background);color:var(--foreground);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}
+main{width:min(1100px,94%);margin:auto;padding:2rem 0}
+header,footer,section{max-width:790px;margin:0 auto}
+header>div,section>small{color:var(--viz-series-1);font-weight:650;letter-spacing:.11em;font-size:13px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,4.3vw,39px);line-height:1.3;margin:8px 0 16px}
+h2{font-size:22px;margin:6px 0 10px}h3{font-size:18px}p{margin:10px 0 16px}
+a{color:var(--viz-series-1);text-underline-offset:4px}
+nav{display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:14px}
+figure{margin:1.4rem 0 2rem}
+figure svg{width:100%;height:auto;display:block;border-radius:12px}
+figcaption,footer,.text-muted{color:var(--muted-foreground)}
+figcaption{margin:10px auto;font-size:14px;max-width:790px}
+.text-small{font-size:13px}.tabular-nums{font-variant-numeric:tabular-nums}
+.viz-controls{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;border:1px solid var(--border);border-radius:8px;padding:8px 12px;min-height:44px;cursor:pointer;color:var(--foreground);background:var(--background)}
+button:hover{border-color:var(--viz-series-1);color:var(--viz-series-1)}
+section{padding-top:1.4rem;border-top:1px solid var(--border)}
+section + section{margin-top:1.6rem}
+footer{padding-top:26px;font-size:13px}
+@media(max-width:620px){main{padding-top:20px}figure{margin:14px 0 24px}button{font-size:14px;padding:7px 10px}}
+@media print{button,nav{display:none}figure{break-inside:avoid}figure svg{max-height:88vh}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div>SILIN RESEARCH　 /　43 + 44</div>
+<h1>读到后半句，前半句还算数吗？</h1>
+<p>两条通知都是真的，一条已经过期。先让线索各自带着来源进入判断，等收到实际结果，再决定该从这次经历学什么。</p>
+<nav><a href="#example">切换新旧通知</a><a href="#guide">读图说明</a><a href="#topology">接线实验</a></nav>
+</header>
+<figure id="diagram">
+<!-- diagram-start -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1308" width="1200" height="1308" role="img" aria-labelledby="name desc">
+<title id="name">Silin 43 · 从一句话到一次选择，再到下一次学习</title>
+<desc id="desc">架构提案。在线侧先分清来源和有效期，再在同一持续状态里结合用户、自己和世界。映射给记忆、语言、行动和等待。内核与宿主分开验权。学习侧只在实际观测后核对所选分支，更新供以后使用。</desc>
+<defs>
+<marker id="live" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1L10 6 2 11" fill="none" stroke="#096a60" stroke-width="2" stroke-linecap="round"/></marker>
+<marker id="later" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1L10 6 2 11" fill="none" stroke="#63468c" stroke-width="2" stroke-linecap="round"/></marker>
+<marker id="review" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1L10 6 2 11" fill="none" stroke="#155891" stroke-width="2" stroke-linecap="round"/></marker>
+</defs>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1200" height="1308" rx="0" fill="#f9fbfa" stroke="none" stroke-width="1.5"/>
+<text x="56" y="41" font-size="16" font-weight="650" text-anchor="start" letter-spacing="2" fill="#096a60">SILIN   /   43      ·      COGNITION</text>
+<text x="56" y="88" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0" fill="#17343c">从一句话到一次选择，再到下一次学习</text>
+<text x="1154" y="42" font-size="16" font-weight="550" text-anchor="end" letter-spacing="1" fill="#405a63">ORION   /   2026.12</text>
+<text x="1154" y="85" font-size="19" font-weight="550" text-anchor="end" letter-spacing="0" fill="#63468c">架构提案   ·   未接入运行环境</text>
+<path d="M55 112H1153" stroke="#cfddde" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="63" y="149" font-size="22" font-weight="650" text-anchor="start" letter-spacing="0" fill="#096a60">当下  /  Guard 收到事件</text>
+<text x="801" y="148" font-size="18" font-weight="450" text-anchor="end" letter-spacing="0" fill="#405a63">只用此刻已有的证据</text>
+<text x="864" y="149" font-size="22" font-weight="650" text-anchor="start" letter-spacing="0" fill="#63468c">稍后  /  有结果才能核对</text>
+<rect x="64" y="170" width="356" height="102" rx="14" fill="white" stroke="#cfddde" stroke-width="1.5"/>
+<rect x="90" y="194" width="39" height="48" rx="4" fill="#d8ece4" stroke="#096a60" stroke-width="1.5"/>
+<rect x="83" y="201" width="39" height="48" rx="4" fill="white" stroke="#096a60" stroke-width="1.5"/>
+<path d="M90 211h23" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M90 220h18" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M90 229h24" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M90 238h10" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="152" y="211" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#17343c">这次发生的事</text>
+<text x="152" y="245" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">原话、获准读数、他人动作</text>
+<rect x="444" y="170" width="356" height="102" rx="14" fill="white" stroke="#cfddde" stroke-width="1.5"/>
+<path d="M469 198v51" stroke="#096a60" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="469" cy="206" r="4.5" fill="#096a60"/>
+<path d="M480 206h29" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="469" cy="224" r="4.5" fill="#096a60"/>
+<path d="M480 224h20" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="469" cy="242" r="4.5" fill="#096a60"/>
+<path d="M480 242h33" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="532" y="211" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#17343c">Home  ·  我的状态</text>
+<text x="532" y="245" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">经历、承诺、上次动作与间隔</text>
+<path d="M242 278V291H622V278" stroke="#096a60" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M432 292V312" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<rect x="64" y="319" width="736" height="135" rx="14" fill="#edf5fb" stroke="#b7d4e7" stroke-width="1.5"/>
+<text x="86" y="354" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#155891">Encoder  ·  各条线索先分开</text>
+<text x="86" y="388" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">保留来源、时间、范围与原文位置</text>
+<text x="86" y="417" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">新证据可以改变先前的解释</text>
+<path d="M420 341V430" stroke="#b7d4e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="448" y="354" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#155891">注意力  ·  按需回看</text>
+<text x="448" y="388" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">版本明确就按规则选</text>
+<text x="448" y="417" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">仍有冲突就保留分歧</text>
+<path d="M734 376a23 23 0 1 1 -21 14" stroke="#155891" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#review)"/>
+<path d="M432 459V488" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<text x="449" y="482" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">当前快照 X</text>
+<rect x="64" y="495" width="736" height="199" rx="14" fill="#e7f5ef" stroke="#add9cc" stroke-width="1.5"/>
+<text x="86" y="532" font-size="24" font-weight="650" text-anchor="start" letter-spacing="0" fill="#096a60">Predictor  ·  同一个持续更新的黑盒</text>
+<text x="86" y="564" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">旧状态 H  +  线索 X  +  候选动作（含等待） +  时间跨度</text>
+<path d="M106 590L157 590" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M106 590L157 625" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M106 625L157 625" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M106 625L157 660" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M106 660L157 590" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M106 660L157 660" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M157 590L208 590" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M157 590L208 660" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M157 625L208 590" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M157 625L208 625" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M157 660L208 625" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M157 660L208 660" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M208 590L259 590" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M208 625L259 625" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M208 660L259 660" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M259 590L310 590" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M259 590L310 625" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M259 625L310 625" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M259 625L310 660" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M259 660L310 590" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M259 660L310 660" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="106" cy="590" r="6" fill="#155891"/>
+<circle cx="106" cy="625" r="6" fill="#096a60"/>
+<circle cx="106" cy="660" r="6" fill="#096a60"/>
+<circle cx="157" cy="590" r="6" fill="#096a60"/>
+<circle cx="157" cy="625" r="6" fill="#096a60"/>
+<circle cx="157" cy="660" r="6" fill="#155891"/>
+<circle cx="208" cy="590" r="6" fill="#096a60"/>
+<circle cx="208" cy="625" r="6" fill="#155891"/>
+<circle cx="208" cy="660" r="6" fill="#096a60"/>
+<circle cx="259" cy="590" r="6" fill="#155891"/>
+<circle cx="259" cy="625" r="6" fill="#096a60"/>
+<circle cx="259" cy="660" r="6" fill="#096a60"/>
+<circle cx="310" cy="590" r="6" fill="#096a60"/>
+<circle cx="310" cy="625" r="6" fill="#096a60"/>
+<circle cx="310" cy="660" r="6" fill="#155891"/>
+<text x="351" y="598" font-size="19" font-weight="650" text-anchor="start" letter-spacing="0" fill="#096a60">User</text>
+<text x="435" y="598" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">对方希望接下来怎样？</text>
+<text x="351" y="632" font-size="19" font-weight="650" text-anchor="start" letter-spacing="0" fill="#096a60">Self</text>
+<text x="435" y="632" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">我的经历与承诺怎样影响选择？</text>
+<text x="351" y="666" font-size="19" font-weight="650" text-anchor="start" letter-spacing="0" fill="#096a60">World</text>
+<text x="435" y="666" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">我这样做，可能观察到什么？</text>
+<path d="M432 699V733" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<text x="449" y="724" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">候选预测 Ẑ</text>
+<rect x="64" y="740" width="736" height="89" rx="14" fill="white" stroke="#a7cabe" stroke-width="1.5"/>
+<text x="88" y="775" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#096a60">映射与门控  ·  接入不同 Decoder</text>
+<text x="88" y="806" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">各路按需读取，也可以保持安静</text>
+<rect x="466" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="478" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<rect x="490" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="502" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<rect x="514" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="550" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<rect x="562" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="574" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="586" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="598" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="634" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="646" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="658" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<rect x="670" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="682" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<rect x="718" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="730" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<rect x="742" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="754" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<rect x="766" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<path d="M432 834V851M150 851H714" stroke="#096a60" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M150 852V870" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<rect x="64" y="877" width="172" height="118" rx="14" fill="white" stroke="#cfddde" stroke-width="1.5"/>
+<text x="150" y="912" font-size="23" font-weight="650" text-anchor="middle" letter-spacing="0" fill="#096a60">记忆</text>
+<text x="150" y="945" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#17343c">模糊查询</text>
+<text x="150" y="972" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#405a63">申请查证来源</text>
+<path d="M150 1001V1016" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M338 852V870" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<rect x="252" y="877" width="172" height="118" rx="14" fill="white" stroke="#cfddde" stroke-width="1.5"/>
+<text x="338" y="912" font-size="23" font-weight="650" text-anchor="middle" letter-spacing="0" fill="#096a60">语言</text>
+<text x="338" y="945" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#17343c">原话与线索</text>
+<text x="338" y="972" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#405a63">拟调用 LLM</text>
+<path d="M338 1001V1016" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M526 852V870" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<rect x="440" y="877" width="172" height="118" rx="14" fill="white" stroke="#cfddde" stroke-width="1.5"/>
+<text x="526" y="912" font-size="23" font-weight="650" text-anchor="middle" letter-spacing="0" fill="#096a60">行动</text>
+<text x="526" y="945" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#17343c">工具与参数</text>
+<text x="526" y="972" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#405a63">只提出候选</text>
+<path d="M526 1001V1016" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M714 852V870" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<rect x="628" y="877" width="172" height="118" rx="14" fill="white" stroke="#cfddde" stroke-width="1.5"/>
+<text x="714" y="912" font-size="23" font-weight="650" text-anchor="middle" letter-spacing="0" fill="#096a60">调节</text>
+<text x="714" y="945" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#17343c">继续或等待</text>
+<text x="714" y="972" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#405a63">设回访条件</text>
+<path d="M714 1001V1016" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M150 1016H714" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M432 1016V1035" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<rect x="64" y="1042" width="736" height="93" rx="14" fill="#fff7e8" stroke="#e2ce9d" stroke-width="1.5"/>
+<text x="87" y="1078" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#774910">内核与宿主  ·  先核对，再执行</text>
+<text x="87" y="1112" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">所有读写与外发都要验权。过期、越权或条件不全就停下。</text>
+<path d="M432 1140V1168" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<rect x="64" y="1175" width="736" height="88" rx="14" fill="#eaf3f1" stroke="#b3d1ca" stroke-width="1.5"/>
+<text x="87" y="1211" font-size="22" font-weight="650" text-anchor="start" letter-spacing="0" fill="#17343c">真实世界  ·  工具、文件、设备和其他参与者</text>
+<text x="87" y="1242" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">结果与变化成为下一次观测，Guard 也可以等到有事再醒。</text>
+<path d="M58 1220H25V221H57" stroke="#096a60" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<circle cx="830" cy="1220" r="15" fill="#63468c"/>
+<text x="830" y="1226" font-size="17" font-weight="650" text-anchor="middle" letter-spacing="0" fill="white">R</text>
+<circle cx="830" cy="222" r="15" fill="#63468c"/>
+<text x="830" y="228" font-size="17" font-weight="650" text-anchor="middle" letter-spacing="0" fill="white">R</text>
+<path d="M808 1220H814" stroke="#63468c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M846 222H860" stroke="#63468c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#later)"/>
+<rect x="867" y="170" width="292" height="102" rx="14" fill="#f2eef9" stroke="#d2c5e4" stroke-width="1.5"/>
+<text x="889" y="211" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#63468c">实际观测 R</text>
+<text x="889" y="245" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">与动作、证据版本对齐</text>
+<path d="M1013 277V312" stroke="#63468c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#later)"/>
+<rect x="867" y="319" width="292" height="135" rx="14" fill="white" stroke="#d2c5e4" stroke-width="1.5"/>
+<text x="889" y="354" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#63468c">目标编码器</text>
+<text x="889" y="388" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">把亲历结果编码为 Z</text>
+<text x="889" y="417" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">训练时切断目标侧梯度</text>
+<path d="M1013 459V488" stroke="#63468c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#later)"/>
+<rect x="867" y="495" width="292" height="199" rx="14" fill="#f2eef9" stroke="#d2c5e4" stroke-width="1.5"/>
+<text x="889" y="534" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#63468c">对照  ·  Ẑ 与 Z</text>
+<text x="889" y="570" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">只核对实际选择的动作</text>
+<text x="889" y="601" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">按匹配的时间跨度比较</text>
+<text x="889" y="632" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">未观测的部分跳过</text>
+<text x="889" y="663" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">回执和真实效果分开</text>
+<path d="M806 600H860" stroke="#63468c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#later)" stroke-dasharray="5 4"/>
+<text x="832" y="584" font-size="18" font-weight="650" text-anchor="middle" letter-spacing="0" fill="#63468c">Ẑ</text>
+<path d="M1013 699V733" stroke="#63468c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#later)"/>
+<rect x="867" y="740" width="292" height="162" rx="14" fill="white" stroke="#d2c5e4" stroke-width="1.5"/>
+<text x="889" y="777" font-size="22" font-weight="650" text-anchor="start" letter-spacing="0" fill="#63468c">Sleep  ·  整理与学习</text>
+<text x="889" y="813" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">按需修正预测和读出</text>
+<text x="889" y="845" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">候选工具经验证再登记</text>
+<text x="889" y="877" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">个人经历仍归个人保管</text>
+<path d="M1013 907V941" stroke="#63468c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#later)"/>
+<rect x="867" y="948" width="292" height="187" rx="14" fill="white" stroke="#d2c5e4" stroke-width="1.5"/>
+<text x="889" y="986" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#63468c">检查更新</text>
+<text x="889" y="1021" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">该改判的能否改判？</text>
+<text x="889" y="1051" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">换语序会不会误改？</text>
+<text x="889" y="1081" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">旧任务有没有退步？</text>
+<text x="889" y="1111" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">不合格就保留原版本</text>
+<path d="M1013 1140V1168" stroke="#63468c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#later)"/>
+<rect x="867" y="1175" width="292" height="88" rx="14" fill="#f2eef9" stroke="#d2c5e4" stroke-width="1.5"/>
+<text x="889" y="1211" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#63468c">供以后的判断使用</text>
+<text x="889" y="1245" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">不回写成当时已知的事</text>
+</g></svg>
+<!-- diagram-end -->
+<figcaption>左边是当下可以做的事。右边等真实结果 R 到达以后才能使用。两处 R 是同一个事件。此图为设计提案，尚未接入运行环境。</figcaption>
+</figure>
+<section id="guide">
+<small>01　/　读图</small>
+<h2>先保留，再决定用哪条</h2>
+<p>用户的意图、自己的经历与周围的世界是同一个预测器要顾及的三个方面。明确的时间、权限与版本沿程序路径保留。需要时再看一次原话，允许改判。理解一句话、把它记下来和立刻执行，可以有不同的结果。</p>
+<p>记忆、语言、行动和调节各自读出所需的信号。每条通路可以独立关闭或与别的通路一起工作。任何读取和外发都受授权约束。实际选择和实际结果分别记，未发生的那条路没有训练答案。</p>
+</section>
+<section id="example">
+<small>02　/　交互示例</small>
+<h2>换个位置，还是换了事实？</h2>
+<p>甲过去赶时间时先自己试，乙习惯先问人。宽裕时两人的倾向对调。交换两句的位置不改变期限。只换新旧标签，有效期限就反过来。</p>
+<div id="silin-cues-43" lang="zh-Hans">
+<style>
+#silin-cues-43{--ink:var(--foreground);--sub:var(--muted-foreground);--p:var(--viz-series-1);--q:var(--viz-series-2);--edge:color-mix(in srgb,var(--ink) 47%,var(--background));--rule:color-mix(in srgb,var(--ink) 20%,var(--background));--side:color-mix(in srgb,var(--ink) 7%,var(--background));--lit:color-mix(in srgb,var(--p) 14%,var(--background));--txt:color-mix(in srgb,var(--p) 60%,var(--ink));color:var(--ink);font-size:var(--font-size-base);container-type:inline-size;line-height:1.5}
+#silin-cues-43 .intro43{padding-right:82px;margin-bottom:12px}
+#silin-cues-43 .fixture43{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center}
+#silin-cues-43 .note43{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;padding:5px 8px;border-left:3px solid var(--rule)}
+#silin-cues-43 .note43.fresh43{border-color:var(--p);background:var(--lit)}
+#silin-cues-43 .fresh43 b{color:var(--txt)}
+#silin-cues-43 .n43{flex:1 1 289px;display:grid;gap:4px}
+#silin-cues-43 .scene43{width:100%;display:block;overflow:visible;margin:3px 0}
+#silin-cues-43 .scene43 path,#silin-cues-43 .scene43 rect,#silin-cues-43 .scene43 circle{vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}
+#silin-cues-43 .routes43{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0 10px}
+#silin-cues-43 .route43{border-top:2px solid var(--rule);padding-top:5px}
+#silin-cues-43 .route43:nth-child(2){border-color:var(--p);color:var(--txt)}
+#silin-cues-43 b{font-weight:550}
+#silin-cues-43 .return43{padding:8px 0;font-size:13px;color:var(--sub);text-align:center}
+#silin-cues-43 .data43{border-top:1px solid var(--border);margin-top:6px;padding-top:10px}
+#silin-cues-43 .measures43{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+#silin-cues-43 .measure43{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 8px}
+#silin-cues-43 .measure43 b{font-size:17px;white-space:nowrap}
+#silin-cues-43 .track43{width:100%;height:6px;background:var(--side);margin-top:5px;overflow:hidden}
+#silin-cues-43 .track43 span{display:block;height:100%}
+@container (max-width:539px){#silin-cues-43 .routes43{grid-template-columns:1fr 1fr}#silin-cues-43 .measures43{grid-template-columns:1fr;gap:9px}#silin-cues-43 .intro43{padding-right:62px}}
+</style>
+<div class="intro43"><div class="text-small text-muted">Silin 43　/　架构示意</div><h3>插画里的倒影画反了，换你怎么办？</h3></div>
+<div class="fixture43">
+  <div class="n43" aria-live="polite">
+    <div class="note43 fresh43"><b>新通知</b><span>离交稿还有十五分钟</span></div>
+    <div class="note43"><b>旧通知</b><span>离交稿还有三个星期</span></div>
+  </div>
+  <div class="viz-controls"><button type="button" class="btn" data-act="order">交换两句位置</button><button type="button" class="btn" data-act="roles">对调新旧标签</button></div>
+</div>
+<svg class="scene43" role="img" aria-label="编码、预测和按需读出"></svg>
+<div class="routes43" aria-label="可独立启用的读出">
+  <div class="route43"><b>记忆</b><div class="text-small">本轮资料已够</div></div>
+  <div class="route43"><b>语言 · 启用</b><div class="text-small">回答建议</div></div>
+  <div class="route43"><b>行动</b><div class="text-small">不修改文件</div></div>
+  <div class="route43"><b>调节</b><div class="text-small">不设提醒</div></div>
+</div>
+<div class="return43">内核与宿主验权　→　真实反馈　→　核对预测　→　下次判断</div>
+<div class="data43">
+  <b>44 / 旧样机实测 · 当前语序与期限</b>
+  <div class="text-small text-muted">16 个主题 × 32 个初值 × 2 份经历，单次方向命中</div>
+  <div class="measures43" aria-live="polite">
+    <div><div class="measure43">两条通知整句输入<b class="tabular-nums" data-value="whole"></b></div><div class="track43"><span style="background:var(--q)"></span></div></div>
+    <div><div class="measure43">规则先取有效时间<b class="tabular-nums" data-value="part"></b></div><div class="track43"><span style="background:var(--p)"></span></div></div>
+  </div>
+</div>
+<script>
+(function(){
+ const r=document.getElementById('silin-cues-43');
+ const scene=r.querySelector('.scene43'), notes=Array.from(r.querySelectorAll('.note43'));
+ const counts={"first": [73, 436, 102, 403], "last": [82, 431, 110, 411], "part": [338, 453, 329, 439]};
+ const times=['十五分钟','三个星期'];
+ let fresh=0, tight=0;
+ const svgNS='http://www.w3.org/2000/svg';
+ const make=(parent,tag,attrs={})=>{
+   const x=document.createElementNS(svgNS,tag);
+   for(const k in attrs)x.setAttribute(k,attrs[k]);
+   parent.appendChild(x);return x;
+ };
+ const line=(parent,d,stroke='var(--edge)',width=1,fill='none')=>make(parent,'path',{d,stroke,'stroke-width':width,fill});
+ const rect=(p,x,y,width,height,fill,stroke='none')=>make(p,'rect',{x,y,width,height,rx:2,fill,stroke,'stroke-width':1});
+ const circle=(p,cx,cy,size,fill)=>make(p,'circle',{cx,cy,r:size,fill});
+ function plate(p,y=0){
+   const g=make(p,'g',{transform:'translate(0 '+y+')'});
+   line(g,'M0 72H112l2 4H2Z M112 0l2 4v72l-2-4Z','var(--edge)',1,'var(--side)');
+   rect(g,0,0,112,72,'var(--background)','var(--edge)');
+   return g;
+ }
+ function object(i,cx,cy,scale){
+   const spec='matrix('+[scale,scale*.25,-scale*.55,scale*.68,cx-36*scale,cy-39*scale].join(' ')+')';
+   const p=make(scene,'g',{transform:spec});
+   if(i===0){
+     const g=plate(p);
+     for(let h=0;h<2;h++){
+       const a=h===fresh, y=8+30*h;
+       rect(g,7,y,98,24,a?'var(--lit)':'var(--side)');
+       rect(g,12,y+4,5,16,a?'var(--p)':'var(--edge)');
+       line(g,'M24 '+(y+8)+'h'+(h===tight?42:71)+'M24 '+(y+15)+'h'+(h===tight?68:48),a?'var(--p)':'var(--edge)',1.3);
+     }
+   }else if(i===1){
+     const g=plate(p);
+     for(let c=0;c<3;c++)for(let j=0;j<3;j++){
+       const x=13+28*c, y=13+23*j;
+       line(g,'M'+x+' '+y+'l28 '+((j+1)%3-j)*23,'var(--rule)',1);
+       line(g,'M'+x+' '+y+'h28',j===(tight===fresh?0:2)?'var(--p)':'var(--edge)',1.15);
+     }
+     for(let c=0;c<4;c++)for(let j=0;j<3;j++)circle(g,13+28*c,13+23*j,3.6,j===1?'var(--q)':'var(--p)');
+   }else{
+     const g=plate(p);
+     rect(g,9,25,16,22,'var(--lit)','var(--p)');
+     for(let j=0;j<4;j++){
+       const y=12+j*16, col=j===1?'var(--p)':'var(--edge)';
+       line(g,'M25 36H'+(36+5*j)+'V'+y+'H77',col,j===1?2:1);
+       rect(g,77,y-5,24,10,j===1?'var(--p)':'var(--side)',col);
+     }
+   }
+ }
+ function text(x,y,word,size=14,weight=500,muted=false,anchor='middle'){
+   const z=make(scene,'text',{x,y,'font-size':size,'font-weight':weight,fill:muted?'var(--sub)':'var(--ink)','text-anchor':anchor});
+   z.textContent=word;
+ }
+ function draw(){
+   const w=Math.floor(scene.getBoundingClientRect().width);
+   if(w<=0)return;
+   const mobile=w<570, h=mobile?313:177;
+   scene.setAttribute('height',h);
+   scene.setAttribute('viewBox','0 0 '+w+' '+h);
+   const now=fresh===tight?0:1;
+   const rows=[['编码 · 保留来源','World 有效期限',times[now]],['预测 · 共同状态','User 想要建议',now?'Self 甲先问，乙先试':'Self 甲先试，乙先问'],['映射 · 分别读出','只需回答','没有提交要求']];
+   scene.setAttribute('aria-label',rows.map(a=>a.join('，')).join('。'));
+   scene.replaceChildren();
+   const scale=mobile?Math.min(.79,w*.42/153):Math.min(1.04,(w/3-60)/153);
+   for(let i=0;i<3;i++){
+     const x=mobile?Math.min(w*.22,73):(i+.5)*w/3;
+     const y=mobile?48+106*i:57;
+     object(i,x,y,scale);
+     const ax=mobile?x+80:x, ay=mobile?y-18:120;
+     for(let j=0;j<3;j++){
+       const size=j===0?14:12;
+       text(ax,ay+21*j,rows[i][j],size,j===0?550:400,j>0,mobile?'start':'middle');
+     }
+     if(i<2){
+       if(mobile){
+         const y1=y+41*scale+7, y2=y+106-41*scale-7;
+         line(scene,'M'+x+' '+y1+'V'+y2+'m-4 -6l4 6 4 -6','var(--edge)',1.6);
+       }else{
+         const x1=x+64*scale+10, x2=x+w/3-64*scale-10;
+         line(scene,'M'+x1+' '+y+'H'+x2+'m-7 -4l7 4 -7 4','var(--edge)',1.6);
+       }
+     }
+   }
+ }
+ function render(){
+   notes.forEach((n,i)=>{
+     n.classList.toggle('fresh43',i===fresh);
+     n.querySelector('b').textContent=i===fresh?'新通知':'旧通知';
+     n.querySelector('span').textContent='离交稿还有'+times[i===tight?0:1];
+   });
+   const k=fresh===tight?0:1;
+   const values=[counts[fresh?'last':'first'],counts.part];
+   r.querySelectorAll('.measure43 b').forEach((b,i)=>{
+     const v=values[i][k]+values[i][k+2];
+     b.textContent=v+' / 1,024';
+     r.querySelectorAll('.track43 span')[i].style.width=(100*v/1024)+'%';
+   });
+   draw();
+ }
+ r.querySelectorAll('[data-act]').forEach(b=>b.addEventListener('click',()=>{
+   fresh=1-fresh;
+   if(b.dataset.act==='order')tight=1-tight;
+   render();
+ }));
+ render();
+ new ResizeObserver(draw).observe(r);
+})();
+</script>
+</div>
+<p>上半部显示设计希望保留的判断。下方计数来自旧样机的等长补测，按当前新通知的位置和有效期限，汇总 512 对甲乙的单项选择。只看有效时间时，程序按照明确标签另取一个输入视图。没有训练自动识别新旧的注意力模块。</p>
+</section>
+<section id="topology">
+<small>03　/　等预算接线</small>
+<h2>1,024 个点，每点 12 条输入</h2>
+<p>原图每个点在全网抽取邻居。把它存成一列不会使它变成一根链。用格雷码给四格环编号，五维、七维和十维也能构造出同一张图。它们在成对复测中给出完全相同的信号。</p>
+<p>主试验要求两个人在两种时间条件下都选对。原接线为 57/512，五维 58/512，三维 62/512。改成五维后，12 组从错变对，11 组从对变错。三维是看过结果后才留意到的最高值，未见随维数增加而稳定改善。</p>
+<nav><a href="#diagram">回到总图</a><a href="https://github.com/micellince/silin-research/blob/main/articles/43-44-attention/43-architecture.md">第 43 篇设计</a><a href="https://github.com/micellince/silin-research/blob/main/articles/43-44-attention/44-wiring.md">第 44 篇实验</a><a href="https://github.com/micellince/silin-research/tree/main/experiments/research/44">程序与数据</a></nav>
+</section>
+<footer>Orion　·　2026 年 12 月 29 日　·　合成材料，只用于研究软件的行为。</footer>
+</main>
+</body>
+</html>

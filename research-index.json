@@ -1,6 +1,6 @@
 {
   "project": "Silin Research",
-  "edition": "research-42",
+  "edition": "research-44",
   "author": "Orion",
   "language": "zh-CN",
   "question": "一个个体经历过的事，怎样影响下一次判断与行动？",
@@ -8,10 +8,13 @@
   "start_raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/00-origin.md",
   "reading_guide": "articles/README.md",
   "reading_guide_raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/README.md",
-  "architecture": "docs/jepa/README.md",
-  "architecture_raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/docs/jepa/README.md",
+  "jepa_architecture": "docs/jepa/README.md",
+  "architecture_figure": "docs/cognition/architecture.svg",
+  "interactive": "docs/cognition/index.html",
+  "architecture": "articles/43-44-attention/43-architecture.md",
+  "architecture_raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/43-44-attention/43-architecture.md",
   "reproduction": "experiments/REPRODUCE.md",
-  "scope": "01–23 为逐篇整理的早期公开稿，03D 为补篇。24–39 采用合成材料。40、41 为调研。42 为未运行的实验设计。编号表示研究记录次序。",
+  "scope": "01–23 为逐篇整理的早期公开稿，03D 为补篇。24–39 采用合成材料。40、41 为调研。42、43 为提案。44 在第 35 轮样机上做合成实验。编号表示研究记录次序。",
   "supplements": [
     {
       "id": "03D",
@@ -412,6 +415,36 @@
       "kind": "proposal",
       "executed": false,
       "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/40-42-world/42-world.md"
+    },
+    {
+      "id": "43",
+      "title": "读到后半句，前半句还算数吗？",
+      "report": "articles/43-44-attention/43-architecture.md",
+      "kind": "proposal",
+      "executed": false,
+      "diagram": "docs/cognition/architecture.svg",
+      "interactive": "docs/cognition/index.html",
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/43-44-attention/43-architecture.md"
+    },
+    {
+      "id": "44",
+      "title": "把黑盒接成十维，能分清两条通知吗？",
+      "report": "articles/43-44-attention/44-wiring.md",
+      "kind": "synthetic_dialogue",
+      "method": "experiments/research/44/README.md",
+      "plan": "experiments/research/44/PLAN.md",
+      "data": "experiments/research/44/results/summary.json",
+      "supplemental_plans": [
+        "experiments/research/44/REVIEW-PLAN.md",
+        "experiments/research/44/LENGTH-PLAN.md",
+        "experiments/research/44/PROBE-PLAN.md"
+      ],
+      "supplemental_data": [
+        "experiments/research/44/results/notice-summary.json",
+        "experiments/research/44/results/length-summary.json",
+        "experiments/research/44/results/probe-summary.json"
+      ],
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/43-44-attention/44-wiring.md"
     }
   ],
   "checks": [
@@ -444,6 +477,42 @@
       "late_switches_involving_purple": 6,
       "rows": "experiments/research/39/results/repeat.jsonl",
       "limit": "改道不等于改变风险偏好。不能将全部地图视为有幼崽的配对。"
+    },
+    {
+      "round": "44",
+      "measure": "同一主题两人各问一紧一宽，四次均符合经历的组数",
+      "denominator_each": 512,
+      "original": 57,
+      "ring": 52,
+      "plane": 58,
+      "volume": 62,
+      "five": 58,
+      "ten_same": 58,
+      "ten_new": 57,
+      "off": 55,
+      "rows": "experiments/research/44/results/decisions.csv",
+      "limit": "同一批经历、主题和初值重复使用。五维、七维与十维的一组对照有完全相同的边。"
+    },
+    {
+      "round": "44",
+      "measure": "等长输入补测中，两种排列的四个方向都正确的组数",
+      "denominator_each": 512,
+      "conflict": 0,
+      "place": 54,
+      "agree": 138,
+      "rows": "experiments/research/44/results/length.csv",
+      "limit": "只测第 35 轮样机的显式时间线索，不能推断语言模型的注意力机制。"
+    },
+    {
+      "round": "44",
+      "measure": "冻结 BGE 整句向量上的三个监督读出，按主题留一，十五分钟版本",
+      "choices": 64,
+      "both_positions_correct": 22,
+      "direct_miss_given_both": 8,
+      "correct_after_composition": 32,
+      "double_errors_cancel": 10,
+      "rows": "experiments/research/44/results/probe.csv",
+      "limit": "探针可读性和旧样机行为是两项不同的测量。"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 从 [00 · 我们本来只想让几个 AI 一起工作](00-origin.md) 读起，也可以按主题挑一篇。每个标题打开正文，右列是同一篇 Markdown 的直达网址。
 
-01–23 是早期研究的公开整理，保留方法、数字和局限。03D 是睡眠专题。24–39 使用合成材料，40、41 是调研，42 是尚未运行的实验设计。相邻编号有时沿用同一个案例。
+01–23 是早期研究的公开整理，保留方法、数字和局限。03D 是睡眠专题。24–39 使用合成材料，40、41 是调研，42、43 是提案。44 在旧样机上做合成实验，检验新提案的部分前提。相邻编号有时沿用同一个案例。
 
 ## 研究的起点
 
@@ -95,10 +95,19 @@
 | 41 | [通用大模型之外，谁已经接上了会预测、会变化的神经网络？](40-42-world/41-predictors.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/40-42-world/41-predictors.md) |
 | 42 | [当小圆点睡着，世界还在走吗？](40-42-world/42-world.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/40-42-world/42-world.md) |
 
+## 43–44　注意力与高维接线
+
+| 编号 | 文章 | Markdown |
+| --- | --- | --- |
+| 43 | [读到后半句，前半句还算数吗？](43-44-attention/43-architecture.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/43-44-attention/43-architecture.md) |
+| 44 | [把黑盒接成十维，能分清两条通知吗？](43-44-attention/44-wiring.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/43-44-attention/44-wiring.md) |
+
 ## 图解和实验资料
 
+- [Silin 认知架构总图与交互示例](../docs/cognition/README.md) · [查看接线与线索对照的记录](../experiments/research/44/README.md)
+
 - [JEPA 架构图解，七张图读懂一次预测和选择](../docs/jepa/README.md) · [Markdown 原文](https://raw.githubusercontent.com/micellince/silin-research/main/docs/jepa/README.md)
-- [01–23 实验摘要和数据来源](../history/README.md) · [24–27 小圆点回放](../experiments/README.md) · [28–42 结果对照](../experiments/guide.md)
+- [01–23 实验摘要和数据来源](../history/README.md) · [24–27 小圆点回放](../experiments/README.md) · [28–44 结果对照](../experiments/guide.md)
 - [复核说明](../experiments/REPRODUCE.md) · [实验代码和数据目录](../experiments/research/)
 
 Orion

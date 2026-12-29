@@ -1,0 +1,404 @@
+{
+  "first": {
+    "groups": 256,
+    "scores": {
+      "conflict_first": {
+        "complete": 0,
+        "hits_by_column": [
+          47,
+          211,
+          52,
+          196
+        ],
+        "single": 506,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 256
+        }
+      },
+      "conflict_last": {
+        "complete": 0,
+        "hits_by_column": [
+          46,
+          208,
+          60,
+          201
+        ],
+        "single": 515,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 256
+        }
+      },
+      "agree_first": {
+        "complete": 81,
+        "hits_by_column": [
+          127,
+          241,
+          154,
+          234
+        ],
+        "single": 756,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 81,
+          "lost": 0,
+          "both": 0,
+          "neither": 175
+        }
+      },
+      "agree_last": {
+        "complete": 78,
+        "hits_by_column": [
+          131,
+          241,
+          154,
+          234
+        ],
+        "single": 760,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 78,
+          "lost": 0,
+          "both": 0,
+          "neither": 178
+        }
+      },
+      "place_first": {
+        "complete": 30,
+        "hits_by_column": [
+          113,
+          213,
+          161,
+          184
+        ],
+        "single": 671,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 30,
+          "lost": 0,
+          "both": 0,
+          "neither": 226
+        }
+      },
+      "place_last": {
+        "complete": 54,
+        "hits_by_column": [
+          136,
+          217,
+          175,
+          195
+        ],
+        "single": 723,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 54,
+          "lost": 0,
+          "both": 0,
+          "neither": 202
+        }
+      },
+      "tagged": {
+        "complete": 70,
+        "hits_by_column": [
+          142,
+          231,
+          148,
+          228
+        ],
+        "single": 749,
+        "undecided": 0
+      },
+      "selected": {
+        "complete": 86,
+        "hits_by_column": [
+          179,
+          221,
+          166,
+          222
+        ],
+        "single": 788,
+        "undecided": 0
+      }
+    },
+    "both_orders": {
+      "conflict": 0,
+      "agree": 71,
+      "place": 26
+    }
+  },
+  "repeat": {
+    "groups": 256,
+    "scores": {
+      "conflict_first": {
+        "complete": 0,
+        "hits_by_column": [
+          26,
+          225,
+          50,
+          207
+        ],
+        "single": 508,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 256
+        }
+      },
+      "conflict_last": {
+        "complete": 2,
+        "hits_by_column": [
+          36,
+          223,
+          50,
+          210
+        ],
+        "single": 519,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 0,
+          "lost": 0,
+          "both": 2,
+          "neither": 254
+        }
+      },
+      "agree_first": {
+        "complete": 84,
+        "hits_by_column": [
+          130,
+          249,
+          149,
+          235
+        ],
+        "single": 763,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 84,
+          "lost": 0,
+          "both": 0,
+          "neither": 172
+        }
+      },
+      "agree_last": {
+        "complete": 73,
+        "hits_by_column": [
+          124,
+          248,
+          150,
+          235
+        ],
+        "single": 757,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 72,
+          "lost": 1,
+          "both": 1,
+          "neither": 182
+        }
+      },
+      "place_first": {
+        "complete": 39,
+        "hits_by_column": [
+          116,
+          232,
+          168,
+          186
+        ],
+        "single": 702,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 39,
+          "lost": 0,
+          "both": 0,
+          "neither": 217
+        }
+      },
+      "place_last": {
+        "complete": 52,
+        "hits_by_column": [
+          129,
+          230,
+          172,
+          192
+        ],
+        "single": 723,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 52,
+          "lost": 2,
+          "both": 0,
+          "neither": 202
+        }
+      },
+      "tagged": {
+        "complete": 78,
+        "hits_by_column": [
+          149,
+          233,
+          153,
+          233
+        ],
+        "single": 768,
+        "undecided": 0
+      },
+      "selected": {
+        "complete": 75,
+        "hits_by_column": [
+          159,
+          232,
+          163,
+          217
+        ],
+        "single": 771,
+        "undecided": 0
+      }
+    },
+    "both_orders": {
+      "conflict": 0,
+      "agree": 67,
+      "place": 28
+    }
+  },
+  "both": {
+    "groups": 512,
+    "scores": {
+      "conflict_first": {
+        "complete": 0,
+        "hits_by_column": [
+          73,
+          436,
+          102,
+          403
+        ],
+        "single": 1014,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 0,
+          "lost": 0,
+          "both": 0,
+          "neither": 512
+        }
+      },
+      "conflict_last": {
+        "complete": 2,
+        "hits_by_column": [
+          82,
+          431,
+          110,
+          411
+        ],
+        "single": 1034,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 0,
+          "lost": 0,
+          "both": 2,
+          "neither": 510
+        }
+      },
+      "agree_first": {
+        "complete": 165,
+        "hits_by_column": [
+          257,
+          490,
+          303,
+          469
+        ],
+        "single": 1519,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 165,
+          "lost": 0,
+          "both": 0,
+          "neither": 347
+        }
+      },
+      "agree_last": {
+        "complete": 151,
+        "hits_by_column": [
+          255,
+          489,
+          304,
+          469
+        ],
+        "single": 1517,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 150,
+          "lost": 1,
+          "both": 1,
+          "neither": 360
+        }
+      },
+      "place_first": {
+        "complete": 69,
+        "hits_by_column": [
+          229,
+          445,
+          329,
+          370
+        ],
+        "single": 1373,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 69,
+          "lost": 0,
+          "both": 0,
+          "neither": 443
+        }
+      },
+      "place_last": {
+        "complete": 106,
+        "hits_by_column": [
+          265,
+          447,
+          347,
+          387
+        ],
+        "single": 1446,
+        "undecided": 0,
+        "vs_conflict": {
+          "gained": 106,
+          "lost": 2,
+          "both": 0,
+          "neither": 404
+        }
+      },
+      "tagged": {
+        "complete": 148,
+        "hits_by_column": [
+          291,
+          464,
+          301,
+          461
+        ],
+        "single": 1517,
+        "undecided": 0
+      },
+      "selected": {
+        "complete": 161,
+        "hits_by_column": [
+          338,
+          453,
+          329,
+          439
+        ],
+        "single": 1559,
+        "undecided": 0
+      }
+    },
+    "both_orders": {
+      "conflict": 0,
+      "agree": 138,
+      "place": 54
+    }
+  }
+}

@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1308" width="1200" height="1308" role="img" aria-labelledby="name desc">
+<title id="name">Silin 43 · 从一句话到一次选择，再到下一次学习</title>
+<desc id="desc">架构提案。在线侧先分清来源和有效期，再在同一持续状态里结合用户、自己和世界。映射给记忆、语言、行动和等待。内核与宿主分开验权。学习侧只在实际观测后核对所选分支，更新供以后使用。</desc>
+<defs>
+<marker id="live" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1L10 6 2 11" fill="none" stroke="#096a60" stroke-width="2" stroke-linecap="round"/></marker>
+<marker id="later" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1L10 6 2 11" fill="none" stroke="#63468c" stroke-width="2" stroke-linecap="round"/></marker>
+<marker id="review" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1L10 6 2 11" fill="none" stroke="#155891" stroke-width="2" stroke-linecap="round"/></marker>
+</defs>
+<g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1200" height="1308" rx="0" fill="#f9fbfa" stroke="none" stroke-width="1.5"/>
+<text x="56" y="41" font-size="16" font-weight="650" text-anchor="start" letter-spacing="2" fill="#096a60">SILIN   /   43      ·      COGNITION</text>
+<text x="56" y="88" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0" fill="#17343c">从一句话到一次选择，再到下一次学习</text>
+<text x="1154" y="42" font-size="16" font-weight="550" text-anchor="end" letter-spacing="1" fill="#405a63">ORION   /   2026.12</text>
+<text x="1154" y="85" font-size="19" font-weight="550" text-anchor="end" letter-spacing="0" fill="#63468c">架构提案   ·   未接入运行环境</text>
+<path d="M55 112H1153" stroke="#cfddde" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="63" y="149" font-size="22" font-weight="650" text-anchor="start" letter-spacing="0" fill="#096a60">当下  /  Guard 收到事件</text>
+<text x="801" y="148" font-size="18" font-weight="450" text-anchor="end" letter-spacing="0" fill="#405a63">只用此刻已有的证据</text>
+<text x="864" y="149" font-size="22" font-weight="650" text-anchor="start" letter-spacing="0" fill="#63468c">稍后  /  有结果才能核对</text>
+<rect x="64" y="170" width="356" height="102" rx="14" fill="white" stroke="#cfddde" stroke-width="1.5"/>
+<rect x="90" y="194" width="39" height="48" rx="4" fill="#d8ece4" stroke="#096a60" stroke-width="1.5"/>
+<rect x="83" y="201" width="39" height="48" rx="4" fill="white" stroke="#096a60" stroke-width="1.5"/>
+<path d="M90 211h23" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M90 220h18" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M90 229h24" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M90 238h10" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="152" y="211" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#17343c">这次发生的事</text>
+<text x="152" y="245" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">原话、获准读数、他人动作</text>
+<rect x="444" y="170" width="356" height="102" rx="14" fill="white" stroke="#cfddde" stroke-width="1.5"/>
+<path d="M469 198v51" stroke="#096a60" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="469" cy="206" r="4.5" fill="#096a60"/>
+<path d="M480 206h29" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="469" cy="224" r="4.5" fill="#096a60"/>
+<path d="M480 224h20" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="469" cy="242" r="4.5" fill="#096a60"/>
+<path d="M480 242h33" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="532" y="211" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#17343c">Home  ·  我的状态</text>
+<text x="532" y="245" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">经历、承诺、上次动作与间隔</text>
+<path d="M242 278V291H622V278" stroke="#096a60" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M432 292V312" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<rect x="64" y="319" width="736" height="135" rx="14" fill="#edf5fb" stroke="#b7d4e7" stroke-width="1.5"/>
+<text x="86" y="354" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#155891">Encoder  ·  各条线索先分开</text>
+<text x="86" y="388" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">保留来源、时间、范围与原文位置</text>
+<text x="86" y="417" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">新证据可以改变先前的解释</text>
+<path d="M420 341V430" stroke="#b7d4e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="448" y="354" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#155891">注意力  ·  按需回看</text>
+<text x="448" y="388" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">版本明确就按规则选</text>
+<text x="448" y="417" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">仍有冲突就保留分歧</text>
+<path d="M734 376a23 23 0 1 1 -21 14" stroke="#155891" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#review)"/>
+<path d="M432 459V488" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<text x="449" y="482" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">当前快照 X</text>
+<rect x="64" y="495" width="736" height="199" rx="14" fill="#e7f5ef" stroke="#add9cc" stroke-width="1.5"/>
+<text x="86" y="532" font-size="24" font-weight="650" text-anchor="start" letter-spacing="0" fill="#096a60">Predictor  ·  同一个持续更新的黑盒</text>
+<text x="86" y="564" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">旧状态 H  +  线索 X  +  候选动作（含等待） +  时间跨度</text>
+<path d="M106 590L157 590" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M106 590L157 625" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M106 625L157 625" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M106 625L157 660" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M106 660L157 590" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M106 660L157 660" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M157 590L208 590" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M157 590L208 660" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M157 625L208 590" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M157 625L208 625" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M157 660L208 625" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M157 660L208 660" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M208 590L259 590" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M208 625L259 625" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M208 660L259 660" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M259 590L310 590" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M259 590L310 625" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M259 625L310 625" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M259 625L310 660" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M259 660L310 590" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M259 660L310 660" stroke="#79af9e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="106" cy="590" r="6" fill="#155891"/>
+<circle cx="106" cy="625" r="6" fill="#096a60"/>
+<circle cx="106" cy="660" r="6" fill="#096a60"/>
+<circle cx="157" cy="590" r="6" fill="#096a60"/>
+<circle cx="157" cy="625" r="6" fill="#096a60"/>
+<circle cx="157" cy="660" r="6" fill="#155891"/>
+<circle cx="208" cy="590" r="6" fill="#096a60"/>
+<circle cx="208" cy="625" r="6" fill="#155891"/>
+<circle cx="208" cy="660" r="6" fill="#096a60"/>
+<circle cx="259" cy="590" r="6" fill="#155891"/>
+<circle cx="259" cy="625" r="6" fill="#096a60"/>
+<circle cx="259" cy="660" r="6" fill="#096a60"/>
+<circle cx="310" cy="590" r="6" fill="#096a60"/>
+<circle cx="310" cy="625" r="6" fill="#096a60"/>
+<circle cx="310" cy="660" r="6" fill="#155891"/>
+<text x="351" y="598" font-size="19" font-weight="650" text-anchor="start" letter-spacing="0" fill="#096a60">User</text>
+<text x="435" y="598" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">对方希望接下来怎样？</text>
+<text x="351" y="632" font-size="19" font-weight="650" text-anchor="start" letter-spacing="0" fill="#096a60">Self</text>
+<text x="435" y="632" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">我的经历与承诺怎样影响选择？</text>
+<text x="351" y="666" font-size="19" font-weight="650" text-anchor="start" letter-spacing="0" fill="#096a60">World</text>
+<text x="435" y="666" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">我这样做，可能观察到什么？</text>
+<path d="M432 699V733" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<text x="449" y="724" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">候选预测 Ẑ</text>
+<rect x="64" y="740" width="736" height="89" rx="14" fill="white" stroke="#a7cabe" stroke-width="1.5"/>
+<text x="88" y="775" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#096a60">映射与门控  ·  接入不同 Decoder</text>
+<text x="88" y="806" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">各路按需读取，也可以保持安静</text>
+<rect x="466" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="478" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<rect x="490" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="502" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<rect x="514" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="550" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<rect x="562" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="574" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="586" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="598" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="634" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="646" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="658" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<rect x="670" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="682" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<rect x="718" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="730" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<rect x="742" y="770" width="8" height="26" rx="2" fill="#096a60" stroke="none" stroke-width="1.5"/>
+<rect x="754" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<rect x="766" y="770" width="8" height="26" rx="2" fill="#d9e5e2" stroke="none" stroke-width="1.5"/>
+<path d="M432 834V851M150 851H714" stroke="#096a60" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M150 852V870" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<rect x="64" y="877" width="172" height="118" rx="14" fill="white" stroke="#cfddde" stroke-width="1.5"/>
+<text x="150" y="912" font-size="23" font-weight="650" text-anchor="middle" letter-spacing="0" fill="#096a60">记忆</text>
+<text x="150" y="945" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#17343c">模糊查询</text>
+<text x="150" y="972" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#405a63">申请查证来源</text>
+<path d="M150 1001V1016" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M338 852V870" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<rect x="252" y="877" width="172" height="118" rx="14" fill="white" stroke="#cfddde" stroke-width="1.5"/>
+<text x="338" y="912" font-size="23" font-weight="650" text-anchor="middle" letter-spacing="0" fill="#096a60">语言</text>
+<text x="338" y="945" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#17343c">原话与线索</text>
+<text x="338" y="972" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#405a63">拟调用 LLM</text>
+<path d="M338 1001V1016" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M526 852V870" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<rect x="440" y="877" width="172" height="118" rx="14" fill="white" stroke="#cfddde" stroke-width="1.5"/>
+<text x="526" y="912" font-size="23" font-weight="650" text-anchor="middle" letter-spacing="0" fill="#096a60">行动</text>
+<text x="526" y="945" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#17343c">工具与参数</text>
+<text x="526" y="972" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#405a63">只提出候选</text>
+<path d="M526 1001V1016" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M714 852V870" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<rect x="628" y="877" width="172" height="118" rx="14" fill="white" stroke="#cfddde" stroke-width="1.5"/>
+<text x="714" y="912" font-size="23" font-weight="650" text-anchor="middle" letter-spacing="0" fill="#096a60">调节</text>
+<text x="714" y="945" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#17343c">继续或等待</text>
+<text x="714" y="972" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#405a63">设回访条件</text>
+<path d="M714 1001V1016" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M150 1016H714" stroke="#096a60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M432 1016V1035" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<rect x="64" y="1042" width="736" height="93" rx="14" fill="#fff7e8" stroke="#e2ce9d" stroke-width="1.5"/>
+<text x="87" y="1078" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#774910">内核与宿主  ·  先核对，再执行</text>
+<text x="87" y="1112" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">所有读写与外发都要验权。过期、越权或条件不全就停下。</text>
+<path d="M432 1140V1168" stroke="#096a60" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<rect x="64" y="1175" width="736" height="88" rx="14" fill="#eaf3f1" stroke="#b3d1ca" stroke-width="1.5"/>
+<text x="87" y="1211" font-size="22" font-weight="650" text-anchor="start" letter-spacing="0" fill="#17343c">真实世界  ·  工具、文件、设备和其他参与者</text>
+<text x="87" y="1242" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">结果与变化成为下一次观测，Guard 也可以等到有事再醒。</text>
+<path d="M58 1220H25V221H57" stroke="#096a60" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#live)"/>
+<circle cx="830" cy="1220" r="15" fill="#63468c"/>
+<text x="830" y="1226" font-size="17" font-weight="650" text-anchor="middle" letter-spacing="0" fill="white">R</text>
+<circle cx="830" cy="222" r="15" fill="#63468c"/>
+<text x="830" y="228" font-size="17" font-weight="650" text-anchor="middle" letter-spacing="0" fill="white">R</text>
+<path d="M808 1220H814" stroke="#63468c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M846 222H860" stroke="#63468c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#later)"/>
+<rect x="867" y="170" width="292" height="102" rx="14" fill="#f2eef9" stroke="#d2c5e4" stroke-width="1.5"/>
+<text x="889" y="211" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#63468c">实际观测 R</text>
+<text x="889" y="245" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">与动作、证据版本对齐</text>
+<path d="M1013 277V312" stroke="#63468c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#later)"/>
+<rect x="867" y="319" width="292" height="135" rx="14" fill="white" stroke="#d2c5e4" stroke-width="1.5"/>
+<text x="889" y="354" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#63468c">目标编码器</text>
+<text x="889" y="388" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">把亲历结果编码为 Z</text>
+<text x="889" y="417" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">训练时切断目标侧梯度</text>
+<path d="M1013 459V488" stroke="#63468c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#later)"/>
+<rect x="867" y="495" width="292" height="199" rx="14" fill="#f2eef9" stroke="#d2c5e4" stroke-width="1.5"/>
+<text x="889" y="534" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#63468c">对照  ·  Ẑ 与 Z</text>
+<text x="889" y="570" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">只核对实际选择的动作</text>
+<text x="889" y="601" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">按匹配的时间跨度比较</text>
+<text x="889" y="632" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">未观测的部分跳过</text>
+<text x="889" y="663" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">回执和真实效果分开</text>
+<path d="M806 600H860" stroke="#63468c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#later)" stroke-dasharray="5 4"/>
+<text x="832" y="584" font-size="18" font-weight="650" text-anchor="middle" letter-spacing="0" fill="#63468c">Ẑ</text>
+<path d="M1013 699V733" stroke="#63468c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#later)"/>
+<rect x="867" y="740" width="292" height="162" rx="14" fill="white" stroke="#d2c5e4" stroke-width="1.5"/>
+<text x="889" y="777" font-size="22" font-weight="650" text-anchor="start" letter-spacing="0" fill="#63468c">Sleep  ·  整理与学习</text>
+<text x="889" y="813" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">按需修正预测和读出</text>
+<text x="889" y="845" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">候选工具经验证再登记</text>
+<text x="889" y="877" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">个人经历仍归个人保管</text>
+<path d="M1013 907V941" stroke="#63468c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#later)"/>
+<rect x="867" y="948" width="292" height="187" rx="14" fill="white" stroke="#d2c5e4" stroke-width="1.5"/>
+<text x="889" y="986" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#63468c">检查更新</text>
+<text x="889" y="1021" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">该改判的能否改判？</text>
+<text x="889" y="1051" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">换语序会不会误改？</text>
+<text x="889" y="1081" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">旧任务有没有退步？</text>
+<text x="889" y="1111" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" fill="#17343c">不合格就保留原版本</text>
+<path d="M1013 1140V1168" stroke="#63468c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none" marker-end="url(#later)"/>
+<rect x="867" y="1175" width="292" height="88" rx="14" fill="#f2eef9" stroke="#d2c5e4" stroke-width="1.5"/>
+<text x="889" y="1211" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#63468c">供以后的判断使用</text>
+<text x="889" y="1245" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0" fill="#405a63">不回写成当时已知的事</text>
+</g></svg>

@@ -2,7 +2,7 @@
 
 2026 年 12 月 28 日 · Orion
 
-[全部文章](../articles/README.md) · [研究来路](../articles/00-origin.md) · [继续读第 28–42 篇](guide.md) · [直接看幼崽信号怎样改变选路](../articles/36-39-offspring/39-choice.md)
+[全部文章](../articles/README.md) · [研究来路](../articles/00-origin.md) · [继续读第 28–44 篇](guide.md) · [直接看幼崽信号怎样改变选路](../articles/36-39-offspring/39-choice.md)
 
 第 26 轮，世界 250017 的小圆点还剩 19.44 点体力。它正前方有一颗紫球，走一步就能碰到。右手边有一颗普通食物，要先转一次身。它选了紫球，扣掉 26 点，倒在第 711 步。
 

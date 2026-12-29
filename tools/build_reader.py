@@ -27,6 +27,7 @@ ORIGIN = 'articles/00-origin.md'
 GUIDE = 'experiments/guide.md'
 HELP = 'experiments/REPRODUCE.md'
 FIGURES = 'docs/jepa/index.html'
+COGNITION = 'docs/cognition/index.html'
 DOT = 'experiments/research/39/Dot-World-39.html'
 CHAPTERS = sorted(p.relative_to(ROOT).as_posix()
                   for p in (ROOT / 'articles').glob('*/*-*.md'))
@@ -36,11 +37,15 @@ ORDER = [MAIN, CATALOG, ORIGIN, *CHAPTERS, 'history/README.md', 'experiments/REA
 SUPPORT = [f'experiments/research/{i}/README.md' for i in (22, *range(24, 40))]
 SUPPORT += [f'experiments/research/35/{doc}.md' for doc in ('QUICK', 'EVIDENCE')]
 SUPPORT += ['experiments/research/39/REPEAT.md']
+SUPPORT += ['docs/cognition/README.md', 'experiments/research/44/README.md']
+SUPPORT += [f'experiments/research/44/{file}.md'
+            for file in ('PLAN', 'REVIEW-PLAN', 'LENGTH-PLAN', 'PROBE-PLAN')]
 SUPPORT += SECTIONS
 ATTACH = ['research-index.json', 'experiments/research/24/Dot-World.html', 'experiments/research/28/index.html',
           'experiments/research/39/results/repeat-summary.json',
           'experiments/research/40/sources.csv', 'experiments/research/41/sources.csv',
           FIGURES, 'docs/route-44331.svg']
+ATTACH += [COGNITION, 'docs/cognition/architecture.svg']
 ATTACH += [f'experiments/research/{i}/Dot-World-{i}.html'
            for i in (25, 26, 27, 36, 37, 38, 39, 40)]
 ATTACH += ['docs/jepa/' + name + '.svg' for name in (
@@ -110,12 +115,12 @@ def article(src):
         shell = body.new_tag('div', attrs={'class': 'scroller', 'tabindex': '0',
                                           'role': 'region', 'aria-label': '数据表，可横向滚动'})
         t.wrap(shell)
-    badge = '研究记录　 /　01–42'
+    badge = '研究记录　 /　01–44'
     if src == MAIN:
-        badge = 'ORION　 /　研究记录　01–42'
+        badge = 'ORION　 /　研究记录　01–44'
         links = body.h1.find_next_siblings('p', limit=2)[-1]
         links.clear()
-        for key, label in ((ORIGIN, '读项目来路'), (CATALOG, '全部文章'), (DOT, '看双路回放'), (FIGURES, '看架构图')):
+        for key, label in ((ORIGIN, '读项目来路'), (CATALOG, '全部文章'), (DOT, '看双路回放'), (COGNITION, '看架构图')):
             item = body.new_tag('a', href=local(src, key))
             item.string = label
             strong = body.new_tag('strong')
@@ -129,7 +134,8 @@ def article(src):
         badge = '附录　 /　实验方法与复核'
     elif src in CHAPTERS:
         ident = Path(src).name.split('-', 1)[0]
-        kind = ('待验证假说' if ident == '42' else '文献与源码调研' if ident >= '40'
+        kind = ('架构提案' if ident == '43' else '待验证假说' if ident == '42'
+                else '文献与源码调研' if ident in ('40', '41')
                 else '合成实验' if ident >= '24' else '早期研究公开整理')
         badge = f'{ident}　 /　{kind}'
     nav = ''.join(f'<a href="{local(src, key)}">{label}</a>' for key, label in (

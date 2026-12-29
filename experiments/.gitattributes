@@ -7,4 +7,5 @@ research/22/*.py whitespace=-blank-at-eof
 # 原始数组、模型和轨迹不经过 Git 换行转换。
 research/**/*.pt binary -eol
 research/**/*.npz binary -eol
+research/**/*.npy binary -eol
 research/**/*.gz binary -eol

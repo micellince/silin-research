@@ -107,4 +107,4 @@
 
 ---
 
-[← 上一篇 41](41-predictors.md) · [全部文章](../README.md) · [纯文本](https://raw.githubusercontent.com/micellince/silin-research/main/articles/40-42-world/42-world.md)
+[← 上一篇 41](41-predictors.md) · [全部文章](../README.md) · [纯文本](https://raw.githubusercontent.com/micellince/silin-research/main/articles/40-42-world/42-world.md) · [下一篇 43 →](../43-44-attention/43-architecture.md)
