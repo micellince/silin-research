@@ -1,6 +1,6 @@
 {
   "project": "Silin Research",
-  "edition": "research-45",
+  "edition": "research-57",
   "author": "Orion",
   "language": "zh-CN",
   "question": "一个个体经历过的事，怎样影响下一次判断与行动？",
@@ -14,7 +14,7 @@
   "architecture": "articles/43-44-attention/43-architecture.md",
   "architecture_raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/43-44-attention/43-architecture.md",
   "reproduction": "experiments/REPRODUCE.md",
-  "scope": "01–23 为逐篇整理的早期公开稿，03D 为补篇。24–39 采用合成材料。40、41 为调研。42、43 为提案。44 在第 35 轮样机上做合成实验。45 在两张同形三维网上检验无语义的数字规则和连续递推。编号表示研究记录次序。",
+  "scope": "01–23 为逐篇整理的早期公开稿，03D 为补篇。24–39 采用合成材料。40、41 为调研。42、43 为提案。44 在第 35 轮样机上做合成实验。45 在两张同形三维网上检验无语义的数字规则和连续递推。46–57 逐步分离预测、实际执行、个人经历和后续输入的学习，全部为合成数字实验。编号表示研究记录次序。",
   "supplements": [
     {
       "id": "03D",
@@ -461,6 +461,172 @@
         "experiments/research/45/REPAIR-PLAN.md"
       ],
       "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/45-cubes/45-logic.md"
+    },
+    {
+      "id": "46",
+      "title": "一轮对话的反馈，究竟落在哪一步？",
+      "report": "articles/46-49-feedback/46-loop.md",
+      "kind": "synthetic_numeric",
+      "method": "experiments/research/46/README.md",
+      "plan": "experiments/research/46/PLAN.md",
+      "data": "experiments/research/46/results/summary.json",
+      "supplemental_plans": [
+        "experiments/research/46/FOLLOWUP.md"
+      ],
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/46-49-feedback/46-loop.md"
+    },
+    {
+      "id": "47",
+      "title": "下一次听到不同的答案，该不该马上改？",
+      "report": "articles/46-49-feedback/47-evidence.md",
+      "kind": "synthetic_numeric",
+      "method": "experiments/research/47/README.md",
+      "plan": "experiments/research/47/PLAN.md",
+      "data": "experiments/research/47/results/summary.json",
+      "supplemental_plans": [
+        "experiments/research/47/RESTART.md"
+      ],
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/46-49-feedback/47-evidence.md"
+    },
+    {
+      "id": "48",
+      "title": "整体更准了，为什么一到变化时反而更迟钝？",
+      "report": "articles/46-49-feedback/48-gate.md",
+      "kind": "synthetic_numeric",
+      "method": "experiments/research/48/README.md",
+      "plan": "experiments/research/48/PLAN.md",
+      "data": "experiments/research/48/results/summary.json",
+      "supplemental_plans": [
+        "experiments/research/48/SPLIT.md"
+      ],
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/46-49-feedback/48-gate.md"
+    },
+    {
+      "id": "49",
+      "title": "两张 9×9×9 的三值图，真的能从反馈里学到东西吗？",
+      "report": "articles/46-49-feedback/49-grids.md",
+      "kind": "synthetic_numeric",
+      "method": "experiments/research/49/README.md",
+      "plan": "experiments/research/49/PLAN.md",
+      "data": "experiments/research/49/results/summary.json",
+      "supplemental_plans": [
+        "experiments/research/49/ADAPT.md",
+        "experiments/research/49/RELIABILITY.md"
+      ],
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/46-49-feedback/49-grids.md"
+    },
+    {
+      "id": "50",
+      "title": "同一次执行带回 729 个数字，该相信多少？",
+      "report": "articles/50-57-feedback/50-evidence.md",
+      "kind": "synthetic_numeric",
+      "method": "experiments/research/50/README.md",
+      "plan": "experiments/research/50/PLAN.md",
+      "data": "experiments/research/50/results/summary.json",
+      "supplemental_plans": [
+        "experiments/research/50/CALIBRATE.md"
+      ],
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/50-evidence.md"
+    },
+    {
+      "id": "51",
+      "title": "下一句跟刚才的回答有关吗？",
+      "report": "articles/50-57-feedback/51-credit.md",
+      "kind": "synthetic_numeric",
+      "method": "experiments/research/51/README.md",
+      "plan": "experiments/research/51/PLAN.md",
+      "data": "experiments/research/51/results/summary.json",
+      "supplemental_plans": [
+        "experiments/research/51/CLOCK.md",
+        "experiments/research/51/TRANSFER.md"
+      ],
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/51-credit.md"
+    },
+    {
+      "id": "52",
+      "title": "把真正到来的下一帧，交给另一个编码器",
+      "report": "articles/50-57-feedback/52-target.md",
+      "kind": "synthetic_numeric",
+      "method": "experiments/research/52/README.md",
+      "plan": "experiments/research/52/PLAN.md",
+      "data": "experiments/research/52/results/summary.json",
+      "supplemental_plans": [
+        "experiments/research/52/SKEW.md"
+      ],
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/52-target.md"
+    },
+    {
+      "id": "53",
+      "title": "两件事都能预测，哪件事跟这次回答有关？",
+      "report": "articles/50-57-feedback/53-routing.md",
+      "kind": "synthetic_numeric",
+      "method": "experiments/research/53/README.md",
+      "plan": "experiments/research/53/PLAN.md",
+      "data": "experiments/research/53/results/summary.json",
+      "supplemental_plans": [
+        "experiments/research/53/ACTIVE.md"
+      ],
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/53-routing.md"
+    },
+    {
+      "id": "54",
+      "title": "同一个现在，换一份过去，会怎样？",
+      "report": "articles/50-57-feedback/54-history.md",
+      "kind": "synthetic_numeric",
+      "method": "experiments/research/54/README.md",
+      "plan": "experiments/research/54/PLAN.md",
+      "data": "experiments/research/54/results/summary.json",
+      "supplemental_plans": [
+        "experiments/research/54/RETURN.md"
+      ],
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/54-history.md"
+    },
+    {
+      "id": "55",
+      "title": "八成的后果都猜对了，为什么只做成一成？",
+      "report": "articles/50-57-feedback/55-execution.md",
+      "kind": "synthetic_numeric",
+      "method": "experiments/research/55/README.md",
+      "plan": "experiments/research/55/PLAN.md",
+      "data": "experiments/research/55/results/summary.json",
+      "supplemental_plans": [
+        "experiments/research/55/MAPS.md"
+      ],
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/55-execution.md"
+    },
+    {
+      "id": "56",
+      "title": "只有下一次输入，能学会对方想要什么吗？",
+      "report": "articles/50-57-feedback/56-next.md",
+      "kind": "synthetic_numeric",
+      "method": "experiments/research/56/README.md",
+      "plan": "experiments/research/56/PLAN.md",
+      "data": "experiments/research/56/results/summary.json",
+      "supplemental_plans": [
+        "experiments/research/56/CLUE.md",
+        "experiments/research/56/SILENCE.md"
+      ],
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/56-next.md",
+      "additional_data": "experiments/research/56/results/silence/summary.json"
+    },
+    {
+      "id": "57",
+      "title": "下一条输入有八个信号，哪一个在回应我？",
+      "report": "articles/50-57-feedback/57-discovery.md",
+      "kind": "synthetic_numeric",
+      "method": "experiments/research/57/README.md",
+      "plan": "experiments/research/57/PLAN.md",
+      "data": "experiments/research/57/results/summary.json",
+      "supplemental_plans": [
+        "experiments/research/57/ALIGN.md",
+        "experiments/research/57/SURPRISE.md",
+        "experiments/research/57/RETURN.md",
+        "experiments/research/57/BIND.md",
+        "experiments/research/57/PROBE.md",
+        "experiments/research/57/SIGN.md"
+      ],
+      "raw_url": "https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/57-discovery.md",
+      "example": "experiments/research/57/example.csv"
     }
   ],
   "checks": [
@@ -586,6 +752,255 @@
       ],
       "rows": "experiments/research/45/results/repair.csv",
       "limit": "第一个样本池用于探索，第二个样本池新训。每个初值有多种训练条件，三值试算无副作用，输入组合已覆盖。"
+    },
+    {
+      "round": "46",
+      "measure": "切换后前 64 步，按实发与按原计划更新的九格命中差",
+      "comparison": "46-switch-grid",
+      "seeds": 32,
+      "delta_pp": 11.74588,
+      "percentile95_pp": [
+        8.75651,
+        14.898
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "首批为主动轨迹，九种组合的真实答案只用于评分。"
+    },
+    {
+      "round": "47",
+      "measure": "旧表重现，保存旧关系与当前估计的初期目标达成差",
+      "comparison": "47-repeat-first64",
+      "seeds": 48,
+      "delta_pp": 7.43815,
+      "percentile95_pp": [
+        7.16294,
+        7.70005
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "第 3–24 段前 64 步。新规律不保证有相同收益。"
+    },
+    {
+      "round": "48",
+      "measure": "同轨混合环境，学习连接器与原程序的初期命中差",
+      "comparison": "48-matched-first64",
+      "seeds": 48,
+      "delta_pp": -0.80575,
+      "percentile95_pp": [
+        -0.91097,
+        -0.70332
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "比较命中率。全程对数损失可能方向相反。"
+    },
+    {
+      "round": "49",
+      "measure": "原规律返回，恢复与重学的前 128 步逐格命中差",
+      "comparison": "49-return-first128",
+      "seeds": 24,
+      "delta_pp": 17.7637,
+      "percentile95_pp": [
+        16.61683,
+        18.91249
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "一轮收到整张图，不能把 729 个位置当独立个体。"
+    },
+    {
+      "round": "50",
+      "measure": "共同干扰下，限制证据与累加证据的平稳期错误率之差",
+      "comparison": "50-steady-wrong",
+      "seeds": 32,
+      "delta_pp": -4.61927,
+      "percentile95_pp": [
+        -4.71422,
+        -4.52599
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "这里是选错长期规律的比例，负数代表错误更少。"
+    },
+    {
+      "round": "51",
+      "measure": "切到三次前的回复，多个可变解释与只认刚才回复的初期命中差",
+      "comparison": "51-lag3-switch",
+      "seeds": 64,
+      "delta_pp": 50.56152,
+      "percentile95_pp": [
+        48.82812,
+        52.22168
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "改发概率 2%，候选来源集合已给定。"
+    },
+    {
+      "round": "52",
+      "measure": "三路有效观测，平衡目标与原始目标的末段读出命中差",
+      "comparison": "52-three-signals",
+      "seeds": 24,
+      "delta_pp": 27.18195,
+      "percentile95_pp": [
+        17.76331,
+        36.50218
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "对下一帧第一路读数评分，空间连接固定。"
+    },
+    {
+      "round": "53",
+      "measure": "两组预测图与分组投票的末段主动达成差",
+      "comparison": "53-active-goal",
+      "seeds": 24,
+      "delta_pp": -0.04883,
+      "percentile95_pp": [
+        -0.13021,
+        0.0434
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "三个阶段分别取最后 512 步。简单方法在此世界同样有用。"
+    },
+    {
+      "round": "54",
+      "measure": "4,096 步无关输入后，强读旧关系与常规更新在关系反转后的命中差",
+      "comparison": "54-reverse",
+      "seeds": 32,
+      "delta_pp": -26.35417,
+      "percentile95_pp": [
+        -30.83333,
+        -21.97917
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "实际回应，第 2–16 步。过去仍有效时方向相反。"
+    },
+    {
+      "round": "55",
+      "measure": "执行器轮换，学习建议到实发与只用实发学习后果的目标达成差",
+      "comparison": "55-rotate",
+      "seeds": 32,
+      "delta_pp": 70.37964,
+      "percentile95_pp": [
+        65.05127,
+        74.20044
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "第 513–1,024 步。若动作与建议独立不再有收益。"
+    },
+    {
+      "round": "56",
+      "measure": "方向仍跟旧目标走，每千步约 20 次明确回应，分开与合并判断的达成差",
+      "comparison": "56-20-decoy-vs-merged",
+      "seeds": 24,
+      "delta_pp": 31.22559,
+      "percentile95_pp": [
+        27.06706,
+        34.91211
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "末 512 步，明确回应的读取方法已知。"
+    },
+    {
+      "round": "56",
+      "measure": "低频异议，估计异议率与把沉默当作肯定的实际达成差",
+      "comparison": "56-silence-correct-vs-approve",
+      "seeds": 32,
+      "delta_pp": 29.1687,
+      "percentile95_pp": [
+        21.63696,
+        36.60889
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "错误时 3% 提出异议，正确时 0.3%，两者只是模拟设置。"
+    },
+    {
+      "round": "57",
+      "measure": "按实发修正预期与直接算相关的达成差",
+      "comparison": "57-hidden-note-1537-residual-vs-raw-goal",
+      "seeds": 32,
+      "delta_pp": 34.82666,
+      "percentile95_pp": [
+        30.36499,
+        38.46436
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "20% 改发，计划记录混在八位里，执行器轮换后的末 512 步。"
+    },
+    {
+      "round": "57",
+      "measure": "学习新图观测偏差与只看实发造成的预期变化的达成差",
+      "comparison": "57-surprise-rate0-1537-observed-vs-residual-goal",
+      "seeds": 32,
+      "delta_pp": 41.37573,
+      "percentile95_pp": [
+        31.79932,
+        49.37134
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "没有改发，执行器不轮换，世界仍有随机性，末 512 步。"
+    },
+    {
+      "round": "57",
+      "measure": "单独学目标取值与一起选的达成差",
+      "comparison": "57-split-stable-2049-split-vs-observed-goal",
+      "seeds": 32,
+      "delta_pp": 29.3457,
+      "percentile95_pp": [
+        20.55664,
+        38.28125
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "回到 A 的头 64 步。位置固定，2% 改发。"
+    },
+    {
+      "round": "57",
+      "measure": "单独学目标取值与一起选的达成差",
+      "comparison": "57-split-stable-all-split-vs-observed-goal",
+      "seeds": 32,
+      "delta_pp": -3.69873,
+      "percentile95_pp": [
+        -6.74947,
+        -0.70597
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "全程 3,072 步。与上项同批。"
+    },
+    {
+      "round": "57",
+      "measure": "保留正反判断与一起选的达成差",
+      "comparison": "57-sign-steady-all-direction-vs-observed-goal",
+      "seeds": 32,
+      "delta_pp": 4.61324,
+      "percentile95_pp": [
+        2.43225,
+        6.72404
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "最后一批，正反含义稳定，全程 3,072 步。"
+    },
+    {
+      "round": "57",
+      "measure": "保留正反判断与六项均分保底概率的达成差",
+      "comparison": "57-sign-steady-all-direction-vs-split-goal",
+      "seeds": 32,
+      "delta_pp": 5.17578,
+      "percentile95_pp": [
+        2.35799,
+        7.90914
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "最后一批，正反含义稳定，全程 3,072 步。"
+    },
+    {
+      "round": "57",
+      "measure": "保留正反判断与六项均分保底概率的达成差",
+      "comparison": "57-sign-reverse-1537-direction-vs-split-goal",
+      "seeds": 32,
+      "delta_pp": -33.25806,
+      "percentile95_pp": [
+        -39.53857,
+        -26.92871
+      ],
+      "rows": "experiments/research/feedback-effects.json",
+      "limit": "最后一批，B 段含义翻转，B 段最后 512 步。"
     }
-  ]
+  ],
+  "feedback_effects": "experiments/research/feedback-effects.json",
+  "feedback_verifier": "tools/feedback_report.py"
 }

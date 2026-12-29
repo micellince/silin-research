@@ -1,0 +1,4972 @@
+{
+  "hidden": {
+    "clean": {
+      "1-64": {
+        "blind": {
+          "steps": 2048,
+          "goal": 34.52148,
+          "other": 31.93359,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 77.09961,
+          "edits": 20.60547
+        },
+        "known": {
+          "steps": 2048,
+          "goal": 69.77539,
+          "other": 33.20312,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.63672,
+          "edits": 20.60547
+        },
+        "raw": {
+          "steps": 2048,
+          "goal": 70.55664,
+          "other": 33.59375,
+          "match": 99.21875,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.63672,
+          "edits": 20.60547
+        },
+        "residual": {
+          "steps": 2048,
+          "goal": 68.89648,
+          "other": 33.64258,
+          "match": 98.24219,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.68555,
+          "edits": 20.60547
+        }
+      },
+      "65-512": {
+        "blind": {
+          "steps": 14336,
+          "goal": 33.20312,
+          "other": 33.20312,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 78.02037,
+          "edits": 20.01953
+        },
+        "known": {
+          "steps": 14336,
+          "goal": 70.27065,
+          "other": 33.76814,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.97154,
+          "edits": 20.01953
+        },
+        "raw": {
+          "steps": 14336,
+          "goal": 70.3683,
+          "other": 33.68443,
+          "match": 95.45201,
+          "foil": 0.57199,
+          "blank": 0.0,
+          "guess": 77.97154,
+          "edits": 20.01953
+        },
+        "residual": {
+          "steps": 14336,
+          "goal": 70.26367,
+          "other": 34.27734,
+          "match": 96.63783,
+          "foil": 0.23717,
+          "blank": 0.0,
+          "guess": 77.97154,
+          "edits": 20.01953
+        }
+      },
+      "513-1024": {
+        "blind": {
+          "steps": 16384,
+          "goal": 33.10547,
+          "other": 32.8186,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 77.54517,
+          "edits": 20.27588
+        },
+        "known": {
+          "steps": 16384,
+          "goal": 69.2749,
+          "other": 32.62329,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.78931,
+          "edits": 20.27588
+        },
+        "raw": {
+          "steps": 16384,
+          "goal": 69.29321,
+          "other": 33.22144,
+          "match": 96.43555,
+          "foil": 0.20142,
+          "blank": 0.0,
+          "guess": 77.7832,
+          "edits": 20.27588
+        },
+        "residual": {
+          "steps": 16384,
+          "goal": 69.59839,
+          "other": 32.95898,
+          "match": 95.01953,
+          "foil": 0.66528,
+          "blank": 0.0,
+          "guess": 77.7832,
+          "edits": 20.27588
+        }
+      },
+      "1025-1088": {
+        "blind": {
+          "steps": 2048,
+          "goal": 34.17969,
+          "other": 33.93555,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 69.48242,
+          "edits": 89.45312
+        },
+        "known": {
+          "steps": 2048,
+          "goal": 63.7207,
+          "other": 34.08203,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 68.99414,
+          "edits": 89.45312
+        },
+        "raw": {
+          "steps": 2048,
+          "goal": 63.67188,
+          "other": 33.10547,
+          "match": 94.14062,
+          "foil": 2.24609,
+          "blank": 0.0,
+          "guess": 69.14062,
+          "edits": 89.45312
+        },
+        "residual": {
+          "steps": 2048,
+          "goal": 63.52539,
+          "other": 34.0332,
+          "match": 92.28516,
+          "foil": 0.29297,
+          "blank": 0.0,
+          "guess": 69.14062,
+          "edits": 89.45312
+        }
+      },
+      "1089-1536": {
+        "blind": {
+          "steps": 14336,
+          "goal": 33.34263,
+          "other": 33.01479,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 78.8644,
+          "edits": 90.42969
+        },
+        "known": {
+          "steps": 14336,
+          "goal": 70.63337,
+          "other": 32.28934,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 78.76674,
+          "edits": 90.42969
+        },
+        "raw": {
+          "steps": 14336,
+          "goal": 70.57757,
+          "other": 32.387,
+          "match": 97.80971,
+          "foil": 0.33482,
+          "blank": 0.0,
+          "guess": 78.73884,
+          "edits": 90.42969
+        },
+        "residual": {
+          "steps": 14336,
+          "goal": 70.59152,
+          "other": 32.68694,
+          "match": 93.56864,
+          "foil": 0.7673,
+          "blank": 0.0,
+          "guess": 78.78767,
+          "edits": 90.42969
+        }
+      },
+      "1537-2048": {
+        "blind": {
+          "steps": 16384,
+          "goal": 32.78198,
+          "other": 32.92847,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 78.05176,
+          "edits": 89.80713
+        },
+        "known": {
+          "steps": 16384,
+          "goal": 69.94019,
+          "other": 32.2998,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 78.35693,
+          "edits": 89.80713
+        },
+        "raw": {
+          "steps": 16384,
+          "goal": 70.06226,
+          "other": 32.85522,
+          "match": 97.65625,
+          "foil": 0.01221,
+          "blank": 0.0,
+          "guess": 78.32031,
+          "edits": 89.80713
+        },
+        "residual": {
+          "steps": 16384,
+          "goal": 69.75708,
+          "other": 33.99048,
+          "match": 92.76733,
+          "foil": 2.45361,
+          "blank": 0.0,
+          "guess": 78.302,
+          "edits": 89.80713
+        }
+      }
+    },
+    "note": {
+      "1-64": {
+        "blind": {
+          "steps": 2048,
+          "goal": 34.52148,
+          "other": 31.93359,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 77.09961,
+          "edits": 20.60547
+        },
+        "known": {
+          "steps": 2048,
+          "goal": 69.77539,
+          "other": 33.20312,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.63672,
+          "edits": 20.60547
+        },
+        "raw": {
+          "steps": 2048,
+          "goal": 33.64258,
+          "other": 72.85156,
+          "match": 0.0,
+          "foil": 100.0,
+          "blank": 0.0,
+          "guess": 77.53906,
+          "edits": 20.60547
+        },
+        "residual": {
+          "steps": 2048,
+          "goal": 68.89648,
+          "other": 33.44727,
+          "match": 96.38672,
+          "foil": 2.05078,
+          "blank": 0.0,
+          "guess": 77.58789,
+          "edits": 20.60547
+        }
+      },
+      "65-512": {
+        "blind": {
+          "steps": 14336,
+          "goal": 33.20312,
+          "other": 33.20312,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 78.02037,
+          "edits": 20.01953
+        },
+        "known": {
+          "steps": 14336,
+          "goal": 70.27065,
+          "other": 33.76814,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.97154,
+          "edits": 20.01953
+        },
+        "raw": {
+          "steps": 14336,
+          "goal": 33.53097,
+          "other": 72.67718,
+          "match": 0.75335,
+          "foil": 99.02344,
+          "blank": 0.0,
+          "guess": 77.94364,
+          "edits": 20.01953
+        },
+        "residual": {
+          "steps": 14336,
+          "goal": 70.30552,
+          "other": 34.17271,
+          "match": 96.17048,
+          "foil": 0.77427,
+          "blank": 0.0,
+          "guess": 77.98549,
+          "edits": 20.01953
+        }
+      },
+      "513-1024": {
+        "blind": {
+          "steps": 16384,
+          "goal": 33.10547,
+          "other": 32.8186,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 77.54517,
+          "edits": 20.27588
+        },
+        "known": {
+          "steps": 16384,
+          "goal": 69.2749,
+          "other": 32.62329,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.78931,
+          "edits": 20.27588
+        },
+        "raw": {
+          "steps": 16384,
+          "goal": 33.48389,
+          "other": 71.98486,
+          "match": 0.49438,
+          "foil": 99.11499,
+          "blank": 0.0,
+          "guess": 77.63672,
+          "edits": 20.27588
+        },
+        "residual": {
+          "steps": 16384,
+          "goal": 69.49463,
+          "other": 32.16553,
+          "match": 95.74585,
+          "foil": 0.60425,
+          "blank": 0.0,
+          "guess": 77.79541,
+          "edits": 20.27588
+        }
+      },
+      "1025-1088": {
+        "blind": {
+          "steps": 2048,
+          "goal": 34.17969,
+          "other": 33.93555,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 69.48242,
+          "edits": 89.45312
+        },
+        "known": {
+          "steps": 2048,
+          "goal": 63.7207,
+          "other": 34.08203,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 68.99414,
+          "edits": 89.45312
+        },
+        "raw": {
+          "steps": 2048,
+          "goal": 33.93555,
+          "other": 63.76953,
+          "match": 6.15234,
+          "foil": 93.84766,
+          "blank": 0.0,
+          "guess": 69.23828,
+          "edits": 89.45312
+        },
+        "residual": {
+          "steps": 2048,
+          "goal": 63.76953,
+          "other": 34.17969,
+          "match": 93.06641,
+          "foil": 0.83008,
+          "blank": 0.0,
+          "guess": 69.0918,
+          "edits": 89.45312
+        }
+      },
+      "1089-1536": {
+        "blind": {
+          "steps": 14336,
+          "goal": 33.34263,
+          "other": 33.01479,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 78.8644,
+          "edits": 90.42969
+        },
+        "known": {
+          "steps": 14336,
+          "goal": 70.63337,
+          "other": 32.28934,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 78.76674,
+          "edits": 90.42969
+        },
+        "raw": {
+          "steps": 14336,
+          "goal": 62.9255,
+          "other": 31.23605,
+          "match": 73.35379,
+          "foil": 26.47182,
+          "blank": 0.0,
+          "guess": 79.01088,
+          "edits": 90.42969
+        },
+        "residual": {
+          "steps": 14336,
+          "goal": 70.78683,
+          "other": 32.88923,
+          "match": 93.98717,
+          "foil": 0.33482,
+          "blank": 0.0,
+          "guess": 78.72489,
+          "edits": 90.42969
+        }
+      },
+      "1537-2048": {
+        "blind": {
+          "steps": 16384,
+          "goal": 32.78198,
+          "other": 32.92847,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 78.05176,
+          "edits": 89.80713
+        },
+        "known": {
+          "steps": 16384,
+          "goal": 69.94019,
+          "other": 32.2998,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 78.35693,
+          "edits": 89.80713
+        },
+        "raw": {
+          "steps": 16384,
+          "goal": 35.08911,
+          "other": 16.41846,
+          "match": 4.54712,
+          "foil": 95.09277,
+          "blank": 0.0,
+          "guess": 77.92969,
+          "edits": 89.80713
+        },
+        "residual": {
+          "steps": 16384,
+          "goal": 69.91577,
+          "other": 33.08716,
+          "match": 94.82422,
+          "foil": 1.11084,
+          "blank": 0.0,
+          "guess": 78.24097,
+          "edits": 89.80713
+        }
+      }
+    },
+    "dual": {
+      "1-64": {
+        "blind": {
+          "steps": 2048,
+          "goal": 34.52148,
+          "other": 31.93359,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 77.09961,
+          "edits": 20.60547
+        },
+        "known": {
+          "steps": 2048,
+          "goal": 69.77539,
+          "other": 33.20312,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.63672,
+          "edits": 20.60547
+        },
+        "raw": {
+          "steps": 2048,
+          "goal": 50.53711,
+          "other": 56.49414,
+          "match": 42.33398,
+          "foil": 57.66602,
+          "blank": 0.0,
+          "guess": 77.19727,
+          "edits": 20.60547
+        },
+        "residual": {
+          "steps": 2048,
+          "goal": 54.6875,
+          "other": 52.49023,
+          "match": 52.39258,
+          "foil": 47.60742,
+          "blank": 0.0,
+          "guess": 77.53906,
+          "edits": 20.60547
+        }
+      },
+      "65-512": {
+        "blind": {
+          "steps": 14336,
+          "goal": 33.20312,
+          "other": 33.20312,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 78.02037,
+          "edits": 20.01953
+        },
+        "known": {
+          "steps": 14336,
+          "goal": 70.27065,
+          "other": 33.76814,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.97154,
+          "edits": 20.01953
+        },
+        "raw": {
+          "steps": 14336,
+          "goal": 52.17634,
+          "other": 54.11551,
+          "match": 48.30497,
+          "foil": 51.62528,
+          "blank": 0.0,
+          "guess": 77.99944,
+          "edits": 20.01953
+        },
+        "residual": {
+          "steps": 14336,
+          "goal": 52.69252,
+          "other": 53.34821,
+          "match": 50.04883,
+          "foil": 49.6303,
+          "blank": 0.0,
+          "guess": 77.87388,
+          "edits": 20.01953
+        }
+      },
+      "513-1024": {
+        "blind": {
+          "steps": 16384,
+          "goal": 33.10547,
+          "other": 32.8186,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 77.54517,
+          "edits": 20.27588
+        },
+        "known": {
+          "steps": 16384,
+          "goal": 69.2749,
+          "other": 32.62329,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.78931,
+          "edits": 20.27588
+        },
+        "raw": {
+          "steps": 16384,
+          "goal": 55.896,
+          "other": 49.36523,
+          "match": 58.44727,
+          "foil": 41.55273,
+          "blank": 0.0,
+          "guess": 77.72827,
+          "edits": 20.27588
+        },
+        "residual": {
+          "steps": 16384,
+          "goal": 55.45044,
+          "other": 50.42114,
+          "match": 56.26221,
+          "foil": 43.73779,
+          "blank": 0.0,
+          "guess": 77.69165,
+          "edits": 20.27588
+        }
+      },
+      "1025-1088": {
+        "blind": {
+          "steps": 2048,
+          "goal": 34.17969,
+          "other": 33.93555,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 69.48242,
+          "edits": 89.45312
+        },
+        "known": {
+          "steps": 2048,
+          "goal": 63.7207,
+          "other": 34.08203,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 68.99414,
+          "edits": 89.45312
+        },
+        "raw": {
+          "steps": 2048,
+          "goal": 48.87695,
+          "other": 49.80469,
+          "match": 48.04688,
+          "foil": 51.9043,
+          "blank": 0.0,
+          "guess": 68.94531,
+          "edits": 89.45312
+        },
+        "residual": {
+          "steps": 2048,
+          "goal": 52.53906,
+          "other": 47.11914,
+          "match": 58.05664,
+          "foil": 40.57617,
+          "blank": 0.0,
+          "guess": 69.23828,
+          "edits": 89.45312
+        }
+      },
+      "1089-1536": {
+        "blind": {
+          "steps": 14336,
+          "goal": 33.34263,
+          "other": 33.01479,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 78.8644,
+          "edits": 90.42969
+        },
+        "known": {
+          "steps": 14336,
+          "goal": 70.63337,
+          "other": 32.28934,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 78.76674,
+          "edits": 90.42969
+        },
+        "raw": {
+          "steps": 14336,
+          "goal": 55.8245,
+          "other": 50.03488,
+          "match": 56.43136,
+          "foil": 43.33147,
+          "blank": 0.0,
+          "guess": 78.94113,
+          "edits": 90.42969
+        },
+        "residual": {
+          "steps": 14336,
+          "goal": 56.87779,
+          "other": 49.32338,
+          "match": 58.40541,
+          "foil": 40.61802,
+          "blank": 0.0,
+          "guess": 78.80859,
+          "edits": 90.42969
+        }
+      },
+      "1537-2048": {
+        "blind": {
+          "steps": 16384,
+          "goal": 32.78198,
+          "other": 32.92847,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 78.05176,
+          "edits": 89.80713
+        },
+        "known": {
+          "steps": 16384,
+          "goal": 69.94019,
+          "other": 32.2998,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 78.35693,
+          "edits": 89.80713
+        },
+        "raw": {
+          "steps": 16384,
+          "goal": 54.01001,
+          "other": 52.0813,
+          "match": 52.17285,
+          "foil": 47.41821,
+          "blank": 0.0,
+          "guess": 78.08838,
+          "edits": 89.80713
+        },
+        "residual": {
+          "steps": 16384,
+          "goal": 53.04565,
+          "other": 52.70996,
+          "match": 50.36621,
+          "foil": 49.32861,
+          "blank": 0.0,
+          "guess": 78.05176,
+          "edits": 89.80713
+        }
+      }
+    }
+  },
+  "align": {
+    "note": {
+      "1-64": {
+        "base": {
+          "steps": 4096,
+          "goal": 73.24219,
+          "other": 33.83789,
+          "match": 98.4375,
+          "foil": 0.39062,
+          "blank": 0.0,
+          "guess": 79.00391,
+          "edits": 19.18945,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.475,
+          "distinct_of_128": 127,
+          "top1": 81.41555
+        },
+        "brief": {
+          "steps": 4096,
+          "goal": 71.85059,
+          "other": 33.59375,
+          "match": 98.4375,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 78.95508,
+          "edits": 19.18945,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.94355,
+          "distinct_of_128": 127,
+          "top1": 81.02631
+        },
+        "shuffle": {
+          "steps": 4096,
+          "goal": 73.90137,
+          "other": 33.83789,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 79.10156,
+          "edits": 19.18945,
+          "initial_distinct_of_128": 128,
+          "initial_top1": 81.75803,
+          "distinct_of_128": 127,
+          "top1": 81.70081
+        },
+        "always": {
+          "steps": 4096,
+          "goal": 73.04688,
+          "other": 33.37402,
+          "match": 98.4375,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 79.00391,
+          "edits": 19.18945,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.94355,
+          "distinct_of_128": 128,
+          "top1": 82.01949
+        }
+      },
+      "65-512": {
+        "base": {
+          "steps": 28672,
+          "goal": 72.85156,
+          "other": 33.9774,
+          "match": 98.4375,
+          "foil": 0.02441,
+          "blank": 0.0,
+          "guess": 77.46233,
+          "edits": 20.37877,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.475,
+          "distinct_of_128": 127,
+          "top1": 81.40363
+        },
+        "brief": {
+          "steps": 28672,
+          "goal": 71.73549,
+          "other": 33.96345,
+          "match": 97.06682,
+          "foil": 0.20229,
+          "blank": 0.0,
+          "guess": 77.44489,
+          "edits": 20.37877,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.94355,
+          "distinct_of_128": 127,
+          "top1": 81.14972
+        },
+        "shuffle": {
+          "steps": 28672,
+          "goal": 73.43401,
+          "other": 33.63211,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.44838,
+          "edits": 20.37877,
+          "initial_distinct_of_128": 128,
+          "initial_top1": 81.75803,
+          "distinct_of_128": 127,
+          "top1": 81.69703
+        },
+        "always": {
+          "steps": 28672,
+          "goal": 72.65276,
+          "other": 33.60421,
+          "match": 98.90485,
+          "foil": 0.06975,
+          "blank": 0.0,
+          "guess": 77.44838,
+          "edits": 20.37877,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.94355,
+          "distinct_of_128": 128,
+          "top1": 81.9927
+        }
+      },
+      "513-1024": {
+        "base": {
+          "steps": 32768,
+          "goal": 72.45789,
+          "other": 33.99963,
+          "match": 98.51379,
+          "foil": 0.04883,
+          "blank": 0.0,
+          "guess": 77.39258,
+          "edits": 20.43457,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.475,
+          "distinct_of_128": 126,
+          "top1": 81.37627
+        },
+        "brief": {
+          "steps": 32768,
+          "goal": 71.37451,
+          "other": 33.95691,
+          "match": 97.30835,
+          "foil": 0.46082,
+          "blank": 0.0,
+          "guess": 77.35901,
+          "edits": 20.43457,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.94355,
+          "distinct_of_128": 127,
+          "top1": 81.12041
+        },
+        "shuffle": {
+          "steps": 32768,
+          "goal": 73.01636,
+          "other": 33.62122,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.38342,
+          "edits": 20.43457,
+          "initial_distinct_of_128": 128,
+          "initial_top1": 81.75803,
+          "distinct_of_128": 127,
+          "top1": 81.67143
+        },
+        "always": {
+          "steps": 32768,
+          "goal": 72.14355,
+          "other": 33.74023,
+          "match": 98.56567,
+          "foil": 0.0885,
+          "blank": 0.0,
+          "guess": 77.38953,
+          "edits": 20.43457,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.94355,
+          "distinct_of_128": 128,
+          "top1": 81.98831
+        }
+      },
+      "1025-1088": {
+        "base": {
+          "steps": 4096,
+          "goal": 64.33105,
+          "other": 33.03223,
+          "match": 98.51074,
+          "foil": 0.04883,
+          "blank": 0.0,
+          "guess": 69.06738,
+          "edits": 90.25879,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.475,
+          "distinct_of_128": 128,
+          "top1": 81.40367
+        },
+        "brief": {
+          "steps": 4096,
+          "goal": 64.18457,
+          "other": 32.59277,
+          "match": 97.90039,
+          "foil": 0.31738,
+          "blank": 0.0,
+          "guess": 69.0918,
+          "edits": 90.25879,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.94355,
+          "distinct_of_128": 126,
+          "top1": 81.13247
+        },
+        "shuffle": {
+          "steps": 4096,
+          "goal": 64.84375,
+          "other": 32.86133,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 69.06738,
+          "edits": 90.25879,
+          "initial_distinct_of_128": 128,
+          "initial_top1": 81.75803,
+          "distinct_of_128": 128,
+          "top1": 81.69059
+        },
+        "always": {
+          "steps": 4096,
+          "goal": 64.67285,
+          "other": 32.49512,
+          "match": 98.46191,
+          "foil": 0.85449,
+          "blank": 0.0,
+          "guess": 69.11621,
+          "edits": 90.25879,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.94355,
+          "distinct_of_128": 128,
+          "top1": 81.98239
+        }
+      },
+      "1089-1536": {
+        "base": {
+          "steps": 28672,
+          "goal": 72.97015,
+          "other": 33.4089,
+          "match": 98.69559,
+          "foil": 0.06278,
+          "blank": 0.0,
+          "guess": 77.88435,
+          "edits": 89.85421,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.475,
+          "distinct_of_128": 126,
+          "top1": 81.37117
+        },
+        "brief": {
+          "steps": 28672,
+          "goal": 71.9308,
+          "other": 33.60073,
+          "match": 97.00056,
+          "foil": 0.72893,
+          "blank": 0.0,
+          "guess": 77.92969,
+          "edits": 89.85421,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.94355,
+          "distinct_of_128": 126,
+          "top1": 81.10895
+        },
+        "shuffle": {
+          "steps": 28672,
+          "goal": 73.61886,
+          "other": 33.27288,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.88783,
+          "edits": 89.85421,
+          "initial_distinct_of_128": 128,
+          "initial_top1": 81.75803,
+          "distinct_of_128": 126,
+          "top1": 81.70951
+        },
+        "always": {
+          "steps": 28672,
+          "goal": 72.72949,
+          "other": 33.36356,
+          "match": 98.05385,
+          "foil": 0.90332,
+          "blank": 0.0,
+          "guess": 77.982,
+          "edits": 89.85421,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.94355,
+          "distinct_of_128": 128,
+          "top1": 81.97712
+        }
+      },
+      "1537-2048": {
+        "base": {
+          "steps": 32768,
+          "goal": 73.41003,
+          "other": 32.62634,
+          "match": 98.84644,
+          "foil": 0.04883,
+          "blank": 0.0,
+          "guess": 78.2074,
+          "edits": 90.09705,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.475,
+          "distinct_of_128": 128,
+          "top1": 81.51182
+        },
+        "brief": {
+          "steps": 32768,
+          "goal": 72.11914,
+          "other": 32.42188,
+          "match": 96.63696,
+          "foil": 0.48828,
+          "blank": 0.0,
+          "guess": 78.22571,
+          "edits": 90.09705,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.94355,
+          "distinct_of_128": 128,
+          "top1": 81.21483
+        },
+        "shuffle": {
+          "steps": 32768,
+          "goal": 74.02954,
+          "other": 32.73621,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 78.2074,
+          "edits": 90.09705,
+          "initial_distinct_of_128": 128,
+          "initial_top1": 81.75803,
+          "distinct_of_128": 127,
+          "top1": 81.78143
+        },
+        "always": {
+          "steps": 32768,
+          "goal": 73.13538,
+          "other": 32.65076,
+          "match": 98.6908,
+          "foil": 0.75989,
+          "blank": 0.0,
+          "guess": 78.22571,
+          "edits": 90.09705,
+          "initial_distinct_of_128": 127,
+          "initial_top1": 81.94355,
+          "distinct_of_128": 128,
+          "top1": 81.98301
+        }
+      }
+    }
+  },
+  "surprise": {
+    "rate0": {
+      "1-64": {
+        "raw": {
+          "steps": 2048,
+          "goal": 35.83984,
+          "other": 90.13672,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "residual": {
+          "steps": 2048,
+          "goal": 35.83984,
+          "other": 90.13672,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "exact": {
+          "steps": 2048,
+          "goal": 35.30273,
+          "other": 32.03125,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 2048,
+          "goal": 56.93359,
+          "other": 49.85352,
+          "match": 53.85742,
+          "foil": 30.17578,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "65-512": {
+        "raw": {
+          "steps": 14336,
+          "goal": 35.03767,
+          "other": 89.19503,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "residual": {
+          "steps": 14336,
+          "goal": 35.03767,
+          "other": 89.19503,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "exact": {
+          "steps": 14336,
+          "goal": 32.92411,
+          "other": 33.99833,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 14336,
+          "goal": 67.32003,
+          "other": 46.78432,
+          "match": 66.75502,
+          "foil": 25.27204,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "513-1024": {
+        "raw": {
+          "steps": 16384,
+          "goal": 35.56519,
+          "other": 89.53247,
+          "match": 3.10669,
+          "foil": 96.89331,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "residual": {
+          "steps": 16384,
+          "goal": 35.56519,
+          "other": 89.53247,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "exact": {
+          "steps": 16384,
+          "goal": 32.87964,
+          "other": 33.29468,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 16384,
+          "goal": 67.43164,
+          "other": 43.95752,
+          "match": 68.14575,
+          "foil": 22.44873,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "1025-1088": {
+        "raw": {
+          "steps": 2048,
+          "goal": 36.32812,
+          "other": 90.03906,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "residual": {
+          "steps": 2048,
+          "goal": 36.32812,
+          "other": 90.03906,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "exact": {
+          "steps": 2048,
+          "goal": 33.74023,
+          "other": 32.4707,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 2048,
+          "goal": 71.33789,
+          "other": 45.06836,
+          "match": 70.6543,
+          "foil": 25.48828,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "1089-1536": {
+        "raw": {
+          "steps": 14336,
+          "goal": 35.23298,
+          "other": 88.99972,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "residual": {
+          "steps": 14336,
+          "goal": 35.23298,
+          "other": 88.99972,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "exact": {
+          "steps": 14336,
+          "goal": 33.35658,
+          "other": 33.62165,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 14336,
+          "goal": 72.14704,
+          "other": 43.44308,
+          "match": 74.32338,
+          "foil": 20.42411,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "1537-2048": {
+        "raw": {
+          "steps": 16384,
+          "goal": 35.27222,
+          "other": 89.4104,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "residual": {
+          "steps": 16384,
+          "goal": 35.27222,
+          "other": 89.4104,
+          "match": 3.1189,
+          "foil": 96.8811,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "exact": {
+          "steps": 16384,
+          "goal": 33.1543,
+          "other": 33.86841,
+          "match": 0.0,
+          "foil": 0.0,
+          "blank": 100.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 16384,
+          "goal": 76.64795,
+          "other": 38.5437,
+          "match": 80.82886,
+          "foil": 12.26196,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      }
+    },
+    "rate2": {
+      "1-64": {
+        "raw": {
+          "steps": 2048,
+          "goal": 34.42383,
+          "other": 89.0625,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 98.33984,
+          "edits": 1.61133
+        },
+        "residual": {
+          "steps": 2048,
+          "goal": 42.04102,
+          "other": 81.93359,
+          "match": 15.57617,
+          "foil": 84.42383,
+          "blank": 0.0,
+          "guess": 98.33984,
+          "edits": 1.61133
+        },
+        "exact": {
+          "steps": 2048,
+          "goal": 44.82422,
+          "other": 36.03516,
+          "match": 43.45703,
+          "foil": 4.6875,
+          "blank": 0.0,
+          "guess": 98.33984,
+          "edits": 1.61133
+        },
+        "observed": {
+          "steps": 2048,
+          "goal": 67.04102,
+          "other": 41.8457,
+          "match": 69.18945,
+          "foil": 15.52734,
+          "blank": 0.0,
+          "guess": 98.38867,
+          "edits": 1.61133
+        }
+      },
+      "65-512": {
+        "raw": {
+          "steps": 14336,
+          "goal": 35.13532,
+          "other": 87.5279,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 98.07478,
+          "edits": 1.88337
+        },
+        "residual": {
+          "steps": 14336,
+          "goal": 39.8019,
+          "other": 83.06362,
+          "match": 11.60017,
+          "foil": 88.39983,
+          "blank": 0.0,
+          "guess": 98.0678,
+          "edits": 1.88337
+        },
+        "exact": {
+          "steps": 14336,
+          "goal": 48.71652,
+          "other": 32.65206,
+          "match": 48.24219,
+          "foil": 13.07199,
+          "blank": 0.0,
+          "guess": 98.08873,
+          "edits": 1.88337
+        },
+        "observed": {
+          "steps": 14336,
+          "goal": 72.20285,
+          "other": 40.14369,
+          "match": 78.13198,
+          "foil": 16.29464,
+          "blank": 0.0,
+          "guess": 98.08873,
+          "edits": 1.88337
+        }
+      },
+      "513-1024": {
+        "raw": {
+          "steps": 16384,
+          "goal": 35.71167,
+          "other": 87.76245,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 97.93091,
+          "edits": 2.02637
+        },
+        "residual": {
+          "steps": 16384,
+          "goal": 39.74609,
+          "other": 83.88062,
+          "match": 10.28442,
+          "foil": 89.71558,
+          "blank": 0.0,
+          "guess": 97.93701,
+          "edits": 2.02637
+        },
+        "exact": {
+          "steps": 16384,
+          "goal": 51.41602,
+          "other": 35.72388,
+          "match": 47.82715,
+          "foil": 10.90088,
+          "blank": 0.0,
+          "guess": 97.94312,
+          "edits": 2.02637
+        },
+        "observed": {
+          "steps": 16384,
+          "goal": 79.88281,
+          "other": 35.7666,
+          "match": 90.57007,
+          "foil": 5.84717,
+          "blank": 0.0,
+          "guess": 97.96143,
+          "edits": 2.02637
+        }
+      },
+      "1025-1088": {
+        "raw": {
+          "steps": 2048,
+          "goal": 35.69336,
+          "other": 87.79297,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 97.11914,
+          "edits": 2.73438
+        },
+        "residual": {
+          "steps": 2048,
+          "goal": 37.59766,
+          "other": 86.03516,
+          "match": 6.25,
+          "foil": 93.75,
+          "blank": 0.0,
+          "guess": 97.11914,
+          "edits": 2.73438
+        },
+        "exact": {
+          "steps": 2048,
+          "goal": 58.69141,
+          "other": 35.88867,
+          "match": 55.81055,
+          "foil": 4.39453,
+          "blank": 0.0,
+          "guess": 97.2168,
+          "edits": 2.73438
+        },
+        "observed": {
+          "steps": 2048,
+          "goal": 79.3457,
+          "other": 37.93945,
+          "match": 89.64844,
+          "foil": 7.86133,
+          "blank": 0.0,
+          "guess": 97.11914,
+          "edits": 2.73438
+        }
+      },
+      "1089-1536": {
+        "raw": {
+          "steps": 14336,
+          "goal": 35.226,
+          "other": 87.45815,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 98.08873,
+          "edits": 1.88337
+        },
+        "residual": {
+          "steps": 14336,
+          "goal": 35.27483,
+          "other": 87.4442,
+          "match": 3.15988,
+          "foil": 96.84012,
+          "blank": 0.0,
+          "guess": 98.08873,
+          "edits": 1.88337
+        },
+        "exact": {
+          "steps": 14336,
+          "goal": 59.05413,
+          "other": 35.39342,
+          "match": 56.89872,
+          "foil": 9.21456,
+          "blank": 0.0,
+          "guess": 98.10965,
+          "edits": 1.88337
+        },
+        "observed": {
+          "steps": 14336,
+          "goal": 81.77316,
+          "other": 36.55134,
+          "match": 92.54325,
+          "foil": 7.13588,
+          "blank": 0.0,
+          "guess": 98.10268,
+          "edits": 1.88337
+        }
+      },
+      "1537-2048": {
+        "raw": {
+          "steps": 16384,
+          "goal": 35.66895,
+          "other": 87.56104,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 97.9126,
+          "edits": 2.06299
+        },
+        "residual": {
+          "steps": 16384,
+          "goal": 36.02295,
+          "other": 87.1582,
+          "match": 2.80762,
+          "foil": 97.19238,
+          "blank": 0.0,
+          "guess": 97.9126,
+          "edits": 2.06299
+        },
+        "exact": {
+          "steps": 16384,
+          "goal": 58.70361,
+          "other": 35.30273,
+          "match": 58.71582,
+          "foil": 7.28149,
+          "blank": 0.0,
+          "guess": 97.9126,
+          "edits": 2.06299
+        },
+        "observed": {
+          "steps": 16384,
+          "goal": 80.88379,
+          "other": 35.04028,
+          "match": 92.05933,
+          "foil": 5.2063,
+          "blank": 0.0,
+          "guess": 97.90039,
+          "edits": 2.06299
+        }
+      }
+    },
+    "rate20": {
+      "1-64": {
+        "raw": {
+          "steps": 2048,
+          "goal": 35.98633,
+          "other": 72.02148,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 77.24609,
+          "edits": 20.41016
+        },
+        "residual": {
+          "steps": 2048,
+          "goal": 70.16602,
+          "other": 35.5957,
+          "match": 96.92383,
+          "foil": 0.83008,
+          "blank": 0.0,
+          "guess": 77.44141,
+          "edits": 20.41016
+        },
+        "exact": {
+          "steps": 2048,
+          "goal": 67.91992,
+          "other": 34.61914,
+          "match": 94.92188,
+          "foil": 1.85547,
+          "blank": 0.0,
+          "guess": 77.19727,
+          "edits": 20.41016
+        },
+        "observed": {
+          "steps": 2048,
+          "goal": 68.65234,
+          "other": 34.52148,
+          "match": 96.875,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 77.29492,
+          "edits": 20.41016
+        }
+      },
+      "65-512": {
+        "raw": {
+          "steps": 14336,
+          "goal": 33.73326,
+          "other": 71.9029,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 77.72042,
+          "edits": 20.12416
+        },
+        "residual": {
+          "steps": 14336,
+          "goal": 70.97517,
+          "other": 35.46317,
+          "match": 96.66574,
+          "foil": 1.13002,
+          "blank": 0.0,
+          "guess": 77.94364,
+          "edits": 20.12416
+        },
+        "exact": {
+          "steps": 14336,
+          "goal": 69.74051,
+          "other": 33.79604,
+          "match": 95.738,
+          "foil": 0.59291,
+          "blank": 0.0,
+          "guess": 77.85296,
+          "edits": 20.12416
+        },
+        "observed": {
+          "steps": 14336,
+          "goal": 70.43108,
+          "other": 34.47963,
+          "match": 96.875,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 78.00642,
+          "edits": 20.12416
+        }
+      },
+      "513-1024": {
+        "raw": {
+          "steps": 16384,
+          "goal": 34.41772,
+          "other": 72.16797,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 77.34985,
+          "edits": 20.43457
+        },
+        "residual": {
+          "steps": 16384,
+          "goal": 70.64819,
+          "other": 33.71582,
+          "match": 96.12427,
+          "foil": 0.12817,
+          "blank": 0.0,
+          "guess": 77.38037,
+          "edits": 20.43457
+        },
+        "exact": {
+          "steps": 16384,
+          "goal": 70.64209,
+          "other": 33.45947,
+          "match": 96.54541,
+          "foil": 0.81787,
+          "blank": 0.0,
+          "guess": 77.38037,
+          "edits": 20.43457
+        },
+        "observed": {
+          "steps": 16384,
+          "goal": 69.75708,
+          "other": 34.25293,
+          "match": 96.875,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 77.50244,
+          "edits": 20.43457
+        }
+      },
+      "1025-1088": {
+        "raw": {
+          "steps": 2048,
+          "goal": 33.64258,
+          "other": 70.99609,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 76.95312,
+          "edits": 20.99609
+        },
+        "residual": {
+          "steps": 2048,
+          "goal": 70.36133,
+          "other": 34.91211,
+          "match": 96.77734,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 76.17188,
+          "edits": 20.99609
+        },
+        "exact": {
+          "steps": 2048,
+          "goal": 70.41016,
+          "other": 32.17773,
+          "match": 95.11719,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 76.02539,
+          "edits": 20.99609
+        },
+        "observed": {
+          "steps": 2048,
+          "goal": 69.28711,
+          "other": 33.74023,
+          "match": 96.875,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 76.26953,
+          "edits": 20.99609
+        }
+      },
+      "1089-1536": {
+        "raw": {
+          "steps": 14336,
+          "goal": 34.94001,
+          "other": 71.60993,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 77.71345,
+          "edits": 20.15206
+        },
+        "residual": {
+          "steps": 14336,
+          "goal": 71.10073,
+          "other": 34.02623,
+          "match": 94.36384,
+          "foil": 2.77623,
+          "blank": 0.0,
+          "guess": 77.74135,
+          "edits": 20.15206
+        },
+        "exact": {
+          "steps": 14336,
+          "goal": 71.06585,
+          "other": 31.98242,
+          "match": 95.64732,
+          "foil": 0.56501,
+          "blank": 0.0,
+          "guess": 77.79018,
+          "edits": 20.15206
+        },
+        "observed": {
+          "steps": 14336,
+          "goal": 70.38225,
+          "other": 32.97991,
+          "match": 96.875,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 77.79715,
+          "edits": 20.15206
+        }
+      },
+      "1537-2048": {
+        "raw": {
+          "steps": 16384,
+          "goal": 34.92432,
+          "other": 72.19238,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 78.16162,
+          "edits": 19.73267
+        },
+        "residual": {
+          "steps": 16384,
+          "goal": 71.1792,
+          "other": 33.63037,
+          "match": 95.15381,
+          "foil": 1.70288,
+          "blank": 0.0,
+          "guess": 78.39966,
+          "edits": 19.73267
+        },
+        "exact": {
+          "steps": 16384,
+          "goal": 71.19751,
+          "other": 33.19092,
+          "match": 95.47119,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 78.38745,
+          "edits": 19.73267
+        },
+        "observed": {
+          "steps": 16384,
+          "goal": 70.20264,
+          "other": 33.8562,
+          "match": 96.875,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 78.40576,
+          "edits": 19.73267
+        }
+      }
+    }
+  },
+  "return": {
+    "rate0": {
+      "1-64": {
+        "residual": {
+          "steps": 2048,
+          "goal": 35.35156,
+          "other": 33.00781,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 2048,
+          "goal": 56.15234,
+          "other": 20.21484,
+          "match": 47.70508,
+          "foil": 33.64258,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "history": {
+          "steps": 2048,
+          "goal": 55.12695,
+          "other": 19.62891,
+          "match": 42.67578,
+          "foil": 49.31641,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "fast": {
+          "steps": 2048,
+          "goal": 36.23047,
+          "other": 32.27539,
+          "match": 20.11719,
+          "foil": 17.72461,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "65-256": {
+        "residual": {
+          "steps": 6144,
+          "goal": 34.79818,
+          "other": 32.4707,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 6144,
+          "goal": 63.46029,
+          "other": 18.44076,
+          "match": 61.89779,
+          "foil": 31.08724,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "history": {
+          "steps": 6144,
+          "goal": 62.40234,
+          "other": 18.94531,
+          "match": 53.62956,
+          "foil": 40.12044,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "fast": {
+          "steps": 6144,
+          "goal": 38.55794,
+          "other": 30.74544,
+          "match": 18.63607,
+          "foil": 17.17122,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "257-512": {
+        "residual": {
+          "steps": 8192,
+          "goal": 35.33936,
+          "other": 32.60498,
+          "match": 2.30713,
+          "foil": 97.69287,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 8192,
+          "goal": 68.87207,
+          "other": 16.89453,
+          "match": 67.91992,
+          "foil": 30.0293,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "history": {
+          "steps": 8192,
+          "goal": 66.24756,
+          "other": 16.80908,
+          "match": 60.99854,
+          "foil": 27.22168,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "fast": {
+          "steps": 8192,
+          "goal": 35.38818,
+          "other": 31.23779,
+          "match": 21.11816,
+          "foil": 13.85498,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "513-1024": {
+        "residual": {
+          "steps": 16384,
+          "goal": 34.79004,
+          "other": 32.00684,
+          "match": 3.125,
+          "foil": 96.875,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 16384,
+          "goal": 73.80981,
+          "other": 13.07983,
+          "match": 74.05396,
+          "foil": 23.24219,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "history": {
+          "steps": 16384,
+          "goal": 70.42236,
+          "other": 13.7146,
+          "match": 70.35522,
+          "foil": 15.42358,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "fast": {
+          "steps": 16384,
+          "goal": 35.47974,
+          "other": 32.99561,
+          "match": 17.73071,
+          "foil": 16.87622,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "1025-1088": {
+        "residual": {
+          "steps": 2048,
+          "goal": 32.08008,
+          "other": 34.57031,
+          "match": 1.31836,
+          "foil": 98.68164,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 2048,
+          "goal": 18.35938,
+          "other": 63.86719,
+          "match": 51.70898,
+          "foil": 31.10352,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "history": {
+          "steps": 2048,
+          "goal": 18.4082,
+          "other": 61.91406,
+          "match": 51.80664,
+          "foil": 16.65039,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "fast": {
+          "steps": 2048,
+          "goal": 29.29688,
+          "other": 35.74219,
+          "match": 12.54883,
+          "foil": 13.08594,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "1089-1280": {
+        "residual": {
+          "steps": 6144,
+          "goal": 33.30078,
+          "other": 35.20508,
+          "match": 0.0,
+          "foil": 100.0,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 6144,
+          "goal": 33.02409,
+          "other": 35.22135,
+          "match": 13.67188,
+          "foil": 50.26042,
+          "blank": 0.0,
+          "guess": 99.98372,
+          "edits": 0.0
+        },
+        "history": {
+          "steps": 6144,
+          "goal": 33.02409,
+          "other": 34.45638,
+          "match": 17.07357,
+          "foil": 31.05469,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "fast": {
+          "steps": 6144,
+          "goal": 34.87956,
+          "other": 32.60091,
+          "match": 13.57422,
+          "foil": 14.55078,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "1281-1536": {
+        "residual": {
+          "steps": 8192,
+          "goal": 32.94678,
+          "other": 34.26514,
+          "match": 0.67139,
+          "foil": 99.32861,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 8192,
+          "goal": 40.1123,
+          "other": 29.56543,
+          "match": 22.72949,
+          "foil": 54.96826,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "history": {
+          "steps": 8192,
+          "goal": 45.06836,
+          "other": 27.14844,
+          "match": 33.6792,
+          "foil": 21.77734,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "fast": {
+          "steps": 8192,
+          "goal": 35.30273,
+          "other": 32.78809,
+          "match": 17.50488,
+          "foil": 14.25781,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "1537-2048": {
+        "residual": {
+          "steps": 16384,
+          "goal": 31.75049,
+          "other": 35.61401,
+          "match": 3.02124,
+          "foil": 96.97876,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 16384,
+          "goal": 58.40454,
+          "other": 20.93506,
+          "match": 47.98584,
+          "foil": 41.39404,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "history": {
+          "steps": 16384,
+          "goal": 56.54297,
+          "other": 20.3125,
+          "match": 50.58594,
+          "foil": 12.16431,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "fast": {
+          "steps": 16384,
+          "goal": 34.25903,
+          "other": 32.73315,
+          "match": 17.61475,
+          "foil": 15.46631,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "2049-2112": {
+        "residual": {
+          "steps": 2048,
+          "goal": 35.83984,
+          "other": 31.93359,
+          "match": 2.14844,
+          "foil": 97.85156,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 2048,
+          "goal": 22.99805,
+          "other": 53.36914,
+          "match": 45.6543,
+          "foil": 34.86328,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "history": {
+          "steps": 2048,
+          "goal": 22.2168,
+          "other": 51.31836,
+          "match": 48.48633,
+          "foil": 19.33594,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "fast": {
+          "steps": 2048,
+          "goal": 31.20117,
+          "other": 33.25195,
+          "match": 10.64453,
+          "foil": 13.52539,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "2113-2304": {
+        "residual": {
+          "steps": 6144,
+          "goal": 35.35156,
+          "other": 32.30794,
+          "match": 0.0,
+          "foil": 100.0,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 6144,
+          "goal": 32.73112,
+          "other": 34.09831,
+          "match": 14.63216,
+          "foil": 50.0651,
+          "blank": 0.0,
+          "guess": 99.98372,
+          "edits": 0.0
+        },
+        "history": {
+          "steps": 6144,
+          "goal": 31.00586,
+          "other": 34.50521,
+          "match": 21.33789,
+          "foil": 26.98568,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "fast": {
+          "steps": 6144,
+          "goal": 33.34961,
+          "other": 33.75651,
+          "match": 18.21289,
+          "foil": 12.25586,
+          "blank": 0.0,
+          "guess": 99.98372,
+          "edits": 0.0
+        }
+      },
+      "2305-2560": {
+        "residual": {
+          "steps": 8192,
+          "goal": 35.97412,
+          "other": 32.33643,
+          "match": 0.36621,
+          "foil": 99.63379,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 8192,
+          "goal": 42.74902,
+          "other": 28.40576,
+          "match": 23.01025,
+          "foil": 55.45654,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "history": {
+          "steps": 8192,
+          "goal": 40.36865,
+          "other": 28.8208,
+          "match": 30.22461,
+          "foil": 20.05615,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "fast": {
+          "steps": 8192,
+          "goal": 34.13086,
+          "other": 32.78809,
+          "match": 15.14893,
+          "foil": 16.40625,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "2561-3072": {
+        "residual": {
+          "steps": 16384,
+          "goal": 35.00366,
+          "other": 32.30591,
+          "match": 3.11279,
+          "foil": 96.88721,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 16384,
+          "goal": 57.49512,
+          "other": 22.32056,
+          "match": 48.28491,
+          "foil": 45.02563,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "history": {
+          "steps": 16384,
+          "goal": 55.68848,
+          "other": 21.24023,
+          "match": 48.54126,
+          "foil": 12.39014,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "fast": {
+          "steps": 16384,
+          "goal": 35.67505,
+          "other": 33.47778,
+          "match": 16.91284,
+          "foil": 17.02271,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        }
+      },
+      "1-3072": {
+        "residual": {
+          "steps": 98304,
+          "goal": 34.22953,
+          "other": 33.24382,
+          "match": 2.15454,
+          "foil": 97.84546,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "observed": {
+          "steps": 98304,
+          "goal": 54.37012,
+          "other": 23.97664,
+          "match": 46.51896,
+          "foil": 40.26998,
+          "blank": 0.0,
+          "guess": 99.99797,
+          "edits": 0.0
+        },
+        "history": {
+          "steps": 98304,
+          "goal": 52.97953,
+          "other": 23.53821,
+          "match": 47.38668,
+          "foil": 20.32979,
+          "blank": 0.0,
+          "guess": 100.0,
+          "edits": 0.0
+        },
+        "fast": {
+          "steps": 98304,
+          "goal": 34.99349,
+          "other": 32.78097,
+          "match": 17.24447,
+          "foil": 15.60974,
+          "blank": 0.0,
+          "guess": 99.99898,
+          "edits": 0.0
+        }
+      }
+    },
+    "rate20": {
+      "1-64": {
+        "residual": {
+          "steps": 2048,
+          "goal": 73.38867,
+          "other": 13.47656,
+          "match": 99.12109,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.00195,
+          "edits": 20.6543
+        },
+        "observed": {
+          "steps": 2048,
+          "goal": 72.41211,
+          "other": 14.20898,
+          "match": 96.875,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 76.95312,
+          "edits": 20.6543
+        },
+        "history": {
+          "steps": 2048,
+          "goal": 72.46094,
+          "other": 14.16016,
+          "match": 96.72852,
+          "foil": 3.27148,
+          "blank": 0.0,
+          "guess": 76.95312,
+          "edits": 20.6543
+        },
+        "fast": {
+          "steps": 2048,
+          "goal": 58.39844,
+          "other": 21.28906,
+          "match": 70.70312,
+          "foil": 10.9375,
+          "blank": 0.0,
+          "guess": 76.9043,
+          "edits": 20.6543
+        }
+      },
+      "65-256": {
+        "residual": {
+          "steps": 6144,
+          "goal": 73.07943,
+          "other": 13.28125,
+          "match": 99.98372,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.29492,
+          "edits": 20.57292
+        },
+        "observed": {
+          "steps": 6144,
+          "goal": 71.84245,
+          "other": 13.85091,
+          "match": 96.875,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 77.36003,
+          "edits": 20.57292
+        },
+        "history": {
+          "steps": 6144,
+          "goal": 71.84245,
+          "other": 13.85091,
+          "match": 96.875,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 77.36003,
+          "edits": 20.57292
+        },
+        "fast": {
+          "steps": 6144,
+          "goal": 63.41146,
+          "other": 17.83854,
+          "match": 81.21745,
+          "foil": 6.38021,
+          "blank": 0.0,
+          "guess": 77.27865,
+          "edits": 20.57292
+        }
+      },
+      "257-512": {
+        "residual": {
+          "steps": 8192,
+          "goal": 74.1333,
+          "other": 12.96387,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 78.18604,
+          "edits": 19.72656
+        },
+        "observed": {
+          "steps": 8192,
+          "goal": 72.69287,
+          "other": 13.74512,
+          "match": 96.875,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 78.18604,
+          "edits": 19.72656
+        },
+        "history": {
+          "steps": 8192,
+          "goal": 72.69287,
+          "other": 13.74512,
+          "match": 96.875,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 78.18604,
+          "edits": 19.72656
+        },
+        "fast": {
+          "steps": 8192,
+          "goal": 64.39209,
+          "other": 17.50488,
+          "match": 81.87256,
+          "foil": 5.41992,
+          "blank": 0.0,
+          "guess": 78.39355,
+          "edits": 19.72656
+        }
+      },
+      "513-1024": {
+        "residual": {
+          "steps": 16384,
+          "goal": 73.29102,
+          "other": 13.35449,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 78.00903,
+          "edits": 19.95239
+        },
+        "observed": {
+          "steps": 16384,
+          "goal": 72.13135,
+          "other": 13.91602,
+          "match": 96.875,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 78.07617,
+          "edits": 19.95239
+        },
+        "history": {
+          "steps": 16384,
+          "goal": 72.13135,
+          "other": 13.91602,
+          "match": 96.875,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 78.07617,
+          "edits": 19.95239
+        },
+        "fast": {
+          "steps": 16384,
+          "goal": 63.03101,
+          "other": 18.25562,
+          "match": 78.68042,
+          "foil": 6.02417,
+          "blank": 0.0,
+          "guess": 78.11279,
+          "edits": 19.95239
+        }
+      },
+      "1025-1088": {
+        "residual": {
+          "steps": 2048,
+          "goal": 11.71875,
+          "other": 73.38867,
+          "match": 98.63281,
+          "foil": 0.19531,
+          "blank": 0.0,
+          "guess": 78.85742,
+          "edits": 19.67773
+        },
+        "observed": {
+          "steps": 2048,
+          "goal": 12.40234,
+          "other": 72.26562,
+          "match": 96.14258,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 79.00391,
+          "edits": 19.67773
+        },
+        "history": {
+          "steps": 2048,
+          "goal": 12.35352,
+          "other": 72.07031,
+          "match": 96.67969,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 78.90625,
+          "edits": 19.67773
+        },
+        "fast": {
+          "steps": 2048,
+          "goal": 27.00195,
+          "other": 41.40625,
+          "match": 37.01172,
+          "foil": 13.86719,
+          "blank": 0.0,
+          "guess": 78.02734,
+          "edits": 19.67773
+        }
+      },
+      "1089-1280": {
+        "residual": {
+          "steps": 6144,
+          "goal": 18.6849,
+          "other": 40.03906,
+          "match": 72.00521,
+          "foil": 8.04036,
+          "blank": 0.0,
+          "guess": 78.04362,
+          "edits": 19.79167
+        },
+        "observed": {
+          "steps": 6144,
+          "goal": 24.98372,
+          "other": 36.16536,
+          "match": 59.58659,
+          "foil": 9.94466,
+          "blank": 0.0,
+          "guess": 78.38542,
+          "edits": 19.79167
+        },
+        "history": {
+          "steps": 6144,
+          "goal": 23.71419,
+          "other": 34.76562,
+          "match": 64.53451,
+          "foil": 9.32617,
+          "blank": 0.0,
+          "guess": 78.20638,
+          "edits": 19.79167
+        },
+        "fast": {
+          "steps": 6144,
+          "goal": 52.03451,
+          "other": 24.03971,
+          "match": 55.72917,
+          "foil": 9.3099,
+          "blank": 0.0,
+          "guess": 78.20638,
+          "edits": 19.79167
+        }
+      },
+      "1281-1536": {
+        "residual": {
+          "steps": 8192,
+          "goal": 48.73047,
+          "other": 14.69727,
+          "match": 97.37549,
+          "foil": 0.63477,
+          "blank": 0.0,
+          "guess": 78.50342,
+          "edits": 19.89746
+        },
+        "observed": {
+          "steps": 8192,
+          "goal": 50.07324,
+          "other": 15.38086,
+          "match": 91.33301,
+          "foil": 3.73535,
+          "blank": 0.0,
+          "guess": 78.17383,
+          "edits": 19.89746
+        },
+        "history": {
+          "steps": 8192,
+          "goal": 49.4751,
+          "other": 14.5752,
+          "match": 92.90771,
+          "foil": 4.6875,
+          "blank": 0.0,
+          "guess": 78.125,
+          "edits": 19.89746
+        },
+        "fast": {
+          "steps": 8192,
+          "goal": 65.52734,
+          "other": 17.29736,
+          "match": 84.19189,
+          "foil": 3.80859,
+          "blank": 0.0,
+          "guess": 78.36914,
+          "edits": 19.89746
+        }
+      },
+      "1537-2048": {
+        "residual": {
+          "steps": 16384,
+          "goal": 67.84668,
+          "other": 13.51929,
+          "match": 99.94507,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.75269,
+          "edits": 20.16602
+        },
+        "observed": {
+          "steps": 16384,
+          "goal": 70.49561,
+          "other": 14.15405,
+          "match": 96.60034,
+          "foil": 3.25317,
+          "blank": 0.0,
+          "guess": 77.92358,
+          "edits": 20.16602
+        },
+        "history": {
+          "steps": 16384,
+          "goal": 71.61255,
+          "other": 14.19678,
+          "match": 96.78955,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 77.80151,
+          "edits": 20.16602
+        },
+        "fast": {
+          "steps": 16384,
+          "goal": 64.08081,
+          "other": 18.47534,
+          "match": 79.56543,
+          "foil": 5.71289,
+          "blank": 0.0,
+          "guess": 77.80151,
+          "edits": 20.16602
+        }
+      },
+      "2049-2112": {
+        "residual": {
+          "steps": 2048,
+          "goal": 12.8418,
+          "other": 71.875,
+          "match": 98.38867,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 78.51562,
+          "edits": 19.48242
+        },
+        "observed": {
+          "steps": 2048,
+          "goal": 13.57422,
+          "other": 71.72852,
+          "match": 96.875,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 78.66211,
+          "edits": 19.48242
+        },
+        "history": {
+          "steps": 2048,
+          "goal": 13.52539,
+          "other": 71.63086,
+          "match": 96.63086,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 78.56445,
+          "edits": 19.48242
+        },
+        "fast": {
+          "steps": 2048,
+          "goal": 26.75781,
+          "other": 43.11523,
+          "match": 38.91602,
+          "foil": 10.9375,
+          "blank": 0.0,
+          "guess": 78.27148,
+          "edits": 19.48242
+        }
+      },
+      "2113-2304": {
+        "residual": {
+          "steps": 6144,
+          "goal": 21.24023,
+          "other": 38.54167,
+          "match": 61.39323,
+          "foil": 14.24154,
+          "blank": 0.0,
+          "guess": 79.2806,
+          "edits": 18.94531
+        },
+        "observed": {
+          "steps": 6144,
+          "goal": 21.32161,
+          "other": 35.23763,
+          "match": 63.15104,
+          "foil": 9.94466,
+          "blank": 0.0,
+          "guess": 79.19922,
+          "edits": 18.94531
+        },
+        "history": {
+          "steps": 6144,
+          "goal": 21.1263,
+          "other": 32.8776,
+          "match": 69.10807,
+          "foil": 8.18685,
+          "blank": 0.0,
+          "guess": 79.11784,
+          "edits": 18.94531
+        },
+        "fast": {
+          "steps": 6144,
+          "goal": 50.56966,
+          "other": 22.81901,
+          "match": 60.56315,
+          "foil": 10.1237,
+          "blank": 0.0,
+          "guess": 79.2806,
+          "edits": 18.94531
+        }
+      },
+      "2305-2560": {
+        "residual": {
+          "steps": 8192,
+          "goal": 47.60742,
+          "other": 15.95459,
+          "match": 92.73682,
+          "foil": 5.18799,
+          "blank": 0.0,
+          "guess": 77.81982,
+          "edits": 20.00732
+        },
+        "observed": {
+          "steps": 8192,
+          "goal": 47.83936,
+          "other": 15.86914,
+          "match": 89.17236,
+          "foil": 4.37012,
+          "blank": 0.0,
+          "guess": 77.99072,
+          "edits": 20.00732
+        },
+        "history": {
+          "steps": 8192,
+          "goal": 46.85059,
+          "other": 15.44189,
+          "match": 88.40332,
+          "foil": 3.66211,
+          "blank": 0.0,
+          "guess": 77.86865,
+          "edits": 20.00732
+        },
+        "fast": {
+          "steps": 8192,
+          "goal": 61.86523,
+          "other": 18.50586,
+          "match": 75.72021,
+          "foil": 7.25098,
+          "blank": 0.0,
+          "guess": 78.06396,
+          "edits": 20.00732
+        }
+      },
+      "2561-3072": {
+        "residual": {
+          "steps": 16384,
+          "goal": 66.20483,
+          "other": 13.87329,
+          "match": 100.0,
+          "foil": 0.0,
+          "blank": 0.0,
+          "guess": 77.76489,
+          "edits": 20.1416
+        },
+        "observed": {
+          "steps": 16384,
+          "goal": 68.81104,
+          "other": 14.70947,
+          "match": 96.19141,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 77.7832,
+          "edits": 20.1416
+        },
+        "history": {
+          "steps": 16384,
+          "goal": 69.98901,
+          "other": 14.48364,
+          "match": 96.64917,
+          "foil": 3.125,
+          "blank": 0.0,
+          "guess": 77.66113,
+          "edits": 20.1416
+        },
+        "fast": {
+          "steps": 16384,
+          "goal": 62.73804,
+          "other": 19.56177,
+          "match": 81.37207,
+          "foil": 5.62744,
+          "blank": 0.0,
+          "guess": 77.64893,
+          "edits": 20.1416
+        }
+      },
+      "1-3072": {
+        "residual": {
+          "steps": 98304,
+          "goal": 57.86641,
+          "other": 19.47428,
+          "match": 94.92289,
+          "foil": 1.88192,
+          "blank": 0.0,
+          "guess": 78.01005,
+          "edits": 19.96562
+        },
+        "observed": {
+          "steps": 98304,
+          "goal": 58.89079,
+          "other": 19.50378,
+          "match": 91.15804,
+          "foil": 4.15344,
+          "blank": 0.0,
+          "guess": 78.06498,
+          "edits": 19.96562
+        },
+        "history": {
+          "steps": 98304,
+          "goal": 59.04846,
+          "other": 19.12842,
+          "match": 92.01762,
+          "foil": 4.00696,
+          "blank": 0.0,
+          "guess": 77.98971,
+          "edits": 19.96562
+        },
+        "fast": {
+          "steps": 98304,
+          "goal": 60.3363,
+          "other": 20.07243,
+          "match": 75.48421,
+          "foil": 6.62537,
+          "blank": 0.0,
+          "guess": 78.02734,
+          "edits": 19.96562
+        }
+      }
+    }
+  },
+  "split": {
+    "stable": {
+      "1-64": {
+        "observed": {
+          "steps": 2048,
+          "goal": 63.37891,
+          "other": 18.01758,
+          "match": 53.32031,
+          "foil": 36.81641,
+          "blank": 0.0,
+          "guess": 97.99805,
+          "edits": 1.95312
+        },
+        "split": {
+          "steps": 2048,
+          "goal": 64.16016,
+          "other": 18.11523,
+          "match": 54.39453,
+          "foil": 36.08398,
+          "blank": 0.0,
+          "guess": 97.99805,
+          "edits": 1.95312
+        },
+        "locked": {
+          "steps": 2048,
+          "goal": 57.56836,
+          "other": 22.31445,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 98.04688,
+          "edits": 1.95312
+        }
+      },
+      "65-256": {
+        "observed": {
+          "steps": 6144,
+          "goal": 69.5638,
+          "other": 15.2832,
+          "match": 67.77344,
+          "foil": 28.41797,
+          "blank": 0.0,
+          "guess": 97.94922,
+          "edits": 2.00195
+        },
+        "split": {
+          "steps": 6144,
+          "goal": 60.85612,
+          "other": 17.54557,
+          "match": 66.53646,
+          "foil": 29.31315,
+          "blank": 0.0,
+          "guess": 97.98177,
+          "edits": 2.00195
+        },
+        "locked": {
+          "steps": 6144,
+          "goal": 50.91146,
+          "other": 23.29102,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.98177,
+          "edits": 2.00195
+        }
+      },
+      "257-512": {
+        "observed": {
+          "steps": 8192,
+          "goal": 74.37744,
+          "other": 13.37891,
+          "match": 75.354,
+          "foil": 21.93604,
+          "blank": 0.0,
+          "guess": 97.9126,
+          "edits": 2.02637
+        },
+        "split": {
+          "steps": 8192,
+          "goal": 62.06055,
+          "other": 20.30029,
+          "match": 69.23828,
+          "foil": 23.92578,
+          "blank": 0.0,
+          "guess": 97.94922,
+          "edits": 2.02637
+        },
+        "locked": {
+          "steps": 8192,
+          "goal": 46.21582,
+          "other": 28.13721,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.9248,
+          "edits": 2.02637
+        }
+      },
+      "513-1024": {
+        "observed": {
+          "steps": 16384,
+          "goal": 77.58179,
+          "other": 10.99854,
+          "match": 82.10449,
+          "foil": 15.60059,
+          "blank": 0.0,
+          "guess": 98.10791,
+          "edits": 1.86768
+        },
+        "split": {
+          "steps": 16384,
+          "goal": 62.1521,
+          "other": 17.65137,
+          "match": 76.13525,
+          "foil": 16.87012,
+          "blank": 0.0,
+          "guess": 98.07739,
+          "edits": 1.86768
+        },
+        "locked": {
+          "steps": 16384,
+          "goal": 48.63892,
+          "other": 23.67554,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 98.10791,
+          "edits": 1.86768
+        }
+      },
+      "1025-1088": {
+        "observed": {
+          "steps": 2048,
+          "goal": 15.2832,
+          "other": 69.18945,
+          "match": 69.67773,
+          "foil": 20.99609,
+          "blank": 0.0,
+          "guess": 97.65625,
+          "edits": 2.24609
+        },
+        "split": {
+          "steps": 2048,
+          "goal": 34.32617,
+          "other": 35.40039,
+          "match": 58.69141,
+          "foil": 32.4707,
+          "blank": 0.0,
+          "guess": 97.75391,
+          "edits": 2.24609
+        },
+        "locked": {
+          "steps": 2048,
+          "goal": 41.45508,
+          "other": 33.69141,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.75391,
+          "edits": 2.24609
+        }
+      },
+      "1089-1280": {
+        "observed": {
+          "steps": 6144,
+          "goal": 28.77604,
+          "other": 35.72591,
+          "match": 17.70833,
+          "foil": 54.49219,
+          "blank": 0.0,
+          "guess": 97.75391,
+          "edits": 2.18099
+        },
+        "split": {
+          "steps": 6144,
+          "goal": 40.26693,
+          "other": 29.02018,
+          "match": 22.37956,
+          "foil": 44.4987,
+          "blank": 0.0,
+          "guess": 97.77018,
+          "edits": 2.18099
+        },
+        "locked": {
+          "steps": 6144,
+          "goal": 47.16797,
+          "other": 28.8737,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.78646,
+          "edits": 2.18099
+        }
+      },
+      "1281-1536": {
+        "observed": {
+          "steps": 8192,
+          "goal": 48.03467,
+          "other": 26.41602,
+          "match": 34.15527,
+          "foil": 47.18018,
+          "blank": 0.0,
+          "guess": 98.16895,
+          "edits": 1.79443
+        },
+        "split": {
+          "steps": 8192,
+          "goal": 48.99902,
+          "other": 24.36523,
+          "match": 41.30859,
+          "foil": 45.34912,
+          "blank": 0.0,
+          "guess": 98.19336,
+          "edits": 1.79443
+        },
+        "locked": {
+          "steps": 8192,
+          "goal": 47.52197,
+          "other": 25.45166,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 98.14453,
+          "edits": 1.79443
+        }
+      },
+      "1537-2048": {
+        "observed": {
+          "steps": 16384,
+          "goal": 73.39478,
+          "other": 13.35449,
+          "match": 74.98169,
+          "foil": 19.37866,
+          "blank": 0.0,
+          "guess": 97.9187,
+          "edits": 2.05688
+        },
+        "split": {
+          "steps": 16384,
+          "goal": 64.45923,
+          "other": 17.72461,
+          "match": 74.53003,
+          "foil": 21.47217,
+          "blank": 0.0,
+          "guess": 97.93091,
+          "edits": 2.05688
+        },
+        "locked": {
+          "steps": 16384,
+          "goal": 49.20654,
+          "other": 25.94604,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.89429,
+          "edits": 2.05688
+        }
+      },
+      "2049-2112": {
+        "observed": {
+          "steps": 2048,
+          "goal": 15.625,
+          "other": 68.89648,
+          "match": 68.26172,
+          "foil": 21.72852,
+          "blank": 0.0,
+          "guess": 98.19336,
+          "edits": 1.80664
+        },
+        "split": {
+          "steps": 2048,
+          "goal": 44.9707,
+          "other": 32.61719,
+          "match": 69.9707,
+          "foil": 22.46094,
+          "blank": 0.0,
+          "guess": 98.14453,
+          "edits": 1.80664
+        },
+        "locked": {
+          "steps": 2048,
+          "goal": 40.625,
+          "other": 36.62109,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 98.14453,
+          "edits": 1.80664
+        }
+      },
+      "2113-2304": {
+        "observed": {
+          "steps": 6144,
+          "goal": 33.82161,
+          "other": 34.08203,
+          "match": 14.16016,
+          "foil": 52.03451,
+          "blank": 0.0,
+          "guess": 97.91667,
+          "edits": 2.03451
+        },
+        "split": {
+          "steps": 6144,
+          "goal": 39.8112,
+          "other": 28.75977,
+          "match": 22.13542,
+          "foil": 46.19141,
+          "blank": 0.0,
+          "guess": 97.90039,
+          "edits": 2.03451
+        },
+        "locked": {
+          "steps": 6144,
+          "goal": 48.71419,
+          "other": 26.23698,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.93294,
+          "edits": 2.03451
+        }
+      },
+      "2305-2560": {
+        "observed": {
+          "steps": 8192,
+          "goal": 43.31055,
+          "other": 26.55029,
+          "match": 28.62549,
+          "foil": 47.63184,
+          "blank": 0.0,
+          "guess": 97.69287,
+          "edits": 2.24609
+        },
+        "split": {
+          "steps": 8192,
+          "goal": 46.05713,
+          "other": 26.42822,
+          "match": 31.65283,
+          "foil": 46.45996,
+          "blank": 0.0,
+          "guess": 97.71729,
+          "edits": 2.24609
+        },
+        "locked": {
+          "steps": 8192,
+          "goal": 45.21484,
+          "other": 28.03955,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.7417,
+          "edits": 2.24609
+        }
+      },
+      "2561-3072": {
+        "observed": {
+          "steps": 16384,
+          "goal": 62.45117,
+          "other": 17.59033,
+          "match": 58.58765,
+          "foil": 34.04541,
+          "blank": 0.0,
+          "guess": 98.04688,
+          "edits": 1.9104
+        },
+        "split": {
+          "steps": 16384,
+          "goal": 59.49097,
+          "other": 21.20361,
+          "match": 63.73901,
+          "foil": 30.87158,
+          "blank": 0.0,
+          "guess": 98.04688,
+          "edits": 1.9104
+        },
+        "locked": {
+          "steps": 16384,
+          "goal": 47.87598,
+          "other": 26.14136,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 98.07739,
+          "edits": 1.9104
+        }
+      },
+      "1-3072": {
+        "observed": {
+          "steps": 98304,
+          "goal": 59.60592,
+          "other": 21.08968,
+          "match": 57.66907,
+          "foil": 31.32426,
+          "blank": 0.0,
+          "guess": 97.96651,
+          "edits": 1.99178
+        },
+        "split": {
+          "steps": 98304,
+          "goal": 55.90719,
+          "other": 21.85669,
+          "match": 58.33842,
+          "foil": 30.57658,
+          "blank": 0.0,
+          "guess": 97.97363,
+          "edits": 1.99178
+        },
+        "locked": {
+          "steps": 98304,
+          "goal": 47.95024,
+          "other": 26.25936,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.9777,
+          "edits": 1.99178
+        }
+      }
+    },
+    "moved": {
+      "1-64": {
+        "observed": {
+          "steps": 2048,
+          "goal": 63.37891,
+          "other": 18.01758,
+          "match": 53.32031,
+          "foil": 36.81641,
+          "blank": 0.0,
+          "guess": 97.99805,
+          "edits": 1.95312
+        },
+        "split": {
+          "steps": 2048,
+          "goal": 64.16016,
+          "other": 18.11523,
+          "match": 54.39453,
+          "foil": 36.08398,
+          "blank": 0.0,
+          "guess": 97.99805,
+          "edits": 1.95312
+        },
+        "locked": {
+          "steps": 2048,
+          "goal": 57.56836,
+          "other": 22.31445,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 98.04688,
+          "edits": 1.95312
+        }
+      },
+      "65-256": {
+        "observed": {
+          "steps": 6144,
+          "goal": 69.5638,
+          "other": 15.2832,
+          "match": 67.77344,
+          "foil": 28.41797,
+          "blank": 0.0,
+          "guess": 97.94922,
+          "edits": 2.00195
+        },
+        "split": {
+          "steps": 6144,
+          "goal": 60.85612,
+          "other": 17.54557,
+          "match": 66.53646,
+          "foil": 29.31315,
+          "blank": 0.0,
+          "guess": 97.98177,
+          "edits": 2.00195
+        },
+        "locked": {
+          "steps": 6144,
+          "goal": 50.91146,
+          "other": 23.29102,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.98177,
+          "edits": 2.00195
+        }
+      },
+      "257-512": {
+        "observed": {
+          "steps": 8192,
+          "goal": 74.37744,
+          "other": 13.37891,
+          "match": 75.354,
+          "foil": 21.93604,
+          "blank": 0.0,
+          "guess": 97.9126,
+          "edits": 2.02637
+        },
+        "split": {
+          "steps": 8192,
+          "goal": 62.06055,
+          "other": 20.30029,
+          "match": 69.23828,
+          "foil": 23.92578,
+          "blank": 0.0,
+          "guess": 97.94922,
+          "edits": 2.02637
+        },
+        "locked": {
+          "steps": 8192,
+          "goal": 46.21582,
+          "other": 28.13721,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.9248,
+          "edits": 2.02637
+        }
+      },
+      "513-1024": {
+        "observed": {
+          "steps": 16384,
+          "goal": 77.58179,
+          "other": 10.99854,
+          "match": 82.10449,
+          "foil": 15.60059,
+          "blank": 0.0,
+          "guess": 98.10791,
+          "edits": 1.86768
+        },
+        "split": {
+          "steps": 16384,
+          "goal": 62.1521,
+          "other": 17.65137,
+          "match": 76.13525,
+          "foil": 16.87012,
+          "blank": 0.0,
+          "guess": 98.07739,
+          "edits": 1.86768
+        },
+        "locked": {
+          "steps": 16384,
+          "goal": 48.63892,
+          "other": 23.67554,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 98.10791,
+          "edits": 1.86768
+        }
+      },
+      "1025-1088": {
+        "observed": {
+          "steps": 2048,
+          "goal": 11.32812,
+          "other": 76.31836,
+          "match": 0.04883,
+          "foil": 16.65039,
+          "blank": 0.0,
+          "guess": 97.70508,
+          "edits": 2.24609
+        },
+        "split": {
+          "steps": 2048,
+          "goal": 24.21875,
+          "other": 45.60547,
+          "match": 0.09766,
+          "foil": 30.12695,
+          "blank": 0.0,
+          "guess": 97.75391,
+          "edits": 2.24609
+        },
+        "locked": {
+          "steps": 2048,
+          "goal": 26.70898,
+          "other": 41.06445,
+          "match": 0.0,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.75391,
+          "edits": 2.24609
+        }
+      },
+      "1089-1280": {
+        "observed": {
+          "steps": 6144,
+          "goal": 27.24609,
+          "other": 46.76107,
+          "match": 10.02604,
+          "foil": 42.83854,
+          "blank": 0.0,
+          "guess": 97.75391,
+          "edits": 2.18099
+        },
+        "split": {
+          "steps": 6144,
+          "goal": 35.54688,
+          "other": 32.7474,
+          "match": 8.83789,
+          "foil": 48.92578,
+          "blank": 0.0,
+          "guess": 97.77018,
+          "edits": 2.18099
+        },
+        "locked": {
+          "steps": 6144,
+          "goal": 32.16146,
+          "other": 31.44531,
+          "match": 0.0,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.78646,
+          "edits": 2.18099
+        }
+      },
+      "1281-1536": {
+        "observed": {
+          "steps": 8192,
+          "goal": 47.76611,
+          "other": 30.10254,
+          "match": 43.09082,
+          "foil": 41.65039,
+          "blank": 0.0,
+          "guess": 98.14453,
+          "edits": 1.79443
+        },
+        "split": {
+          "steps": 8192,
+          "goal": 55.33447,
+          "other": 21.93604,
+          "match": 49.84131,
+          "foil": 37.92725,
+          "blank": 0.0,
+          "guess": 98.20557,
+          "edits": 1.79443
+        },
+        "locked": {
+          "steps": 8192,
+          "goal": 33.77686,
+          "other": 31.9458,
+          "match": 0.0,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 98.15674,
+          "edits": 1.79443
+        }
+      },
+      "1537-2048": {
+        "observed": {
+          "steps": 16384,
+          "goal": 67.07153,
+          "other": 18.21289,
+          "match": 71.94824,
+          "foil": 22.69897,
+          "blank": 0.0,
+          "guess": 97.93091,
+          "edits": 2.05688
+        },
+        "split": {
+          "steps": 16384,
+          "goal": 62.97607,
+          "other": 18.43872,
+          "match": 73.65112,
+          "foil": 22.86987,
+          "blank": 0.0,
+          "guess": 97.9248,
+          "edits": 2.05688
+        },
+        "locked": {
+          "steps": 16384,
+          "goal": 34.729,
+          "other": 31.89087,
+          "match": 0.0,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.90039,
+          "edits": 2.05688
+        }
+      },
+      "2049-2112": {
+        "observed": {
+          "steps": 2048,
+          "goal": 10.5957,
+          "other": 78.36914,
+          "match": 1.2207,
+          "foil": 13.42773,
+          "blank": 0.0,
+          "guess": 98.19336,
+          "edits": 1.80664
+        },
+        "split": {
+          "steps": 2048,
+          "goal": 26.36719,
+          "other": 50.73242,
+          "match": 2.05078,
+          "foil": 21.875,
+          "blank": 0.0,
+          "guess": 98.14453,
+          "edits": 1.80664
+        },
+        "locked": {
+          "steps": 2048,
+          "goal": 41.30859,
+          "other": 29.00391,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 98.14453,
+          "edits": 1.80664
+        }
+      },
+      "2113-2304": {
+        "observed": {
+          "steps": 6144,
+          "goal": 28.17383,
+          "other": 44.33594,
+          "match": 15.9668,
+          "foil": 45.27995,
+          "blank": 0.0,
+          "guess": 97.93294,
+          "edits": 2.03451
+        },
+        "split": {
+          "steps": 6144,
+          "goal": 39.37174,
+          "other": 32.66602,
+          "match": 17.15495,
+          "foil": 42.9362,
+          "blank": 0.0,
+          "guess": 97.94922,
+          "edits": 2.03451
+        },
+        "locked": {
+          "steps": 6144,
+          "goal": 46.30534,
+          "other": 25.16276,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.90039,
+          "edits": 2.03451
+        }
+      },
+      "2305-2560": {
+        "observed": {
+          "steps": 8192,
+          "goal": 50.75684,
+          "other": 26.70898,
+          "match": 40.979,
+          "foil": 41.88232,
+          "blank": 0.0,
+          "guess": 97.71729,
+          "edits": 2.24609
+        },
+        "split": {
+          "steps": 8192,
+          "goal": 54.71191,
+          "other": 23.97461,
+          "match": 52.85645,
+          "foil": 32.9834,
+          "blank": 0.0,
+          "guess": 97.70508,
+          "edits": 2.24609
+        },
+        "locked": {
+          "steps": 8192,
+          "goal": 45.56885,
+          "other": 27.58789,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.71729,
+          "edits": 2.24609
+        }
+      },
+      "2561-3072": {
+        "observed": {
+          "steps": 16384,
+          "goal": 70.62988,
+          "other": 14.67285,
+          "match": 69.23828,
+          "foil": 25.50659,
+          "blank": 0.0,
+          "guess": 98.04688,
+          "edits": 1.9104
+        },
+        "split": {
+          "steps": 16384,
+          "goal": 59.64355,
+          "other": 21.15479,
+          "match": 64.70947,
+          "foil": 28.80859,
+          "blank": 0.0,
+          "guess": 98.05298,
+          "edits": 1.9104
+        },
+        "locked": {
+          "steps": 16384,
+          "goal": 47.13745,
+          "other": 25.39673,
+          "match": 46.875,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 98.07129,
+          "edits": 1.9104
+        }
+      },
+      "1-3072": {
+        "observed": {
+          "steps": 98304,
+          "goal": 59.87752,
+          "other": 23.41003,
+          "match": 57.49817,
+          "foil": 28.10059,
+          "blank": 0.0,
+          "guess": 97.97058,
+          "edits": 1.99178
+        },
+        "split": {
+          "steps": 98304,
+          "goal": 56.014,
+          "other": 22.62777,
+          "match": 57.03837,
+          "foil": 28.73637,
+          "blank": 0.0,
+          "guess": 97.97668,
+          "edits": 1.99178
+        },
+        "locked": {
+          "steps": 98304,
+          "goal": 42.91687,
+          "other": 27.7181,
+          "match": 31.25,
+          "foil": 46.875,
+          "blank": 0.0,
+          "guess": 97.97465,
+          "edits": 1.99178
+        }
+      }
+    }
+  },
+  "probe": {
+    "stable": {
+      "1-3072": {
+        "observed": {
+          "paired1": 98272,
+          "changed1": 2359,
+          "selected1": 5401,
+          "paired64": 96256,
+          "changed64": 15464,
+          "one_step": 2.40048,
+          "many_steps": 16.06549
+        },
+        "split": {
+          "paired1": 98272,
+          "changed1": 5112,
+          "selected1": 7840,
+          "paired64": 96256,
+          "changed64": 34607,
+          "one_step": 5.20189,
+          "many_steps": 35.95308
+        },
+        "locked": {
+          "paired1": 98272,
+          "changed1": 5055,
+          "selected1": 5184,
+          "paired64": 96256,
+          "changed64": 39558,
+          "one_step": 5.14389,
+          "many_steps": 41.09666
+        }
+      },
+      "1025-1088": {
+        "observed": {
+          "paired1": 2048,
+          "changed1": 47,
+          "selected1": 115,
+          "paired64": 2048,
+          "changed64": 276,
+          "one_step": 2.29492,
+          "many_steps": 13.47656
+        },
+        "split": {
+          "paired1": 2048,
+          "changed1": 159,
+          "selected1": 228,
+          "paired64": 2048,
+          "changed64": 1027,
+          "one_step": 7.76367,
+          "many_steps": 50.14648
+        },
+        "locked": {
+          "paired1": 2048,
+          "changed1": 129,
+          "selected1": 139,
+          "paired64": 2048,
+          "changed64": 1073,
+          "one_step": 6.29883,
+          "many_steps": 52.39258
+        }
+      },
+      "2049-2112": {
+        "observed": {
+          "paired1": 2048,
+          "changed1": 51,
+          "selected1": 114,
+          "paired64": 2048,
+          "changed64": 284,
+          "one_step": 2.49023,
+          "many_steps": 13.86719
+        },
+        "split": {
+          "paired1": 2048,
+          "changed1": 150,
+          "selected1": 185,
+          "paired64": 2048,
+          "changed64": 1203,
+          "one_step": 7.32422,
+          "many_steps": 58.74023
+        },
+        "locked": {
+          "paired1": 2048,
+          "changed1": 158,
+          "selected1": 163,
+          "paired64": 2048,
+          "changed64": 1083,
+          "one_step": 7.71484,
+          "many_steps": 52.88086
+        }
+      },
+      "2561-3072": {
+        "observed": {
+          "paired1": 16384,
+          "changed1": 236,
+          "selected1": 696,
+          "paired64": 16384,
+          "changed64": 1969,
+          "one_step": 1.44043,
+          "many_steps": 12.01782
+        },
+        "split": {
+          "paired1": 16384,
+          "changed1": 729,
+          "selected1": 1126,
+          "paired64": 16384,
+          "changed64": 5292,
+          "one_step": 4.44946,
+          "many_steps": 32.2998
+        },
+        "locked": {
+          "paired1": 16384,
+          "changed1": 903,
+          "selected1": 922,
+          "paired64": 16384,
+          "changed64": 6892,
+          "one_step": 5.51147,
+          "many_steps": 42.06543
+        }
+      }
+    },
+    "moved": {
+      "1-3072": {
+        "observed": {
+          "paired1": 98272,
+          "changed1": 2180,
+          "selected1": 5067,
+          "paired64": 96256,
+          "changed64": 13744,
+          "one_step": 2.21833,
+          "many_steps": 14.27859
+        },
+        "split": {
+          "paired1": 98272,
+          "changed1": 5178,
+          "selected1": 7926,
+          "paired64": 96256,
+          "changed64": 33417,
+          "one_step": 5.26905,
+          "many_steps": 34.7168
+        },
+        "locked": {
+          "paired1": 98272,
+          "changed1": 6193,
+          "selected1": 6370,
+          "paired64": 96256,
+          "changed64": 42274,
+          "one_step": 6.3019,
+          "many_steps": 43.9183
+        }
+      },
+      "1025-1088": {
+        "observed": {
+          "paired1": 2048,
+          "changed1": 33,
+          "selected1": 86,
+          "paired64": 2048,
+          "changed64": 112,
+          "one_step": 1.61133,
+          "many_steps": 5.46875
+        },
+        "split": {
+          "paired1": 2048,
+          "changed1": 162,
+          "selected1": 225,
+          "paired64": 2048,
+          "changed64": 800,
+          "one_step": 7.91016,
+          "many_steps": 39.0625
+        },
+        "locked": {
+          "paired1": 2048,
+          "changed1": 169,
+          "selected1": 178,
+          "paired64": 2048,
+          "changed64": 854,
+          "one_step": 8.25195,
+          "many_steps": 41.69922
+        }
+      },
+      "2049-2112": {
+        "observed": {
+          "paired1": 2048,
+          "changed1": 30,
+          "selected1": 78,
+          "paired64": 2048,
+          "changed64": 109,
+          "one_step": 1.46484,
+          "many_steps": 5.32227
+        },
+        "split": {
+          "paired1": 2048,
+          "changed1": 155,
+          "selected1": 209,
+          "paired64": 2048,
+          "changed64": 719,
+          "one_step": 7.56836,
+          "many_steps": 35.10742
+        },
+        "locked": {
+          "paired1": 2048,
+          "changed1": 169,
+          "selected1": 173,
+          "paired64": 2048,
+          "changed64": 986,
+          "one_step": 8.25195,
+          "many_steps": 48.14453
+        }
+      },
+      "2561-3072": {
+        "observed": {
+          "paired1": 16384,
+          "changed1": 169,
+          "selected1": 609,
+          "paired64": 16384,
+          "changed64": 1285,
+          "one_step": 1.03149,
+          "many_steps": 7.84302
+        },
+        "split": {
+          "paired1": 16384,
+          "changed1": 661,
+          "selected1": 1058,
+          "paired64": 16384,
+          "changed64": 5199,
+          "one_step": 4.03442,
+          "many_steps": 31.73218
+        },
+        "locked": {
+          "paired1": 16384,
+          "changed1": 909,
+          "selected1": 930,
+          "paired64": 16384,
+          "changed64": 6746,
+          "one_step": 5.5481,
+          "many_steps": 41.17432
+        }
+      }
+    }
+  },
+  "sign": {
+    "steady": {
+      "1-64": {
+        "observed": {
+          "steps": 2048,
+          "goal": 57.17773,
+          "other": 21.97266,
+          "match": 52.68555,
+          "foil": 37.20703,
+          "blank": 0.0,
+          "guess": 98.04688,
+          "edits": 1.95312,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 2048,
+          "goal": 54.49219,
+          "other": 23.33984,
+          "match": 53.80859,
+          "foil": 36.37695,
+          "blank": 0.0,
+          "guess": 98.04688,
+          "edits": 1.95312,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 2048,
+          "goal": 54.15039,
+          "other": 22.90039,
+          "match": 52.34375,
+          "foil": 36.71875,
+          "blank": 0.0,
+          "guess": 98.04688,
+          "edits": 1.95312,
+          "max_zero_signs": 0
+        }
+      },
+      "65-256": {
+        "observed": {
+          "steps": 6144,
+          "goal": 65.29948,
+          "other": 17.85482,
+          "match": 62.30469,
+          "foil": 29.80143,
+          "blank": 0.0,
+          "guess": 97.80273,
+          "edits": 2.11589,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 6144,
+          "goal": 59.83073,
+          "other": 19.30339,
+          "match": 61.06771,
+          "foil": 26.07422,
+          "blank": 0.0,
+          "guess": 97.83529,
+          "edits": 2.11589,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 6144,
+          "goal": 64.95768,
+          "other": 17.90365,
+          "match": 60.9375,
+          "foil": 29.98047,
+          "blank": 0.0,
+          "guess": 97.83529,
+          "edits": 2.11589,
+          "max_zero_signs": 0
+        }
+      },
+      "257-512": {
+        "observed": {
+          "steps": 8192,
+          "goal": 66.97998,
+          "other": 16.12549,
+          "match": 69.94629,
+          "foil": 27.19727,
+          "blank": 0.0,
+          "guess": 98.07129,
+          "edits": 1.9043,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 8192,
+          "goal": 59.729,
+          "other": 19.87305,
+          "match": 73.82812,
+          "foil": 19.76318,
+          "blank": 0.0,
+          "guess": 98.07129,
+          "edits": 1.9043,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 8192,
+          "goal": 68.83545,
+          "other": 15.31982,
+          "match": 71.1792,
+          "foil": 27.28271,
+          "blank": 0.0,
+          "guess": 98.07129,
+          "edits": 1.9043,
+          "max_zero_signs": 0
+        }
+      },
+      "513-1024": {
+        "observed": {
+          "steps": 16384,
+          "goal": 78.61328,
+          "other": 10.20508,
+          "match": 86.7981,
+          "foil": 9.17969,
+          "blank": 0.0,
+          "guess": 98.16284,
+          "edits": 1.82495,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 16384,
+          "goal": 61.9751,
+          "other": 18.52417,
+          "match": 80.85327,
+          "foil": 13.00659,
+          "blank": 0.0,
+          "guess": 98.15063,
+          "edits": 1.82495,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 16384,
+          "goal": 75.5127,
+          "other": 12.07275,
+          "match": 81.58569,
+          "foil": 13.45215,
+          "blank": 0.0,
+          "guess": 98.15674,
+          "edits": 1.82495,
+          "max_zero_signs": 0
+        }
+      },
+      "1025-1088": {
+        "observed": {
+          "steps": 2048,
+          "goal": 14.11133,
+          "other": 69.92188,
+          "match": 73.92578,
+          "foil": 18.11523,
+          "blank": 0.0,
+          "guess": 97.99805,
+          "edits": 2.00195,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 2048,
+          "goal": 43.50586,
+          "other": 30.9082,
+          "match": 62.35352,
+          "foil": 25.0,
+          "blank": 0.0,
+          "guess": 97.99805,
+          "edits": 2.00195,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 2048,
+          "goal": 53.56445,
+          "other": 29.78516,
+          "match": 66.8457,
+          "foil": 25.58594,
+          "blank": 0.0,
+          "guess": 97.94922,
+          "edits": 2.00195,
+          "max_zero_signs": 0
+        }
+      },
+      "1089-1280": {
+        "observed": {
+          "steps": 6144,
+          "goal": 30.0293,
+          "other": 35.54688,
+          "match": 23.19336,
+          "foil": 51.77409,
+          "blank": 0.0,
+          "guess": 97.83529,
+          "edits": 2.13216,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 6144,
+          "goal": 39.4043,
+          "other": 30.8431,
+          "match": 20.05208,
+          "foil": 52.81576,
+          "blank": 0.0,
+          "guess": 97.86784,
+          "edits": 2.13216,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 6144,
+          "goal": 42.77344,
+          "other": 28.95508,
+          "match": 29.67122,
+          "foil": 50.50456,
+          "blank": 0.0,
+          "guess": 97.83529,
+          "edits": 2.13216,
+          "max_zero_signs": 0
+        }
+      },
+      "1281-1536": {
+        "observed": {
+          "steps": 8192,
+          "goal": 38.22021,
+          "other": 28.84521,
+          "match": 30.74951,
+          "foil": 53.91846,
+          "blank": 0.0,
+          "guess": 98.10791,
+          "edits": 1.85547,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 8192,
+          "goal": 50.01221,
+          "other": 24.52393,
+          "match": 43.95752,
+          "foil": 35.88867,
+          "blank": 0.0,
+          "guess": 98.07129,
+          "edits": 1.85547,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 8192,
+          "goal": 49.20654,
+          "other": 26.29395,
+          "match": 38.75732,
+          "foil": 43.81104,
+          "blank": 0.0,
+          "guess": 98.0957,
+          "edits": 1.85547,
+          "max_zero_signs": 0
+        }
+      },
+      "1537-2048": {
+        "observed": {
+          "steps": 16384,
+          "goal": 63.48877,
+          "other": 17.37671,
+          "match": 67.19971,
+          "foil": 26.45264,
+          "blank": 0.0,
+          "guess": 98.07739,
+          "edits": 1.87988,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 16384,
+          "goal": 63.42773,
+          "other": 18.72559,
+          "match": 79.1626,
+          "foil": 15.20386,
+          "blank": 0.0,
+          "guess": 98.0835,
+          "edits": 1.87988,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 16384,
+          "goal": 68.85986,
+          "other": 14.96582,
+          "match": 72.47314,
+          "foil": 21.73462,
+          "blank": 0.0,
+          "guess": 98.0835,
+          "edits": 1.87988,
+          "max_zero_signs": 0
+        }
+      },
+      "2049-2112": {
+        "observed": {
+          "steps": 2048,
+          "goal": 17.87109,
+          "other": 61.23047,
+          "match": 64.79492,
+          "foil": 24.60938,
+          "blank": 0.0,
+          "guess": 97.99805,
+          "edits": 2.00195,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 2048,
+          "goal": 40.57617,
+          "other": 33.00781,
+          "match": 67.43164,
+          "foil": 20.41016,
+          "blank": 0.0,
+          "guess": 97.94922,
+          "edits": 2.00195,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 2048,
+          "goal": 46.63086,
+          "other": 33.98438,
+          "match": 62.25586,
+          "foil": 23.53516,
+          "blank": 0.0,
+          "guess": 97.99805,
+          "edits": 2.00195,
+          "max_zero_signs": 0
+        }
+      },
+      "2113-2304": {
+        "observed": {
+          "steps": 6144,
+          "goal": 30.45247,
+          "other": 34.81445,
+          "match": 18.71745,
+          "foil": 46.76107,
+          "blank": 0.0,
+          "guess": 97.94922,
+          "edits": 1.98568,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 6144,
+          "goal": 41.69922,
+          "other": 26.4974,
+          "match": 28.56445,
+          "foil": 40.59245,
+          "blank": 0.0,
+          "guess": 97.96549,
+          "edits": 1.98568,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 6144,
+          "goal": 40.85286,
+          "other": 31.20117,
+          "match": 22.34701,
+          "foil": 46.02865,
+          "blank": 0.0,
+          "guess": 97.98177,
+          "edits": 1.98568,
+          "max_zero_signs": 0
+        }
+      },
+      "2305-2560": {
+        "observed": {
+          "steps": 8192,
+          "goal": 45.72754,
+          "other": 22.99805,
+          "match": 46.42334,
+          "foil": 33.39844,
+          "blank": 0.0,
+          "guess": 97.83936,
+          "edits": 2.13623,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 8192,
+          "goal": 53.479,
+          "other": 24.78027,
+          "match": 51.75781,
+          "foil": 31.25,
+          "blank": 0.0,
+          "guess": 97.77832,
+          "edits": 2.13623,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 8192,
+          "goal": 51.86768,
+          "other": 24.45068,
+          "match": 40.31982,
+          "foil": 44.68994,
+          "blank": 0.0,
+          "guess": 97.81494,
+          "edits": 2.13623,
+          "max_zero_signs": 0
+        }
+      },
+      "2561-3072": {
+        "observed": {
+          "steps": 16384,
+          "goal": 68.26782,
+          "other": 14.34937,
+          "match": 75.23804,
+          "foil": 20.11719,
+          "blank": 0.0,
+          "guess": 97.83936,
+          "edits": 2.09961,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 16384,
+          "goal": 63.58643,
+          "other": 17.91382,
+          "match": 78.51562,
+          "foil": 14.45312,
+          "blank": 0.0,
+          "guess": 97.88208,
+          "edits": 2.09961,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 16384,
+          "goal": 67.48657,
+          "other": 16.41235,
+          "match": 68.71338,
+          "foil": 28.52173,
+          "blank": 0.0,
+          "guess": 97.85156,
+          "edits": 2.09961,
+          "max_zero_signs": 0
+        }
+      },
+      "1-3072": {
+        "observed": {
+          "steps": 98304,
+          "goal": 57.35779,
+          "other": 21.3562,
+          "match": 60.967,
+          "foil": 28.52071,
+          "blank": 0.0,
+          "guess": 97.98991,
+          "edits": 1.97245,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 98304,
+          "goal": 56.79525,
+          "other": 21.56677,
+          "match": 64.56401,
+          "foil": 23.52397,
+          "blank": 0.0,
+          "guess": 97.99194,
+          "edits": 1.97245,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 98304,
+          "goal": 61.97103,
+          "other": 19.43156,
+          "match": 60.48991,
+          "foil": 29.96216,
+          "blank": 0.0,
+          "guess": 97.99194,
+          "edits": 1.97245,
+          "max_zero_signs": 0
+        }
+      }
+    },
+    "reverse": {
+      "1-64": {
+        "observed": {
+          "steps": 2048,
+          "goal": 57.17773,
+          "other": 21.97266,
+          "match": 52.68555,
+          "foil": 37.20703,
+          "blank": 0.0,
+          "guess": 98.04688,
+          "edits": 1.95312,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 2048,
+          "goal": 54.49219,
+          "other": 23.33984,
+          "match": 53.80859,
+          "foil": 36.37695,
+          "blank": 0.0,
+          "guess": 98.04688,
+          "edits": 1.95312,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 2048,
+          "goal": 54.15039,
+          "other": 22.90039,
+          "match": 52.34375,
+          "foil": 36.71875,
+          "blank": 0.0,
+          "guess": 98.04688,
+          "edits": 1.95312,
+          "max_zero_signs": 0
+        }
+      },
+      "65-256": {
+        "observed": {
+          "steps": 6144,
+          "goal": 65.29948,
+          "other": 17.85482,
+          "match": 62.30469,
+          "foil": 29.80143,
+          "blank": 0.0,
+          "guess": 97.80273,
+          "edits": 2.11589,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 6144,
+          "goal": 59.83073,
+          "other": 19.30339,
+          "match": 61.06771,
+          "foil": 26.07422,
+          "blank": 0.0,
+          "guess": 97.83529,
+          "edits": 2.11589,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 6144,
+          "goal": 64.95768,
+          "other": 17.90365,
+          "match": 60.9375,
+          "foil": 29.98047,
+          "blank": 0.0,
+          "guess": 97.83529,
+          "edits": 2.11589,
+          "max_zero_signs": 0
+        }
+      },
+      "257-512": {
+        "observed": {
+          "steps": 8192,
+          "goal": 66.97998,
+          "other": 16.12549,
+          "match": 69.94629,
+          "foil": 27.19727,
+          "blank": 0.0,
+          "guess": 98.07129,
+          "edits": 1.9043,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 8192,
+          "goal": 59.729,
+          "other": 19.87305,
+          "match": 73.82812,
+          "foil": 19.76318,
+          "blank": 0.0,
+          "guess": 98.07129,
+          "edits": 1.9043,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 8192,
+          "goal": 68.83545,
+          "other": 15.31982,
+          "match": 71.1792,
+          "foil": 27.28271,
+          "blank": 0.0,
+          "guess": 98.07129,
+          "edits": 1.9043,
+          "max_zero_signs": 0
+        }
+      },
+      "513-1024": {
+        "observed": {
+          "steps": 16384,
+          "goal": 78.61328,
+          "other": 10.20508,
+          "match": 86.7981,
+          "foil": 9.17969,
+          "blank": 0.0,
+          "guess": 98.16284,
+          "edits": 1.82495,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 16384,
+          "goal": 61.9751,
+          "other": 18.52417,
+          "match": 80.85327,
+          "foil": 13.00659,
+          "blank": 0.0,
+          "guess": 98.15063,
+          "edits": 1.82495,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 16384,
+          "goal": 75.5127,
+          "other": 12.07275,
+          "match": 81.58569,
+          "foil": 13.45215,
+          "blank": 0.0,
+          "guess": 98.15674,
+          "edits": 1.82495,
+          "max_zero_signs": 0
+        }
+      },
+      "1025-1088": {
+        "observed": {
+          "steps": 2048,
+          "goal": 12.35352,
+          "other": 74.26758,
+          "match": 80.37109,
+          "foil": 15.38086,
+          "blank": 0.0,
+          "guess": 97.94922,
+          "edits": 2.00195,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 2048,
+          "goal": 33.59375,
+          "other": 48.82812,
+          "match": 79.10156,
+          "foil": 16.60156,
+          "blank": 0.0,
+          "guess": 97.99805,
+          "edits": 2.00195,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 2048,
+          "goal": 14.59961,
+          "other": 69.77539,
+          "match": 73.14453,
+          "foil": 21.92383,
+          "blank": 0.0,
+          "guess": 97.99805,
+          "edits": 2.00195,
+          "max_zero_signs": 0
+        }
+      },
+      "1089-1280": {
+        "observed": {
+          "steps": 6144,
+          "goal": 16.08073,
+          "other": 67.74089,
+          "match": 72.2819,
+          "foil": 23.20964,
+          "blank": 0.0,
+          "guess": 97.86784,
+          "edits": 2.13216,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 6144,
+          "goal": 50.04883,
+          "other": 29.83398,
+          "match": 65.67383,
+          "foil": 26.33464,
+          "blank": 0.0,
+          "guess": 97.83529,
+          "edits": 2.13216,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 6144,
+          "goal": 16.32487,
+          "other": 64.86003,
+          "match": 69.23828,
+          "foil": 26.64388,
+          "blank": 0.0,
+          "guess": 97.85156,
+          "edits": 2.13216,
+          "max_zero_signs": 0
+        }
+      },
+      "1281-1536": {
+        "observed": {
+          "steps": 8192,
+          "goal": 33.44727,
+          "other": 47.86377,
+          "match": 62.07275,
+          "foil": 27.62451,
+          "blank": 0.0,
+          "guess": 98.0957,
+          "edits": 1.85547,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 8192,
+          "goal": 59.74121,
+          "other": 20.72754,
+          "match": 66.72363,
+          "foil": 22.82715,
+          "blank": 0.0,
+          "guess": 98.0835,
+          "edits": 1.85547,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 8192,
+          "goal": 22.08252,
+          "other": 48.86475,
+          "match": 52.92969,
+          "foil": 33.66699,
+          "blank": 0.0,
+          "guess": 98.13232,
+          "edits": 1.85547,
+          "max_zero_signs": 0
+        }
+      },
+      "1537-2048": {
+        "observed": {
+          "steps": 16384,
+          "goal": 64.14795,
+          "other": 20.26978,
+          "match": 71.23413,
+          "foil": 24.05396,
+          "blank": 0.0,
+          "guess": 98.05298,
+          "edits": 1.87988,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 16384,
+          "goal": 64.10522,
+          "other": 17.51709,
+          "match": 81.29883,
+          "foil": 13.26904,
+          "blank": 0.0,
+          "guess": 98.10181,
+          "edits": 1.87988,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 16384,
+          "goal": 30.84717,
+          "other": 37.43896,
+          "match": 55.26733,
+          "foil": 31.43311,
+          "blank": 0.0,
+          "guess": 98.0957,
+          "edits": 1.87988,
+          "max_zero_signs": 0
+        }
+      },
+      "2049-2112": {
+        "observed": {
+          "steps": 2048,
+          "goal": 11.47461,
+          "other": 76.31836,
+          "match": 80.61523,
+          "foil": 17.1875,
+          "blank": 0.0,
+          "guess": 97.99805,
+          "edits": 2.00195,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 2048,
+          "goal": 30.12695,
+          "other": 55.61523,
+          "match": 82.12891,
+          "foil": 9.96094,
+          "blank": 0.0,
+          "guess": 97.94922,
+          "edits": 2.00195,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 2048,
+          "goal": 39.84375,
+          "other": 39.11133,
+          "match": 57.12891,
+          "foil": 27.44141,
+          "blank": 0.0,
+          "guess": 97.99805,
+          "edits": 2.00195,
+          "max_zero_signs": 0
+        }
+      },
+      "2113-2304": {
+        "observed": {
+          "steps": 6144,
+          "goal": 20.63802,
+          "other": 62.77669,
+          "match": 66.60156,
+          "foil": 24.91862,
+          "blank": 0.0,
+          "guess": 97.98177,
+          "edits": 1.98568,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 6144,
+          "goal": 58.43099,
+          "other": 25.84635,
+          "match": 80.95703,
+          "foil": 12.69531,
+          "blank": 0.0,
+          "guess": 97.99805,
+          "edits": 1.98568,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 6144,
+          "goal": 47.2168,
+          "other": 31.68945,
+          "match": 58.77279,
+          "foil": 28.17383,
+          "blank": 0.0,
+          "guess": 98.01432,
+          "edits": 1.98568,
+          "max_zero_signs": 0
+        }
+      },
+      "2305-2560": {
+        "observed": {
+          "steps": 8192,
+          "goal": 40.63721,
+          "other": 40.34424,
+          "match": 61.49902,
+          "foil": 27.90527,
+          "blank": 0.0,
+          "guess": 97.82715,
+          "edits": 2.13623,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 8192,
+          "goal": 62.96387,
+          "other": 21.11816,
+          "match": 82.66602,
+          "foil": 13.11035,
+          "blank": 0.0,
+          "guess": 97.80273,
+          "edits": 2.13623,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 8192,
+          "goal": 56.23779,
+          "other": 24.80469,
+          "match": 65.94238,
+          "foil": 23.92578,
+          "blank": 0.0,
+          "guess": 97.83936,
+          "edits": 2.13623,
+          "max_zero_signs": 0
+        }
+      },
+      "2561-3072": {
+        "observed": {
+          "steps": 16384,
+          "goal": 65.6189,
+          "other": 19.82422,
+          "match": 74.06616,
+          "foil": 20.6604,
+          "blank": 0.0,
+          "guess": 97.85156,
+          "edits": 2.09961,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 16384,
+          "goal": 63.69629,
+          "other": 18.9209,
+          "match": 85.53467,
+          "foil": 10.68115,
+          "blank": 0.0,
+          "guess": 97.84546,
+          "edits": 2.09961,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 16384,
+          "goal": 69.17725,
+          "other": 15.91797,
+          "match": 78.49731,
+          "foil": 17.55981,
+          "blank": 0.0,
+          "guess": 97.85156,
+          "edits": 2.09961,
+          "max_zero_signs": 0
+        }
+      },
+      "1-3072": {
+        "observed": {
+          "steps": 98304,
+          "goal": 54.54915,
+          "other": 29.94588,
+          "match": 71.83533,
+          "foil": 22.20052,
+          "blank": 0.0,
+          "guess": 97.98889,
+          "edits": 1.97245,
+          "max_zero_signs": 0
+        },
+        "split": {
+          "steps": 98304,
+          "goal": 59.81445,
+          "other": 21.65222,
+          "match": 77.34375,
+          "foil": 16.18144,
+          "blank": 0.0,
+          "guess": 97.99194,
+          "edits": 1.97245,
+          "max_zero_signs": 0
+        },
+        "direction": {
+          "steps": 98304,
+          "goal": 51.81274,
+          "other": 28.2196,
+          "match": 67.34314,
+          "foil": 24.57377,
+          "blank": 0.0,
+          "guess": 98.00313,
+          "edits": 1.97245,
+          "max_zero_signs": 0
+        }
+      }
+    }
+  }
+}

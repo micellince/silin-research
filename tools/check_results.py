@@ -4,6 +4,7 @@ Full simulation of the weight swaps is separate, see experiments/REPRODUCE.md.
 """
 import csv
 import json
+import subprocess
 import sys
 from collections import Counter
 from pathlib import Path
@@ -174,6 +175,19 @@ def cubes():
     print('45  Ternary cubes: 12/18 late limit. 72-step success 4 to 100 of 128, 1 to 20 of 32.')
 
 
+def feedback():
+    # Some checks have sibling imports with repeated names. Use isolated module paths.
+    for number in range(46, 58):
+        home = LAB / str(number)
+        files = [f'audit{number}.py']
+        if number == 56:
+            files.append('audit_silence56.py')
+        for file in files:
+            subprocess.run([sys.executable, '-B', file], cwd=home, check=True)
+    subprocess.run([sys.executable, '-B', str(Path(__file__).with_name('feedback_report.py'))],
+                   check=True)
+
+
 if __name__ == '__main__':
     learning()
     independence()
@@ -181,3 +195,4 @@ if __name__ == '__main__':
     branches()
     wiring()
     cubes()
+    feedback()

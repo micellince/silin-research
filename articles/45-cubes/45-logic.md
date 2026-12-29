@@ -84,4 +84,4 @@
 
 这个实验只涉及两张等大的网和最简单的数字读出，未接入语言模型或长期记忆。所有题目具有固定规律。两侧可以在本地反复试算，没有真实行动的代价。下一步最值得问的是，当答案会变、偶尔看不到结果、也无法把每种信号都试一遍时，这个反馈方法还能保留多少作用？
 
-[五个阶段的方案、全部结果与复算方法](../../experiments/research/45/README.md) · [机器可读汇总](../../experiments/research/45/results/summary.json)
+[五个阶段的方案、全部结果与复算方法](../../experiments/research/45/README.md) · [机器可读汇总](../../experiments/research/45/results/summary.json) · [下一轮，执行后才到达的反馈](../46-49-feedback/46-loop.md)

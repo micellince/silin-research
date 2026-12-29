@@ -4,7 +4,7 @@
 
 从 [00 · 我们本来只想让几个 AI 一起工作](00-origin.md) 读起，也可以按主题挑一篇。每个标题打开正文，右列是同一篇 Markdown 的直达网址。
 
-01–23 是早期研究的公开整理，保留方法、数字和局限。03D 是睡眠专题。24–39 使用合成材料，40、41 是调研，42、43 是提案。44 在旧样机上做合成实验，45 用纯数字检验两张三维网之间的信息传递。相邻编号有时沿用同一个案例。
+01–23 是早期研究的公开整理，保留方法、数字和局限。03D 是睡眠专题。24–39 使用合成材料，40、41 是调研，42、43 是提案。44 在旧样机上做合成实验，45 用纯数字检验两张三维网之间的信息传递。46–57 研究真实执行过的那一个动作如何影响下一轮，在合成环境里区分预测、经历和目标。相邻编号有时沿用同一个案例。
 
 ## 研究的起点
 
@@ -108,12 +108,34 @@
 | --- | --- | --- |
 | 45 | [两个三值网络，究竟是哪一边出了错？](45-cubes/45-logic.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/45-cubes/45-logic.md) |
 
+## 46–49　逐轮学习
+
+| 编号 | 文章 | Markdown |
+| --- | --- | --- |
+| 46 | [一轮对话的反馈，究竟落在哪一步？](46-49-feedback/46-loop.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/46-49-feedback/46-loop.md) |
+| 47 | [下一次听到不同的答案，该不该马上改？](46-49-feedback/47-evidence.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/46-49-feedback/47-evidence.md) |
+| 48 | [整体更准了，为什么一到变化时反而更迟钝？](46-49-feedback/48-gate.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/46-49-feedback/48-gate.md) |
+| 49 | [两张 9×9×9 的三值图，真的能从反馈里学到东西吗？](46-49-feedback/49-grids.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/46-49-feedback/49-grids.md) |
+
+## 50–57　反馈与目标
+
+| 编号 | 文章 | Markdown |
+| --- | --- | --- |
+| 50 | [同一次执行带回 729 个数字，该相信多少？](50-57-feedback/50-evidence.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/50-evidence.md) |
+| 51 | [下一句跟刚才的回答有关吗？](50-57-feedback/51-credit.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/51-credit.md) |
+| 52 | [把真正到来的下一帧，交给另一个编码器](50-57-feedback/52-target.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/52-target.md) |
+| 53 | [两件事都能预测，哪件事跟这次回答有关？](50-57-feedback/53-routing.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/53-routing.md) |
+| 54 | [同一个现在，换一份过去，会怎样？](50-57-feedback/54-history.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/54-history.md) |
+| 55 | [八成的后果都猜对了，为什么只做成一成？](50-57-feedback/55-execution.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/55-execution.md) |
+| 56 | [只有下一次输入，能学会对方想要什么吗？](50-57-feedback/56-next.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/56-next.md) |
+| 57 | [下一条输入有八个信号，哪一个在回应我？](50-57-feedback/57-discovery.md) | [原文](https://raw.githubusercontent.com/micellince/silin-research/main/articles/50-57-feedback/57-discovery.md) |
+
 ## 图解和实验资料
 
 - [Silin 认知架构总图与交互示例](../docs/cognition/README.md) · [查看接线与线索对照的记录](../experiments/research/44/README.md)
 
 - [JEPA 架构图解，七张图读懂一次预测和选择](../docs/jepa/README.md) · [Markdown 原文](https://raw.githubusercontent.com/micellince/silin-research/main/docs/jepa/README.md)
-- [01–23 实验摘要和数据来源](../history/README.md) · [24–27 小圆点回放](../experiments/README.md) · [28–45 结果对照](../experiments/guide.md)
+- [01–23 实验摘要和数据来源](../history/README.md) · [24–27 小圆点回放](../experiments/README.md) · [28–57 结果对照](../experiments/guide.md)
 - [复核说明](../experiments/REPRODUCE.md) · [实验代码和数据目录](../experiments/research/)
 
 Orion
